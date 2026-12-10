@@ -134,27 +134,172 @@
 <p>(3) \(\boxed{s_{\min}=q_n+q_{n+1}}\)（媒介分数で一意に達成）。</p>
 <p>(4) 分母 \(q_{n+1}\) 以下の既約分数の間で隣接し、1を引けば \(F_{q_{n+1}}\) の隣接項となる。</p>
 </section><p class="note">タイトル：ペル型近似分数とファレイ数列 ― 交差積1・媒介分数・最小分母の証明</p></details></article>
-<article id="D-4"><h2>D-4　平方根2の連分数展開</h2><div class="meta"><span class="stars" aria-label="難易度 4/5">★★★★☆</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>(1) \(\sqrt2=1+1/(2+(\sqrt2-1))\) を示せ。(2) \(1+\cfrac1{2+\cfrac1{2+\ddots}}\) が \(\sqrt2\) に収束することを示せ。(3) 第1近似 \(1/1\) からの有限連分数 \(p_n/q_n\) に対し \(p_n^2-2q_n^2=(-1)^n\) を示せ。(4) 収束速度を評価せよ。</p></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)　連分数の発見</h4><p>\((\sqrt2-1)(\sqrt2+1)=1\) より \(\sqrt2-1=1/(\sqrt2+1)\)。分母を書き換えると主張を得る。</p><p>\[\sqrt2-1=\frac1{\sqrt2+1}=\frac1{2+(\sqrt2-1)}.\]
-右辺の \(\sqrt2-1\) に同じ式を反復して代入すると、数値2が繰り返される形が現れる。無限連分数の収束はまだ仮定せず、次に有限の打ち切り値を調べる。</p>
-<h4 class="step">(2)・(3)　打ち切り値と収束</h4><p>有限連分数 \(r_n\) を \(1\) から始めると \(r_{n+1}=1+1/(1+r_n)\)。\(r_n=p_n/q_n\) とすれば \[p_{n+1}=p_n+2q_n,\quad q_{n+1}=p_n+q_n.\] 初項は \(p_1=q_1=1\)。D-1と同じ数列であり、共役との積によりノルムは \((-1)^n\)。よって既約性も従う。D-1の誤差公式で誤差が0へ収束するため、無限連分数の値は \(\sqrt2\)。</p><p>最初の打ち切り値は \(r_1=1,\ r_2=1+1/2=3/2,\ r_3=1+1/(2+1/2)=7/5\)。一段増やすと
-\[\begin{aligned}r_{n+1}=1+\frac1{1+p_n/q_n}&amp;=1+\frac{q_n}{p_n+q_n}\\&amp;=\frac{p_n+2q_n}{p_n+q_n}.\end{aligned}\]
-分子・分母に対して
-\[(p_n+2q_n)^2-2(p_n+q_n)^2=-(p_n^2-2q_n^2).\]
-初項の値は \(-1\) だから帰納法で \((-1)^n\)。公約数の平方は1を割るため約分不要である。</p>
-<h4 class="step">(4)　収束速度</h4><p>\(\alpha=1+\sqrt2,\ \beta=1-\sqrt2=-\alpha^{-1}\) とおけば \[q_n=\frac{\alpha^n-\beta^n}{2\sqrt2}.\] 従って \[\left|r_n-\sqrt2\right|=\frac1{\alpha^n q_n}=\frac{2\sqrt2}{\alpha^{2n}-(-1)^n}.\] 分母を \(\alpha^{2n}\) で割ると、誤差を \(\alpha^{-2n}\) で割った値は \(2\sqrt2\) に収束する。</p><p>誤差の比は
-\[\frac{|r_{n+1}-\sqrt2|}{|r_n-\sqrt2|}=\frac{\alpha^{2n}-(-1)^n}{\alpha^{2n+2}-(-1)^{n+1}}\longrightarrow\alpha^{-2}=3-2\sqrt2.\]
-ここで \(f_n\sim g_n\) は \(f_n/g_n\to1\) を意味する。</p><section class="answer"><h3>答え</h3><p>\[\boxed{\sqrt2=[1;\overline2],\quad |r_n-\sqrt2|\sim2\sqrt2(1+\sqrt2)^{-2n}}\]</p></section><p class="note">タイトル：平方根2の連分数展開 ― ペル方程式のテーマ別演習</p></details></article>
-<article id="D-5"><h2>D-5　ニュートン法とペル方程式</h2><div class="meta"><span class="stars" aria-label="難易度 4/5">★★★★☆</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>\(r_0=1,\ r_{n+1}=\frac12(r_n+2/r_n)\) とする。(1) \(r_n\to\sqrt2\) を示せ。(2) 既約分数 \(r_n=p_n/q_n\) に対し \(p_{n+1}=p_n^2+2q_n^2,\ q_{n+1}=2p_nq_n\) を示せ。(3) \(n\ge1\) で \(p_n^2-2q_n^2=1\) を示せ。(4) \(p_n+q_n\sqrt2=(1+\sqrt2)^{2^n}\) を示せ。(5) 誤差が二次収束することを示せ。</p></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)　収束の証明</h4><p>\(r_n&gt;0\) で \[r_{n+1}-\sqrt2=\frac{(r_n-\sqrt2)^2}{2r_n}\ge0.\] \(n\ge1\) なら \(r_n\ge\sqrt2\) であり、\(r_{n+1}-r_n=(2-r_n^2)/(2r_n)\le0\)。下に有界な単調数列なので極限 \(L\ge\sqrt2\) が存在。漸化式から \(L^2=2\)。</p><p>ニュートン法の由来を確認する。\(f(t)=t^2-2\) の接線と横軸の交点は
-\[t-\frac{f(t)}{f'(t)}=t-\frac{t^2-2}{2t}=\frac12(t+2/t).\]
-\(r_1=3/2&gt;\sqrt2\)。極限 \(L\ge\sqrt2\) に対し \(L=(L+2/L)/2\) より \(2L^2=L^2+2\)、\(L&gt;0\) なので \(L=\sqrt2\)。</p>
-<h4 class="step">(2)・(3)　既約性と漸化式</h4><p>\(r_n=p_n/q_n\) を代入して \[r_{n+1}=\frac{p_n^2+2q_n^2}{2p_nq_n}.\] この分子 \(P\)、分母 \(Q\) について \(P^2-2Q^2=(p_n^2-2q_n^2)^2\)。初項 \(p_0=q_0=1\) のノルムは \(-1\)。帰納的に \(P^2-2Q^2=1\) なので共通の約数は1。したがって約分不要で、(2)(3)が同時に成立する。</p><p>\[\begin{aligned}P^2-2Q^2&amp;=(p_n^2+2q_n^2)^2-8p_n^2q_n^2\\&amp;=p_n^4-4p_n^2q_n^2+4q_n^4\\&amp;=(p_n^2-2q_n^2)^2.\end{aligned}\]
-\(P,Q\) に1より大きい公約数があればその平方が1を割るので矛盾する。このため計算後の分子・分母は次の既約分子・分母そのものである。</p>
-<h4 class="step">(4)　累乗の表示</h4><p>(2)は \(p_{n+1}+q_{n+1}\sqrt2=(p_n+q_n\sqrt2)^2\) を意味する。初期値から帰納法。</p><p>初期指数は \(2^0=1\)。帰納法で \((p_n+q_n\sqrt2)^2=(1+\sqrt2)^{2\cdot2^n}=(1+\sqrt2)^{2^{n+1}}\)。具体的に \(r_1=3/2,\ r_2=17/12,\ r_3=577/408\) で、指数は1,2,4,8と倍増する。</p>
-<h4 class="step">(5)　二次収束</h4><p>\(e_n=r_n-\sqrt2\) とおくと \(e_{n+1}=e_n^2/(2r_n)\)。無理数 \(\sqrt2\) と有理数 \(r_n\) は等しくないため \[\frac{e_{n+1}}{e_n^2}\longrightarrow\frac1{2\sqrt2}.\] 誤差が二乗のオーダーで減ることが二次収束の意味である。</p><p>\[\begin{aligned}e_{n+1}&amp;=\frac{r_n^2+2-2\sqrt2\,r_n}{2r_n}\\&amp;=\frac{(r_n-\sqrt2)^2}{2r_n}.\end{aligned}\]
-\(n\ge1\) で \(r_n&gt;\sqrt2\) なので \(0&lt;e_{n+1}&lt;e_n^2/(2\sqrt2)\)。誤差が小さくなった後は次の誤差がほぼその二乗に比例する。</p><section class="answer"><h3>答え</h3><p>\[\boxed{r_n\to\sqrt2,\quad p_n+q_n\sqrt2=(1+\sqrt2)^{2^n},\quad \lim\frac{e_{n+1}}{e_n^2}=\frac1{2\sqrt2}}\]</p></section><p class="note">タイトル：ニュートン法とペル方程式 ― ペル方程式のテーマ別演習</p></details></article>
-<article id="D-6"><h2>D-6　有理近似の精度の理論的限界</h2><div class="meta"><span class="stars" aria-label="難易度 5/5">★★★★★</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>正整数 \(p,q\) に対し \(E(p,q)=q^2|\sqrt2-p/q|\) とする。(1) \(E(p,q)\ge1/(\sqrt2+p/q)\) を示せ。(2) \(q_n\to\infty,\ p_n/q_n\to\sqrt2\) の任意の正整数列に対し \(\liminf E(p_n,q_n)\ge1/(2\sqrt2)\) を示せ。(3) \(\liminf_{q\to\infty}\min_{p\ge1}E(p,q)=1/(2\sqrt2)\) を示せ。ここで \(\liminf\) は下極限（以後の項の下限の極限）である。</p></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)　下界</h4><p>\(\sqrt2\) は無理数なので \(p^2-2q^2\) は0でない整数。 \[E(p,q)=\frac{|p^2-2q^2|}{p/q+\sqrt2}\ge\frac1{p/q+\sqrt2}.\]</p><p>\[\begin{aligned}q^2\left|\sqrt2-\frac pq\right|&amp;=q^2\frac{|2-(p/q)^2|}{\sqrt2+p/q}\\&amp;=\frac{|2q^2-p^2|}{\sqrt2+p/q}.\end{aligned}\]
-分子は0でない整数の絶対値なので1以上である。</p>
-<h4 class="step">(2)　下極限の評価</h4><p>右辺は仮定により \(1/(2\sqrt2)\) に収束するので、下極限について不等式が成立。</p><p>任意の \(\delta&gt;0\) に対し十分大きな \(n\) では \(1/(p_n/q_n+\sqrt2)&gt;1/(2\sqrt2)-\delta\)。それ以降のすべての \(E(p_n,q_n)\) はこの下界以上なので下極限も下界以上である。\(\delta\to0\) として結論を得る。</p>
-<h4 class="step">(3)　下界の達成</h4><p>各 \(q\) に対し \(|p-q\sqrt2|\) を最小にする正整数 \(p=p(q)\) を取る。これは最近整数であり、\(|p(q)-q\sqrt2|\le1/2\) から \(p(q)/q\to\sqrt2\)。従って (2) より \[\liminf_{q\to\infty}\min_{p\ge1}E(p,q)\ge\frac1{2\sqrt2}.\] 反対に、D-1のペル型数列に沿って \(q=q_n\to\infty\) とすれば \[\min_{p\ge1}E(p,q_n)\le E(p_n,q_n)=\frac1{p_n/q_n+\sqrt2}\to\frac1{2\sqrt2}.\] 全体の下極限は部分列の下極限以下だから逆向きも成立。</p><p>各 \(q\) で \(q|q\sqrt2-p|\) を最小にする整数は \(q\sqrt2\) に最も近い整数。\(q\sqrt2&gt;1\) なので正整数の範囲でも最小値を達成できる。
-\[\left|\frac{p(q)}q-\sqrt2\right|\le\frac1{2q}\longrightarrow0.\]
-一方、ペル型の分母 \(q_n\) に沿えば全体の下極限はその部分列の下極限以下。下界と上界が一致して値が定まる。通常の極限の存在までは主張していない。</p><section class="answer"><h3>答え</h3><p>\[\boxed{\liminf_{q\to\infty}\min_{p\in\mathbb Z_{&gt;0}}q^2\left|\sqrt2-\frac pq\right|=\frac1{2\sqrt2}}\]</p></section><p class="note">タイトル：有理近似の精度の理論的限界 ― ペル方程式のテーマ別演習</p></details></article><nav class="chapter" aria-label="章の移動"><a href="index.html">目次</a><a href="a.html">A</a><a href="b.html">B</a><a href="c.html">C</a><strong aria-current="page">D</strong><a href="e.html">E</a><a href="f.html">F</a></nav></main><footer class="wrap"><a href="index.html">全36題の目次へ</a></footer><script>document.getElementById('openAll').addEventListener('click',()=>document.querySelectorAll('details').forEach(d=>d.open=true));document.getElementById('closeAll').addEventListener('click',()=>document.querySelectorAll('details').forEach(d=>d.open=false));</script></body></html>
+<article id="D-4"><h2>D-4　平方根2の連分数展開</h2><div class="meta"><span class="stars" aria-label="難易度 4/5">★★★★☆</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>(1) \(\sqrt2=1+1/(2+(\sqrt2-1))\) を示せ。</p>
+<p>(2) \(1+\cfrac1{2+\cfrac1{2+\ddots}}\) が \(\sqrt2\) に収束することを示せ。</p>
+<p>(3) 第1近似 \(1/1\) からの有限連分数を既約分数 \(p_n/q_n\)（\(n\ge1,\ q_n&gt;0\)）で表すとき、 \(p_n^2-2q_n^2=(-1)^n\) を示せ。</p>
+<p>(4) 収束速度を評価せよ。</p></section><details class="solution" open><summary>解答・解説</summary>
+<p>解法の方針：\(\sqrt2-1\) を分母の中に繰り返し現れる形に変形すると、連分数が見えてくる。ただし無限に代入した式が収束することは自明ではない。有限回で打ち切った有理数を定義し、その漸化式が D-1 のペル型数列と一致することを示してから極限を取る。</p>
+<h4 class="step">(1) 連分数の形を発見する</h4>
+<p>\(1&lt;\sqrt2&lt;2\) より \(0&lt;\sqrt2-1&lt;1\)。整数部分1を取り除いた残りを有理化すると、</p>
+<p>\[\begin{aligned}\sqrt2-1&amp;=\frac{(\sqrt2-1)(\sqrt2+1)}{\sqrt2+1}\\&amp;=\frac{1}{\sqrt2+1}\\&amp;=\frac{1}{2+(\sqrt2-1)}.\end{aligned}\]</p>
+<p>両辺に1を加えれば</p>
+<p>\[\boxed{\sqrt2=1+\frac1{2+(\sqrt2-1)}.}\]</p>
+<p>ここで \(w=\sqrt2-1\) と置けば \(w=1/(2+w)\) である。右辺の \(w\) に同じ式を代入して</p>
+<p>\[\begin{aligned}\sqrt2&amp;=1+\frac1{2+w}\\&amp;=1+\cfrac1{2+\cfrac1{2+w}}\\&amp;=1+\cfrac1{2+\cfrac1{2+\cfrac1{2+w}}}.\end{aligned}\]</p>
+<p>有限回の代入では末尾に必ず \(w\) が残る。末尾を0に置き換えた値を調べれば、無限に2が続く形に意味を与えられる。</p>
+<h4 class="step">(2) 有限連分数の定義と打ち切り値の漸化式</h4>
+<p>整数 \(n\ge1\) に対し、有限連分数 \(r_n=[1;\underbrace{2,\ldots,2}_{n-1\text{ 個}}]\) を次のように定義する。連分数とは分母の中に分数が入れ子になっている数の表示である。ここで添字 \(n\) は初めの1も含めた係数の個数で、2の個数ではない。</p>
+<p>\[\begin{aligned}r_1&amp;=1,\\r_2&amp;=1+\frac12=\frac32,\\r_3&amp;=1+\cfrac1{2+\cfrac12}=1+\frac25=\frac75,\\r_4&amp;=1+\cfrac1{2+\cfrac1{2+\cfrac12}}=1+\frac5{12}=\frac{17}{12}.\end{aligned}\]</p>
+<p>各打ち切り値は末尾から順に計算する。一般に \(r_n-1\) は2が \(n-1\) 個並ぶ部分であり、\(r_1-1=0\) とみなせる。2を一つ増やすことは、この部分を新しい分母の中に入れる操作であるから、</p>
+<p>\[\begin{aligned}r_{n+1}-1&amp;=\frac1{2+(r_n-1)},\\r_{n+1}&amp;=1+\frac1{1+r_n}.\end{aligned}\]</p>
+<p>初項 \(r_1=1&gt;0\) とこの式から、全ての \(r_n\) が正の有理数となり、分母が0になることはない。ここでまず、約分前の整数係数 \(P_n,Q_n\) を</p>
+<p>\[P_1=Q_1=1,\qquad\begin{cases}P_{n+1}=P_n+2Q_n,\\Q_{n+1}=P_n+Q_n\end{cases}\]</p>
+<p>で定義する。帰納法により両係数は正整数である。\(r_n=P_n/Q_n\) と表せると仮定すると</p>
+<p>\[\begin{aligned}r_{n+1}&amp;=1+\frac1{1+P_n/Q_n}\\&amp;=1+\frac{Q_n}{P_n+Q_n}\\&amp;=\frac{P_n+2Q_n}{P_n+Q_n}\\&amp;=\frac{P_{n+1}}{Q_{n+1}}.\end{aligned}\]</p>
+<p>初項でも成立するので全ての \(n\) でこの表示が得られる。ここではまだ分子と分母が互いに素とは仮定していない。</p>
+<p><a href="#D-1">D-1 (1), (4)</a> で、同じ初期値・同じ漸化式で定まる数列について、その分数が平方根2へ収束すると証明した。漸化式による数列は初期値から一意に定まるから、今回の Pₙ,Qₙ は D-1 の係数に一致する。従ってその誤差公式がそのまま適用できる。</p><p>\[0&lt;|r_n-\sqrt2|=\frac1{Q_n(1+\sqrt2)^n}&lt;\frac1{\sqrt2 n^2}\longrightarrow0.\]</p>
+<p>はさみうちの原理によって \(r_n\to\sqrt2\) である。無限連分数は有限打ち切り値の極限が存在するとき、その極限値として定義する。以上で収束が確認できたので初めて</p>
+<p>\[\boxed{\sqrt2=\lim_{n\to\infty}r_n=[1;\overline2]=1+\cfrac1{2+\cfrac1{2+\ddots}}}\]</p>
+<p>と書ける。上線は2が繰り返されることを表す。単に無限連分数を未知数とみなして二次方程式を解くだけでは、収束自体を証明したことにはならない。</p>
+<h4 class="step">(3) ペル方程式と既約性</h4>
+<p>有限連分数を既約分数 \(p_n/q_n\)（\(q_n&gt;0\)）で表したときの係数を求める。先ほどの \(P_n,Q_n\) が既約分子・分母であることを示すため、漸化式の平方差を直接計算する。</p>
+<p>\[\begin{aligned}P_{n+1}^2-2Q_{n+1}^2&amp;=(P_n+2Q_n)^2-2(P_n+Q_n)^2\\&amp;=P_n^2+4P_nQ_n+4Q_n^2\\&amp;\quad-2P_n^2-4P_nQ_n-2Q_n^2\\&amp;=-(P_n^2-2Q_n^2).\end{aligned}\]</p>
+<p>初項の平方差は \(1-2=-1\)。従って帰納法で \(P_n^2-2Q_n^2=(-1)^n\) となる。任意の正の公約数 \(g\) は \(P_n,Q_n\) を割るので、\(g^2\) は \((-1)^n\) を割る。よって \(g=1\) である。従って約分は必要なく \(p_n=P_n,\ q_n=Q_n\) となり、</p>
+<p>\[\boxed{p_n^2-2q_n^2=(-1)^n.}\]</p>
+<p>また D-1 の累乗表示から \(p_n+q_n\sqrt2=(1+\sqrt2)^n\)。例えば奇数項 \(7/5\) では \(49-50=-1\)、偶数項 \(17/12\) では \(289-288=1\) となる。</p>
+<h4 class="step">(4) 共役による誤差の厳密式と収束速度</h4>
+<p>\(\alpha=1+\sqrt2,\ \beta=1-\sqrt2\) とおくと \(\alpha&gt;1,\ \alpha\beta=-1\) である。D-1 (2) の共役の式を用いて</p>
+<p>\[\begin{cases}p_n+q_n\sqrt2=\alpha^n,\\p_n-q_n\sqrt2=\beta^n.\end{cases}\]</p>
+<p>二つの式を引けば</p>
+<p>\[\begin{aligned}2q_n\sqrt2&amp;=\alpha^n-\beta^n,\\q_n&amp;=\frac{\alpha^n-\beta^n}{2\sqrt2}.\end{aligned}\]</p>
+<p>絶対誤差を \(e_n=|r_n-\sqrt2|\) とする。D-1 (3) の厳密式 \(e_n=1/(q_n\alpha^n)\) に代入すると</p>
+<p>\[\begin{aligned}e_n&amp;=\frac{2\sqrt2}{\alpha^n(\alpha^n-\beta^n)}\\&amp;=\frac{2\sqrt2}{\alpha^{2n}-(\alpha\beta)^n}\\&amp;=\frac{2\sqrt2}{\alpha^{2n}-(-1)^n}\\&amp;=\frac{2\sqrt2\,\alpha^{-2n}}{1-(-1)^n\alpha^{-2n}}.\end{aligned}\]</p>
+<p>\(\alpha&gt;1\) より \(\alpha^{-2n}\to0\)。分母は1へ収束するので</p>
+<p>\[\lim_{n\to\infty}\frac{e_n}{2\sqrt2\,\alpha^{-2n}}=1.\]</p>
+<p>正の数列について \(f_n/g_n\to1\) であるとき \(f_n\sim g_n\) と書き、漸近的に等しいという。従って</p>
+<p>\[\boxed{e_n\sim2\sqrt2(1+\sqrt2)^{-2n}.}\]</p>
+<p>さらに隣接する誤差の比は、正の誤差なので定義できる。</p>
+<p>\[\begin{aligned}\frac{e_{n+1}}{e_n}&amp;=\frac{\alpha^{2n}-(-1)^n}{\alpha^{2n+2}-(-1)^{n+1}}\\&amp;=\alpha^{-2}\frac{1-(-1)^n\alpha^{-2n}}{1-(-1)^{n+1}\alpha^{-2n-2}}\\&amp;\longrightarrow \alpha^{-2}=3-2\sqrt2.\end{aligned}\]</p>
+<p>従って2を一段追加すると、十分大きな \(n\) では誤差が約0.1716倍になる。符号は D-1 と同様、奇数項が下側、偶数項が上側である。以下の表では有限連分数の添字と累乗の指数が一致することも確認できる。</p>
+<p>\[\begin{array}{c|c|r|c}n&amp;r_n&amp;e_n\text{（概数）}&amp;e_{n+1}/e_n\\\hline1&amp;1&amp;4.1421\times10^{-1}&amp;0.2071\\2&amp;3/2&amp;8.5786\times10^{-2}&amp;0.1657\\3&amp;7/5&amp;1.4214\times10^{-2}&amp;0.1726\\4&amp;17/12&amp;2.4531\times10^{-3}&amp;0.1714\\5&amp;41/29&amp;4.2046\times10^{-4}&amp;0.1716\end{array}\]</p>
+<p>近似分数の位置と誤差の対数グラフは D-1・D-2 に掲載している。本問の有限連分数はそれらと同じ数列なので、ここでは入れ子の具体計算と誤差の比の表によって連分数の収束速度を確認した。</p>
+<section class="answer"><h3>答え</h3><p>(1) \(\sqrt2=1+1/(2+\sqrt2-1)\)。</p>
+<p>(2) \(\boxed{\sqrt2=[1;\overline2]}\)（有限打ち切り値の極限）。</p>
+<p>(3) \(\boxed{p_n^2-2q_n^2=(-1)^n}\)。</p>
+<p>(4) \[\boxed{e_n=\frac{2\sqrt2}{(1+\sqrt2)^{2n}-(-1)^n}\sim2\sqrt2(1+\sqrt2)^{-2n}}\] 誤差の比は \(3-2\sqrt2\) に収束する。</p>
+</section><p class="note">タイトル：平方根2の連分数展開 ― 有限打ち切り・ペル型漸化式・共役による収束と漸近評価</p></details></article>
+<article id="D-5"><h2>D-5　ニュートン法とペル方程式</h2><div class="meta"><span class="stars" aria-label="難易度 4/5">★★★★☆</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>\(r_0=1,\ r_{n+1}=\frac12(r_n+2/r_n)\)（\(n\ge0\)）とする。</p>
+<p>(1) \(r_n\to\sqrt2\) を示せ。</p>
+<p>(2) 既約分数 \(r_n=p_n/q_n\)（\(p_n,q_n\) は正整数）に対し \(p_{n+1}=p_n^2+2q_n^2,\ q_{n+1}=2p_nq_n\) を示せ。</p>
+<p>(3) \(n\ge1\) で \(p_n^2-2q_n^2=1\) を示せ。</p>
+<p>(4) \(p_n+q_n\sqrt2=(1+\sqrt2)^{2^n}\) を示せ。</p>
+<p>(5) 誤差が二次収束することを示せ。</p></section><details class="solution" open><summary>解答・解説</summary>
+<p>解法の方針：平方根2を方程式 \(t^2-2=0\) の正の解とみなし、接線によって解を近似する。今回の漸化式はニュートン法と呼ばれる数値計算法である。誤差を平方の形に整理すると収束が分かり、分子・分母の平方差を計算するとペル方程式との関係も明らかになる。</p>
+<h4 class="step">準備：ニュートン法の漸化式はどこから来るか</h4>
+<p>関数 \(f(t)=t^2-2\) のグラフと横軸の正の交点の横座標は \(\sqrt2\) である。正の近似値 \(r_n\) における接線を引き、接線が横軸と交わる横座標を次の近似値とする。\(f'(t)=2t\) だから接線の方程式は</p>
+<p>\[y=f(r_n)+f'(r_n)(t-r_n)=r_n^2-2+2r_n(t-r_n).\]</p>
+<p>横軸との交点では \(y=0\) であり、\(r_n&gt;0\) なら傾き \(2r_n\ne0\) なので一意に解ける。</p>
+<p>\[\begin{aligned}0&amp;=r_n^2-2+2r_n(t-r_n),\\2r_nt&amp;=r_n^2+2,\\t&amp;=\frac{r_n^2+2}{2r_n}=\frac12\left(r_n+\frac2{r_n}\right).\end{aligned}\]</p>
+<p>これが問題の更新式である。最初の接線は \(r_0=1\) から \(r_1=3/2\) を、次の接線は \(r_1=3/2\) から \(r_2=17/12\) を与える。</p>
+<figure><svg viewBox="0 0 540 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="放物線y=x²−2とr0=1およびr1=3/2における接線。接線の横軸交点がそれぞれ次の近似値r1とr2。"><path d="M46 167H506l-7 -4m7 4l-7 4" class="axis"/><path d="M65 282V28" class="axis"/><path d="M60 246H65" class="axis"/><text x="52" y="251" text-anchor="end">-1</text><path d="M60 167H65" class="axis"/><text x="52" y="172" text-anchor="end">0</text><path d="M60 88H65" class="axis"/><text x="52" y="93" text-anchor="end">1</text><text x="510" y="160">t</text><text x="55" y="20">f(t)</text><polyline points="65.00,274.44 69.21,273.19 73.43,271.93 77.64,270.66 81.86,269.36 86.07,268.06 90.28,266.73 94.50,265.40 98.71,264.04 102.93,262.68 107.14,261.29 111.35,259.90 115.57,258.48 119.78,257.05 124.00,255.61 128.21,254.15 132.42,252.68 136.64,251.19 140.85,249.68 145.07,248.17 149.28,246.63 153.49,245.08 157.71,243.52 161.92,241.94 166.14,240.34 170.35,238.73 174.56,237.10 178.78,235.46 182.99,233.81 187.21,232.14 191.42,230.45 195.63,228.75 199.85,227.03 204.06,225.30 208.28,223.55 212.49,221.79 216.70,220.01 220.92,218.22 225.13,216.41 229.35,214.59 233.56,212.75 237.77,210.90 241.99,209.03 246.20,207.15 250.42,205.25 254.63,203.33 258.84,201.40 263.06,199.46 267.27,197.50 271.49,195.53 275.70,193.54 279.91,191.53 284.13,189.51 288.34,187.48 292.56,185.42 296.77,183.36 300.98,181.28 305.20,179.18 309.41,177.07 313.63,174.94 317.84,172.80 322.05,170.65 326.27,168.47 330.48,166.29 334.70,164.08 338.91,161.87 343.12,159.63 347.34,157.39 351.55,155.12 355.77,152.85 359.98,150.55 364.19,148.24 368.41,145.92 372.62,143.58 376.84,141.23 381.05,138.86 385.26,136.47 389.48,134.07 393.69,131.66 397.91,129.23 402.12,126.78 406.33,124.32 410.55,121.85 414.76,119.36 418.98,116.85 423.19,114.33 427.40,111.80 431.62,109.24 435.83,106.68 440.05,104.10 444.26,101.50 448.47,98.89 452.69,96.26 456.90,93.62 461.12,90.96 465.33,88.29 469.54,85.60 473.76,82.90 477.97,80.18 482.19,77.44 486.40,74.70" class="curve"/><path d="M65.00,277.60 L486.40,122.76" stroke="#ba6c20" stroke-width="1.8" fill="none"/><path d="M129.50,277.60 L486.40,80.89" stroke="#16816b" stroke-width="1.8" fill="none"/>
+<path d="M151.00,167.00 L151.00,246.00" stroke="#ba6c20" stroke-dasharray="4 3" fill="none"/><circle cx="151" cy="246" r="4.5" fill="#ba6c20"/><path d="M366.00,167.00 L366.00,147.25" stroke="#16816b" stroke-dasharray="4 3" fill="none"/><circle cx="366" cy="147.25" r="4.5" fill="#16816b"/>
+<circle cx="151" cy="167" r="3.2" fill="#182734"/><circle cx="329.1118318204309" cy="167" r="3.2" fill="#182734"/><circle cx="330.1666666666667" cy="167" r="3.2" fill="#182734"/><circle cx="366" cy="167" r="3.2" fill="#182734"/><text x="151" y="187" text-anchor="middle">r₀=1</text><text x="381" y="187" text-anchor="start">r₁=3/2</text><path d="M329.1118318204309 171L284.1118318204309 207" class="dash"/><text x="281.1118318204309" y="222" text-anchor="end">√2</text><path d="M330.1666666666667 163L298.1666666666667 113" class="dash"/><text x="295.1666666666667" y="108" text-anchor="end">r₂=17/12</text><text x="385" y="53">y=t²−2</text><text x="100" y="295" style="fill:#ba6c20">接線 r₀ → r₁</text><text x="315" y="295" style="fill:#16816b">接線 r₁ → r₂</text></svg><svg viewBox="0 0 540 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="平方根2と第2近似値17/12の拡大数直線"><text x="270" y="17" text-anchor="middle">横軸の拡大：1.414 ～ 1.417</text><path d="M50 54H490" class="axis"/><path d="M50 49v10 M490 49v10" class="axis"/><circle cx="81.322" cy="54" r="4" fill="#145a78"/><circle cx="441.111" cy="54" r="4" fill="#16816b"/><text x="81.322" y="43" text-anchor="middle">√2</text><text x="441.111" y="43" text-anchor="middle">r₂=17/12</text><text x="50" y="80" text-anchor="middle">1.414</text><text x="490" y="80" text-anchor="middle">1.417</text></svg><figcaption>実際の放物線と接線の交点。√2 と r₂ は非常に近いため、引出線と拡大数直線で区別する。縦軸は表示範囲の左端 t=0.8 に置いた補助軸。</figcaption></figure><h4 class="step">(1) 正値・単調性・有界性から収束を証明する</h4>
+<p>\(r_0=1&gt;0\) であり \(r_n&gt;0\) なら \(r_{n+1}=(r_n+2/r_n)/2&gt;0\) となる。帰納法により全ての項が正であり、更新式は常に定義される。次に \(\sqrt2\) との差を取る。</p>
+<p>\[\begin{aligned}r_{n+1}-\sqrt2&amp;=\frac{r_n^2+2}{2r_n}-\sqrt2\\&amp;=\frac{r_n^2-2\sqrt2\,r_n+2}{2r_n}\\&amp;=\frac{(r_n-\sqrt2)^2}{2r_n}\ge0.\end{aligned}\]</p>
+<p>従って初項 \(r_0=1\) は下側にあるが、\(n\ge1\) の項はすべて \(\sqrt2\) 以上である。さらに更新式は正の有理数を正の有理数に移すので、初項から帰納法で \(r_n\) は有理数である。\(\sqrt2\) は無理数（D-1 (1)）だから \(r_n=\sqrt2\) は不可能。よって \(n\ge1\) で \(r_n&gt;\sqrt2\) となる。</p>
+<p>\[\begin{aligned}r_{n+1}-r_n&amp;=\frac12\left(r_n+\frac2{r_n}\right)-r_n\\&amp;=\frac{2-r_n^2}{2r_n}&lt;0\qquad(n\ge1).\end{aligned}\]</p>
+<p>ここで分子は \(r_n&gt;\sqrt2\) により負、分母は正である。従って \(r_1,r_2,\ldots\) は下に \(\sqrt2\) で有界な狭義単調減少数列である。単調有界数列は収束するという定理を適用し、極限を \(L\ge\sqrt2&gt;0\) と置く。\(L\ne0\) なので逆数の極限法則も使える。</p>
+<p>\[\begin{aligned}L&amp;=\frac12\left(L+\frac2L\right),\\2L^2&amp;=L^2+2,\\L^2&amp;=2.\end{aligned}\]</p>
+<p>正の解を選ぶと \(\boxed{L=\sqrt2}\)。初項から全体が減少するわけではなく、\(r_1&gt;r_0\) であることに注意する。</p>
+<h4 class="step">(2)・(3) 分子・分母の漸化式と約分不要の証明</h4>
+<p>各 \(r_n\) は正の有理数なので、既約な正整数の分子・分母 \(p_n,q_n\) によって一意に表せる。初項は \((p_0,q_0)=(1,1)\)。更新式に代入すると</p>
+<p>\[\begin{aligned}r_{n+1}&amp;=\frac12\left(\frac{p_n}{q_n}+\frac{2q_n}{p_n}\right)\\&amp;=\frac{p_n^2+2q_n^2}{2p_nq_n}.\end{aligned}\]</p>
+<p>この右辺が既約であることを示さない限り、分子・分母をそのまま次の \(p_{n+1},q_{n+1}\) とすることはできない。そこで約分前の分子と分母を \(P=p_n^2+2q_n^2,\ Q=2p_nq_n\) として、その平方差を計算する。</p>
+<p>\[\begin{aligned}P^2-2Q^2&amp;=(p_n^2+2q_n^2)^2-2(2p_nq_n)^2\\&amp;=p_n^4+4p_n^2q_n^2+4q_n^4-8p_n^2q_n^2\\&amp;=p_n^4-4p_n^2q_n^2+4q_n^4\\&amp;=(p_n^2-2q_n^2)^2.\end{aligned}\]</p>
+<p>初項の平方差は \(p_0^2-2q_0^2=-1\)。ある \(n\ge0\) で \(p_n^2-2q_n^2=\pm1\) と仮定すると \(P^2-2Q^2=1\)。\(P,Q\) の正の公約数 \(g\) があれば \(g^2\mid1\) なので \(g=1\)。また \(P,Q&gt;0\) だから、約分前の分数が既に正の既約分数である。従って</p>
+<p>\[\boxed{\begin{cases}p_{n+1}=p_n^2+2q_n^2,\\q_{n+1}=2p_nq_n\end{cases}}\]</p>
+<p>となり、同時に \(p_{n+1}^2-2q_{n+1}^2=1\) が従う。帰納法で全ての \(n\ge0\) に対して漸化式が成立し、\(n\ge1\) では</p>
+<p>\[\boxed{p_n^2-2q_n^2=1.}\]</p>
+<p>初項だけは右辺が−1となる。既約性と平方差の保存を同じ帰納段階で証明したので、約分を仮定する循環論法になっていない。</p>
+<h4 class="step">(4) 累乗の指数が毎回2倍になることを示す</h4>
+<p>(2) の漸化式をまとめると</p>
+<p>\[\begin{aligned}p_{n+1}+q_{n+1}\sqrt2&amp;=p_n^2+2q_n^2+2p_nq_n\sqrt2\\&amp;=(p_n+q_n\sqrt2)^2.\end{aligned}\]</p>
+<p>初項は \(p_0+q_0\sqrt2=1+\sqrt2=(1+\sqrt2)^{2^0}\)。ある \(n\) で \(p_n+q_n\sqrt2=(1+\sqrt2)^{2^n}\) が成り立つなら</p>
+<p>\[\begin{aligned}p_{n+1}+q_{n+1}\sqrt2&amp;=\left((1+\sqrt2)^{2^n}\right)^2\\&amp;=(1+\sqrt2)^{2^{n+1}}.\end{aligned}\]</p>
+<p>従って数学的帰納法から</p>
+<p>\[\boxed{p_n+q_n\sqrt2=(1+\sqrt2)^{2^n}\quad(n\ge0).}\]</p>
+<p>D-1 の近似分数は指数を1ずつ増やしたのに対し、ニュートン法では指数が毎回2倍になる。D-1 の添字を \(j\) とすれば、ニュートン法の第 \(n\) 項は D-1 の第 \(j=2^n\) 項に一致する。具体的に</p>
+<p>\[\begin{array}{c|r|r|r}n&amp;2^n&amp;p_n&amp;q_n\\\hline0&amp;1&amp;1&amp;1\\1&amp;2&amp;3&amp;2\\2&amp;4&amp;17&amp;12\\3&amp;8&amp;577&amp;408\\4&amp;16&amp;665857&amp;470832\end{array}\]</p>
+<p>例えば \(p_3=17^2+2\cdot12^2=577,\ q_3=2\cdot17\cdot12=408\)、次は \(p_4=577^2+2\cdot408^2=665857,\ q_4=2\cdot577\cdot408=470832\) である。</p>
+<h4 class="step">(5) 二次収束の定義と誤差の評価</h4>
+<p>絶対誤差を \(e_n=|r_n-\sqrt2|\) と置く。(1) で得た平方の式では右辺が正なので、初項の誤差が下側であっても</p>
+<p>\[e_{n+1}=\frac{e_n^2}{2r_n}\qquad(n\ge0).\]</p>
+<p>無理数性により \(e_n&gt;0\) なので割り算ができる。\(r_n\to\sqrt2\) から</p>
+<p>\[\boxed{\lim_{n\to\infty}\frac{e_{n+1}}{e_n^2}=\frac1{2\sqrt2}.}\]</p>
+<p>誤差が0へ収束し、次の誤差を前の誤差の平方で割った比 \(e_{n+1}/e_n^2\) が正の有限値に収束するとき、二次収束するという（数値解析の用語）。特に \(n\ge1\) なら \(r_n&gt;\sqrt2\) なので</p>
+<p>\[0&lt;e_{n+1}&lt;\frac{e_n^2}{2\sqrt2}.\]</p>
+<p>これを数値で確認する。D-4 (4) の誤差公式に添字 \(2^n\) を代入すれば、桁落ち（近い小数同士を引いて精度が失われること）を避けて計算できる。</p>
+<p>\[e_n=\frac{2\sqrt2}{(1+\sqrt2)^{2^{n+1}}-(-1)^{2^n}}.\]</p>
+<p>\[\begin{array}{c|c|r}n&amp;r_n&amp;e_n\text{（概数）}\\\hline0&amp;1&amp;4.1421\times10^{-1}\\1&amp;3/2&amp;8.5786\times10^{-2}\\2&amp;17/12&amp;2.4531\times10^{-3}\\3&amp;577/408&amp;2.1239\times10^{-6}\\4&amp;665857/470832&amp;1.5949\times10^{-12}\end{array}\]</p>
+<p>誤差の指数部分が急速に増えるのは、毎回の誤差がほぼ前回の誤差の平方に比例するからである。D-4 の連分数の一段ずつの更新よりも、ニュートン法では少ない更新回数で高精度な近似が得られる。ただし分子・分母も非常に急速に大きくなる。</p>
+<section class="answer"><h3>答え</h3><p>(1) \(\boxed{r_n\to\sqrt2}\)（第1項以降は狭義減少）。</p>
+<p>(2) \(p_0=q_0=1,\ p_{n+1}=p_n^2+2q_n^2,\ q_{n+1}=2p_nq_n\)。</p>
+<p>(3) \(\boxed{p_n^2-2q_n^2=1\quad(n\ge1)}\)。</p>
+<p>(4) \(\boxed{p_n+q_n\sqrt2=(1+\sqrt2)^{2^n}}\)。</p>
+<p>(5) \(\boxed{\lim_{n\to\infty}e_{n+1}/e_n^2=1/(2\sqrt2)}\) で二次収束する。</p>
+</section><p class="note">タイトル：ニュートン法とペル方程式 ― 接線による更新・平方差の保存・指数倍増と二次収束</p></details></article>
+<article id="D-6"><h2>D-6　有理近似の精度の理論的限界</h2><div class="meta"><span class="stars" aria-label="難易度 5/5">★★★★★</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>正整数 \(p,q\) に対し \(E(p,q)=q^2|\sqrt2-p/q|\) とする。</p>
+<p>(1) \(E(p,q)\ge1/(\sqrt2+p/q)\) を示せ。</p>
+<p>(2) \(q_n\to\infty,\ p_n/q_n\to\sqrt2\) の任意の正整数列に対し \(\liminf E(p_n,q_n)\ge1/(2\sqrt2)\) を示せ。</p>
+<p>(3) \(\liminf_{q\to\infty}\min_{p\in\mathbb Z_{&gt;0}}E(p,q)=1/(2\sqrt2)\) を示せ。ここで \(\liminf\) は下極限（以後の項の下限の極限）である。</p></section><details class="solution" open><summary>解答・解説</summary>
+<p>解法の方針：D-2 ではペル型の特定の近似分数について、分母の平方を掛けた誤差が一定値に収束することを示した。本問では任意の有理数に対して、その定数より漸近的に小さな誤差を達成できないことを証明する。重要なのは、すべての分母に対する下界と、ある部分列での上界を別々に示すことである。</p>
+<h4 class="step">(1) 整数の平方差から誤差の下界を得る</h4>
+<p>正整数 \(p,q\) に対して \(E(p,q)=q^2|\sqrt2-p/q|\) を規格化誤差と呼ぶ。ここでは \(p,q\) が互いに素であるという仮定はない。分母が正なので \(p/q+\sqrt2&gt;0\)。有理化すると</p>
+<p>\[\begin{aligned}E(p,q)&amp;=q^2\left|\sqrt2-\frac pq\right|\\&amp;=q^2\frac{|(\sqrt2-p/q)(\sqrt2+p/q)|}{\sqrt2+p/q}\\&amp;=q^2\frac{|2-p^2/q^2|}{\sqrt2+p/q}\\&amp;=\frac{|p^2-2q^2|}{\sqrt2+p/q}.\end{aligned}\]</p>
+<p>分子の \(p^2-2q^2\) は整数である。もし0であれば \((p/q)^2=2\)、正値から \(p/q=\sqrt2\) となるが、D-1 (1) で証明した \(\sqrt2\) の無理性に反する。従って分子の絶対値は1以上である。</p>
+<p>\[\boxed{E(p,q)\ge\frac1{\sqrt2+p/q}.}\]</p>
+<p>等号が成り立つのは \(p^2-2q^2=\pm1\) のときに限る。ペル方程式の解が特別に精度のよい近似を与える理由は、この整数の絶対値を最小値1にできる点にある。ただし右辺の値は \(p/q\) に依存するため、全ての有限の分母について定数 \(1/(2\sqrt2)\) 以上になるという主張ではない。</p>
+<h4 class="step">準備：下極限の意味（大学数学への発展）</h4>
+<p>通常の極限は数列の全ての項が一つの値へ近づくことを要求する。下極限は、数列の十分後ろの部分でどれほど小さい値に近づけるかを表す。これは高校数学の通常の範囲を超える概念なので、必要な定義と性質を確認しておく。</p>
+<p>下に有界な実数列 \(a_n\) に対し、\(A_N=\inf\{a_n:n\ge N\}\) と置く。\(\inf\) は下限、すなわち集合の全要素以下となる数の中で最大の数を表す。最小値と違い、集合の要素として実現される必要はない。例えば \(\{1,1/2,1/3,\ldots\}\) の下限は0である。</p>
+<p>\[\liminf_{n\to\infty}a_n:=\lim_{N\to\infty} A_N.\]</p>
+<p>\(N\) を増やすと下限を取る集合が小さくなるので \(A_{N+1}\ge A_N\)。従って \(A_N\) は上に有界なら収束し、上に有界でなければ \(+\infty\) に発散する。この意味で下極限は拡張実数として定義できる。例えば \(a_n=2+(-1)^n\) は1と3を繰り返すので普通の極限はないが、どの末尾集合の下限も1であり、下極限は1である。以下では非負数列だけを扱う。</p>
+<h4 class="step">(2) 任意の収束する有理近似列についての下界</h4>
+<p>ここで \(p_n,q_n\) は D-1 の特定の数列とは限らず、問題の仮定 \(q_n\to\infty,\ p_n/q_n\to\sqrt2\) を満たす任意の正整数列である。(1) の不等式を各項に適用する。</p>
+<p>\[E(p_n,q_n)\ge b_n:=\frac1{\sqrt2+p_n/q_n}.\]</p>
+<p>\(p_n/q_n\to\sqrt2\) なので分母は \(2\sqrt2&gt;0\) に収束する。従って \(b_n\to C:=1/(2\sqrt2)\) である。任意の正数 \(\delta\) を取ると、収束の定義によりある正整数 \(N_0\) が存在して</p>
+<p>\[n\ge N_0\quad\Longrightarrow\quad E(p_n,q_n)\ge b_n&gt;C-\delta.\]</p>
+<p>そこで \(N\ge N_0\) とすれば、それ以降の全項が \(C-\delta\) より大きいため、その下限も \(C-\delta\) 以上である。下限が実際に達成されるとは限らないので、ここでは広義不等号を用いる。</p>
+<p>\[\inf_{n\ge N}E(p_n,q_n)\ge C-\delta.\]</p>
+<p>\(N\to\infty\) とすれば \(\liminf E(p_n,q_n)\ge C-\delta\)。これは任意の \(\delta&gt;0\) について成立するので \(\delta\) を0に近づけて</p>
+<p>\[\boxed{\liminf_{n\to\infty}E(p_n,q_n)\ge\frac1{2\sqrt2}.}\]</p>
+<p>なおこの不等式そのものには \(p_n/q_n\to\sqrt2\) が本質的で、分母の発散は次の小問で近似の精度を考える際の条件となる。</p>
+<h4 class="step">(3) 各分母に対する最小値を定義する</h4>
+<p>正整数 \(q\) ごとに \(M(q)=\min_{p\in\mathbb Z_{&gt;0}}E(p,q)\) とおく。まず最小値が存在することを示す。\(q\) を固定すると</p>
+<p>\[E(p,q)=q^2\left|\sqrt2-\frac pq\right|=q|q\sqrt2-p|.\]</p>
+<p>従って \(q\sqrt2\) に最も近い正整数 \(p\) を選べばよい。床関数 \(\lfloor t\rfloor\) は \(t\) 以下の最大の整数である。\(k=\lfloor q\sqrt2\rfloor\) とおけば \(k\le q\sqrt2&lt;k+1\)。\(q\ge1\) より \(q\sqrt2&gt;1\) なので \(k\ge1\)。この二つの整数 \(k,k+1\) はともに正整数であり、他の整数は少なくとも一方より遠くなる。距離の和が1なので近い方との距離は \(1/2\) 以下である。実際に</p>
+<p>\[p(q)=\left\lfloor q\sqrt2+\frac12\right\rfloor,\qquad |q\sqrt2-p(q)|\le\frac12.\]</p>
+<p>ちょうど中点にある場合もこの選び方で最小値を取る（本問では無理性により中点にはならない）。従って最小値が存在し \(M(q)=E(p(q),q)\) となる。また</p>
+<p>\[0\le\left|\sqrt2-\frac{p(q)}q\right|\le\frac1{2q}\longrightarrow0.\]</p>
+<p>よって \(p(q)/q\to\sqrt2\)。分母は \(q=1,2,\ldots\) と全ての正整数を順に取って無限大へ発散する。従って (2) の仮定を満たすので</p>
+<p>\[\boxed{\liminf_{q\to\infty}M(q)\ge C.}\]</p>
+<p>ここまでで、特定のペル型分母だけでなく全ての分母にわたる下界を証明した。</p>
+<h4 class="step">ペル型の部分列を使った反対向きの評価</h4>
+<p>次に D-1 の累乗で作った正整数係数を、任意列との混同を避けるため \(P_j,Q_j\) と書く。</p>
+<p>\[P_j+Q_j\sqrt2=(1+\sqrt2)^j\quad(j\ge1).\]</p>
+<p><a href="#D-1">D-1 (2)〜(4)</a> により平方差が ±1、分母は狭義増加して無限大へ発散し、近似分数は平方根2に収束する。さらに <a href="#D-2">D-2 (3)</a> で規格化誤差の極限を求めた。従って</p><p>\[E(P_j,Q_j)=\frac1{P_j/Q_j+\sqrt2}\longrightarrow C.\]</p>
+<p>\(M(Q_j)\) は分母を \(Q_j\) に固定した最小値なので、候補 \(P_j\) を選んだときの値以下である。</p>
+<p>\[M(Q_j)\le E(P_j,Q_j).\]</p>
+<p>任意の正数 \(\delta\) に対して十分大きな \(j\) では右辺が \(C+\delta\) より小さくなる。さらに \(Q_j\to\infty\) だから、任意の正整数 \(N\) に対して \(Q_j\ge N\) かつその不等式を満たす \(j\) が存在する。よって</p>
+<p>\[\inf_{q\ge N}M(q)\le M(Q_j)\le E(P_j,Q_j)&lt;C+\delta.\]</p>
+<p>左辺の \(N\to\infty\) の極限を取り、次に \(\delta\to0\) とすれば \(\liminf_{q\to\infty}M(q)\le C\)。この議論は「全体の下極限は任意の部分列の下極限以下」という性質の直接的な証明でもある。先ほど得た下界と合わせて</p>
+<p>\[\boxed{\liminf_{q\to\infty}\min_{p\in\mathbb Z_{&gt;0}}q^2\left|\sqrt2-\frac pq\right|=\frac1{2\sqrt2}.}\]</p>
+<figure><svg viewBox="0 0 550 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="分母1から55の規格化最小誤差の散布図。ペル型の分母1,2,5,12,29の点は定数1/(2√2)に近づく。縦軸2より大きい点は上端に矢印で表示。"><path d="M55 22V225H515" class="axis"/><path d="M55 225H508" class="gridline"/><text x="45" y="230" text-anchor="end">0</text><path d="M55 175H508" class="gridline"/><text x="45" y="180" text-anchor="end">0.5</text><path d="M55 125H508" class="gridline"/><text x="45" y="130" text-anchor="end">1</text><path d="M55 75H508" class="gridline"/><text x="45" y="80" text-anchor="end">1.5</text><path d="M55 25H508" class="gridline"/><text x="45" y="30" text-anchor="end">2</text><path d="M55 189.64466094067262H508" stroke="#ba6c20" stroke-dasharray="5 4" fill="none"/><circle cx="55.00" cy="183.58" r="5" fill="#ba6c20"/><circle cx="63.20" cy="190.69" r="5" fill="#ba6c20"/><circle cx="71.40" cy="152.21" r="3.1" fill="#145a78"/><circle cx="79.60" cy="87.74" r="3.1" fill="#145a78"/><circle cx="87.80" cy="189.47" r="5" fill="#ba6c20"/><path d="M93 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><circle cx="104.20" cy="154.65" r="3.1" fill="#145a78"/><path d="M109.39999999999999 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M117.6 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><circle cx="128.80" cy="82.86" r="3.1" fill="#145a78"/><path d="M134 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><circle cx="145.20" cy="189.68" r="5" fill="#ba6c20"/><path d="M150.39999999999998 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M158.6 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M166.79999999999998 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M175 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><circle cx="186.20" cy="154.23" r="3.1" fill="#145a78"/><path d="M191.39999999999998 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M199.6 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M207.79999999999998 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M216 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M224.2 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M232.39999999999998 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><circle cx="243.60" cy="83.70" r="3.1" fill="#145a78"/><path d="M248.79999999999998 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M257 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M265.2 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M273.4 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><circle cx="284.60" cy="189.64" r="5" fill="#ba6c20"/><path d="M289.79999999999995 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M298 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M306.2 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M314.4 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M322.59999999999997 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M330.79999999999995 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M339 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M347.2 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M355.4 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M363.59999999999997 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M371.79999999999995 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><circle cx="383.00" cy="154.30" r="3.1" fill="#145a78"/><path d="M388.2 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M396.4 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M404.59999999999997 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M412.79999999999995 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M420.99999999999994 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M429.2 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M437.4 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M445.59999999999997 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M453.79999999999995 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M461.99999999999994 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M470.2 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M478.4 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M486.59999999999997 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><path d="M494.79999999999995 32l3 -5 3 5" stroke="#9ca3af" fill="none"/><text x="55" y="246" text-anchor="middle">1</text><text x="128.8" y="246" text-anchor="middle">10</text><text x="210.79999999999998" y="246" text-anchor="middle">20</text><text x="292.79999999999995" y="246" text-anchor="middle">30</text><text x="374.79999999999995" y="246" text-anchor="middle">40</text><text x="456.79999999999995" y="246" text-anchor="middle">50</text><text x="497.79999999999995" y="246" text-anchor="middle">55</text><text x="55" y="15">M(q)</text><text x="519" y="246">q</text><text x="310" y="181.64466094067262" style="fill:#ba6c20">1/(2√2)</text><text x="280" y="272" text-anchor="middle">上端の印：M(q)&gt;2</text></svg><figcaption>分母ごとの最小規格化誤差 M(q)（1≦q≦55）。橙は平方差の絶対値が1となる点。有限範囲の図は下極限の証明ではないが、全体の極限と最良近似の部分列の違いを示す。</figcaption></figure><p>橙色の点はペル型の分母に対応する。例えば \(q=2\) では \(p=3\)、規格化誤差は \(6-4\sqrt2\approx0.3431\) であり、定数 \(C\approx0.3536\) より小さい。下極限の主張は各有限の分母で \(M(q)\ge C\) という意味ではない。</p>
+<h4 class="step">補足：通常の極限との違い</h4>
+<p>全ての分母について \(M(q)\) が \(C\) に近づくわけでもない。実際、\(q=2Q_j\) とすると、十分大きな \(j\) では \(|2Q_j\sqrt2-2P_j|&lt;1/2\) となる。これは D-1 の誤差公式から \(|Q_j\sqrt2-P_j|=(1+\sqrt2)^{-j}\to0\) となるためである。従って最も近い整数は \(2P_j\) であり、</p>
+<p>\[M(2Q_j)=E(2P_j,2Q_j)=4E(P_j,Q_j)\longrightarrow4C.\]</p>
+<p>一方、同じ理由で十分大きな \(j\) では \(P_j\) が \(Q_j\sqrt2\) の最近整数なので \(M(Q_j)=E(P_j,Q_j)\to C\)。\(C\ne4C\) であるから通常の極限は存在しない。ここで既約性を要求していないという問題の条件が、2倍した分子・分母を使える理由である。このように下極限は、分母を自由に選べる場合の漸近的な最良精度を表している。</p>
+<section class="answer"><h3>答え</h3><p>(1) \(\boxed{E(p,q)\ge1/(\sqrt2+p/q)}\)（等号は \(p^2-2q^2=\pm1\)）。</p>
+<p>(2) \(\boxed{\liminf_{n\to\infty}E(p_n,q_n)\ge1/(2\sqrt2)}\)。</p>
+<p>(3) \[\boxed{\liminf_{q\to\infty}\min_{p\in\mathbb Z_{&gt;0}}E(p,q)=\frac1{2\sqrt2}}\]</p>
+</section><p class="note">タイトル：有理近似の精度の理論的限界 ― 整数の平方差・最近整数・ペル型部分列による下極限の決定</p></details></article><nav class="chapter" aria-label="章の移動"><a href="index.html">目次</a><a href="a.html">A</a><a href="b.html">B</a><a href="c.html">C</a><strong aria-current="page">D</strong><a href="e.html">E</a><a href="f.html">F</a></nav></main><footer class="wrap"><a href="index.html">全36題の目次へ</a></footer><script>document.getElementById('openAll').addEventListener('click',()=>document.querySelectorAll('details').forEach(d=>d.open=true));document.getElementById('closeAll').addEventListener('click',()=>document.querySelectorAll('details').forEach(d=>d.open=false));</script></body></html>
