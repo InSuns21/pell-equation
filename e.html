@@ -1,21 +1,155 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script><title>E — 合同式・負のペル方程式・一般化 | ペル方程式</title></head><body><header><div class="wrap"><a href="index.html">ペル方程式の総合研究</a><p class="eyebrow">THEME E / 6題</p><h1>合同式・負のペル方程式・一般化</h1><p>合同式による不存在証明、符号の異なるノルム、複数の解系列を学ぶ。</p></div></header><main class="wrap"><nav class="chapter" aria-label="章の移動"><a href="index.html">目次</a><a href="a.html">A</a><a href="b.html">B</a><a href="c.html">C</a><a href="d.html">D</a><strong aria-current="page">E</strong><a href="f.html">F</a></nav><div class="toc" aria-label="問題へのリンク"><a href="#E-1">E-1</a><a href="#E-2">E-2</a><a href="#E-3">E-3</a><a href="#E-4">E-4</a><a href="#E-5">E-5</a><a href="#E-6">E-6</a></div><p class="note">難易度：★★＝標準、★★★＝難関、★★★★＝最難関、★★★★★＝発展。</p><button type="button" id="openAll">すべて開く</button><button type="button" id="closeAll">すべて閉じる</button><article id="E-1"><h2>E-1　ブラーマグプタの恒等式</h2><div class="meta"><span class="stars" aria-label="難易度 3/5">★★★☆☆</span>　<a href="https://mathclinic314.com/ペル方程式３/">1998年度 お茶の水女子大学後期を参考にした再構成</a></div><section class="problem"><h3>問題</h3><p>(1) \((x^2-Dy^2)(z^2-Dt^2)=(xz+Dyt)^2-D(xt+yz)^2\) を示せ。(2) \(x^2-2y^2=-1\) が無限個の正整数解を持つことを示せ。(3) \(x&gt;100\) の正整数解を1組求めよ。</p></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)　恒等式</h4><p>右辺を展開して \[\begin{aligned}&amp;x^2z^2+2Dxzyt+D^2y^2t^2\\&amp;\quad-Dx^2t^2-2Dxtyz-Dy^2z^2\\&amp;=x^2(z^2-Dt^2)-Dy^2(z^2-Dt^2).\end{aligned}\] これが左辺である。</p>
-<h4 class="step">(2)　解の合成</h4><p>\((1,1)\) はノルム \(-1\)、\((3,2)\) はノルム1。(1)で合成すると \[(x,y)\mapsto(3x+4y,2x+3y)\] はノルム \(-1\) を保つ。両成分が正で狭義増加するため無限個の相異なる解が得られる。</p><p>(1) に \(D=2,z=3,t=2\) を代入すれば
-\[(3x+4y)^2-2(2x+3y)^2=(x^2-2y^2)(9-8)=-1.\]
-正整数解では \(3x+4y&gt;x,\ 2x+3y&gt;y\) だから毎回異なる大きい解を作る。</p>
-<h4 class="step">(3)　具体解</h4><p>\((1,1)\) から \((7,5),(41,29),(239,169)\) と生成される。実際 \(239^2-2\cdot169^2=57121-57122=-1\)。</p><p>\[\begin{array}{c|r|r}n&amp;x&amp;y\\\hline0&amp;1&amp;1\\1&amp;3+4=7&amp;2+3=5\\2&amp;21+20=41&amp;14+15=29\\3&amp;123+116=239&amp;82+87=169\end{array}\]
-第3回の変換で \(x&gt;100\) が実現する。</p><section class="answer"><h3>答え</h3><p>\[\boxed{(x,y)=(239,169)\text{ など}}\]</p></section><p class="note">タイトル：ブラーマグプタの恒等式 ― ペル方程式のテーマ別演習</p></details></article>
-<article id="E-2"><h2>E-2　負のペル方程式の不存在</h2><div class="meta"><span class="stars" aria-label="難易度 3/5">★★★☆☆</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>(1) \(x^2-3y^2=-1\) に整数解がないことを示せ。(2) \(x^2-7y^2=-1\) について同様に示せ。(3) \(D\) が4で割って3余る素因数を持つなら、\(x^2-Dy^2=-1\) は整数解を持たないことを示せ。</p></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)　法3</h4><p>法3で \(x^2\equiv2\)。平方剰余は \(0,1\) だけだから矛盾。</p><p>法3で \(x\) の代表元 \(0,1,2\) を平方すると \(0,1,1\)。元の式は \(x^2=3y^2-1\) より \(x^2\equiv2\pmod3\) を要求するので両立しない。</p>
-<h4 class="step">(2)　法7</h4><p>法7で \(x^2\equiv6\)。平方剰余は \(0,1,2,4\) だけなので矛盾。</p><p>\[\begin{array}{c|rrrrrrr}x\bmod7&amp;0&amp;1&amp;2&amp;3&amp;4&amp;5&amp;6\\\hline x^2\bmod7&amp;0&amp;1&amp;4&amp;2&amp;2&amp;4&amp;1\end{array}\]
-\(x^2=7y^2-1\equiv6\pmod7\) は表に存在しない。</p>
-<h4 class="step">(3)　一般の素数</h4><p>\(D\) の素因数を \(p=4k+3\) とする。仮に整数解があれば \(x^2\equiv-1\pmod p\) で \(p\nmid x\)。フェルマーの小定理（素数 \(p\) に対し \(p\nmid x\) なら \(x^{p-1}\equiv1\)）より \[1\equiv x^{p-1}=(x^2)^{(p-1)/2}\equiv(-1)^{2k+1}=-1\pmod p.\] 奇素数 \(p\) に対してこれは矛盾。</p>
-<p>補足：小定理の必要部分は、\(x,2x,\ldots,(p-1)x\) が法 \(p\) の非零剰余を並べ替えたものなので、積を比較して \((p-1)!\) を約することで従う。</p><p>小定理の必要な部分を証明する。\(ix\equiv jx\pmod p\) なら \(p\nmid x\) より \(i\equiv j\pmod p\)。よって \(x,2x,\ldots,(p-1)x\) は法 \(p\) の非零剰余をすべて一度ずつ取る。その積を比較して
-\[x^{p-1}(p-1)!\equiv(p-1)!\pmod p.\]
-\(p\) は素数で \((p-1)!\) を割らないから約分でき、\(x^{p-1}\equiv1\pmod p\) を得る。</p><section class="answer"><h3>答え</h3><p>\[\boxed{D\text{ が }p\equiv3\pmod4\text{ の素因数を持つなら整数解なし}}\]</p></section><p class="note">タイトル：負のペル方程式の不存在 ― ペル方程式のテーマ別演習</p></details></article>
-<article id="E-3"><h2>E-3　平方根5と負のペル方程式</h2><div class="meta"><span class="stars" aria-label="難易度 4/5">★★★★☆</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>\(x^2-5y^2=-1\) について、(1) \(x\) が最小の正整数解を求めよ。(2) 全正整数解を求めよ。(3) \(x^2-5y^2=1\) の全正整数解も求めよ。</p></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)　基本解</h4><p>\(y=1\) で \(x^2=4\) なので基本解は \((2,1)\)。</p><p>正整数 \(y\ge1\) では \(x=\sqrt{5y^2-1}\) は増加する。従って \(y=1\) で実現する \((2,1)\) は \(x\) も最小にする。</p>
-<h4 class="step">(2)・(3)　符号を含む全解</h4><p>\(G_5=\{a+b\sqrt5&gt;0:a,b\in\mathbb Z,\ a^2-5b^2=\pm1\}\) とする。B-5と同様に積・逆数で閉じている。\(g&gt;1,\ N(g)=e=\pm1\) なら \[a=(g+e/g)/2&gt;0,\quad b=(g-e/g)/(2\sqrt5)&gt;0.\] 従って \(b\ge1\)。\(a=1\) なら \(1-5b^2\le-4\) でノルムが \(\pm1\) にならず、\(a\ge2\)。ゆえに最小の \(g&gt;1\) は \(\eta=2+\sqrt5\)。任意の \(g\in G_5\) は整数 \(k\) を選び \(1\le g/\eta^k&lt;\eta\) とでき、最小性により商は1。</p><p>\(N(a+b\sqrt5)=a^2-5b^2\) と定義する。積の係数は \((ac+5bd,ad+bc)\)、逆数の係数は \(N(g)(a,-b)\) で、いずれも整数。ノルムは \(\pm1\) に保たれる。\(g&gt;1\) なら \(g-1/g&gt;0\) なので \(a,b&gt;0\)。\(a=1\) では \(|1-5b^2|\ge4\)、従って \(a\ge2\)。最小元は下限を実現する \(2+\sqrt5\) である。</p>
-<p>正整数解では \(k&gt;0\)、ノルムは \((-1)^k\)。奇数と偶数に分ける。</p><p>例えば
-\[\begin{aligned}(2+\sqrt5)^2&amp;=9+4\sqrt5,\\(2+\sqrt5)^3&amp;=38+17\sqrt5.\end{aligned}\]
-それぞれ \(9^2-5\cdot4^2=1,\ 38^2-5\cdot17^2=-1\)。逆向きには正の指数の累乗の係数は正であり、指数の偶奇によってノルムの符号が決まる。</p><section class="answer"><h3>答え</h3><p>\[\boxed{\begin{aligned}x^2-5y^2=-1:&amp;\ x+y\sqrt5=(2+\sqrt5)^{2n+1},\\x^2-5y^2=1:&amp;\ x+y\sqrt5=(2+\sqrt5)^{2n+2}\end{aligned}\quad(n\ge0)}\]</p></section><p class="note">タイトル：平方根5と負のペル方程式 ― ペル方程式のテーマ別演習</p></details></article>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script><title>E — 合同式・負のペル方程式・一般化 | ペル方程式</title></head><body><header><div class="wrap"><a href="index.html">ペル方程式の総合研究</a><p class="eyebrow">THEME E / 6題</p><h1>合同式・負のペル方程式・一般化</h1><p>合同式による不存在証明、符号の異なるノルム、複数の解系列を学ぶ。</p></div></header><main class="wrap"><nav class="chapter" aria-label="章の移動"><a href="index.html">目次</a><a href="a.html">A</a><a href="b.html">B</a><a href="c.html">C</a><a href="d.html">D</a><strong aria-current="page">E</strong><a href="f.html">F</a></nav><div class="toc" aria-label="問題へのリンク"><a href="#E-1">E-1</a><a href="#E-2">E-2</a><a href="#E-3">E-3</a><a href="#E-4">E-4</a><a href="#E-5">E-5</a><a href="#E-6">E-6</a></div><p class="note">難易度：★★＝標準、★★★＝難関、★★★★＝最難関、★★★★★＝発展。</p><button type="button" id="openAll">すべて開く</button><button type="button" id="closeAll">すべて閉じる</button><article id="E-1"><h2>E-1　ブラーマグプタの恒等式</h2><div class="meta"><span class="stars" aria-label="難易度 3/5">★★★☆☆</span>　<a href="https://mathclinic314.com/ペル方程式３/">1998年度 お茶の水女子大学後期を参考にした再構成</a></div><p class="note">参考元の公開問題文を<a href="https://spherical-harmonics.hateblo.jp/entry/Ocha/1998/Rigaku_1">別の公開資料</a>でも照合。元題は恒等式の証明と、負のペル方程式の解の無限性・具体例を問う2小問。本教材では後半を (2)・(3) に分け、係数 n を D と表記し、ノルムと合成の説明を追加した再構成。大学公式原本未照合。</p><section class="problem"><h3>問題</h3><p>(1) 実数 D,x,y,z,t に対して  \((x^2-Dy^2)(z^2-Dt^2)=(xz+Dyt)^2-D(xt+yz)^2\) を示せ。</p>
+<p>(2) \(x^2-2y^2=-1\) が無限個の正整数解を持つことを示せ。</p>
+<p>(3) \(x&gt;100\) の正整数解を1組求めよ。</p></section><details class="solution" open><summary>解答・解説</summary>
+<p>解法の方針：二つの平方差の積が、再び同じ形の平方差として表せれば、既知の整数解から新しい整数解を作れる。(1) の恒等式を証明し、(2) では右辺が−1の解に右辺が1の解を組み合わせることで、右辺を変えずに解を大きくする。</p>
+<h4 class="step">(1) ブラーマグプタの恒等式の証明</h4>
+<p>示すべき式は文字 \(D,x,y,z,t\) の多項式の恒等式であり、これらが実数であれば成り立つ。まず右辺の二つの平方を展開する。</p>
+<p>\[\begin{aligned}&amp;(xz+Dyt)^2-D(xt+yz)^2\\&amp;=x^2z^2+2Dxzyt+D^2y^2t^2\\&amp;\quad-Dx^2t^2-2Dxtyz-Dy^2z^2\\&amp;=x^2z^2-Dx^2t^2-Dy^2z^2+D^2y^2t^2.\end{aligned}\]</p>
+<p>交差項 \(2Dxzyt\) と \(-2Dxtyz\) は打ち消し合う。残る4項を \(x^2\) を含む2項と \(-Dy^2\) を含む2項にまとめる。</p>
+<p>\[\begin{aligned}&amp;x^2z^2-Dx^2t^2-Dy^2z^2+D^2y^2t^2\\&amp;=x^2(z^2-Dt^2)-Dy^2(z^2-Dt^2)\\&amp;=(x^2-Dy^2)(z^2-Dt^2).\end{aligned}\]</p>
+<p>これで左辺と一致した。この恒等式はブラーマグプタの恒等式と呼ばれる。</p>
+<h4 class="step">恒等式が解の合成を可能にする理由</h4>
+<p>ここからは \(D\) を正の非平方整数とする。整数係数の数 \(u=x+y\sqrt D\) に対して、平方根の符号を反転した数 \(\bar u=x-y\sqrt D\) を共役と呼ぶ。また、積 \(N(u)=u\bar u=x^2-Dy^2\) をノルムと呼ぶ。</p>
+<p><a href="a.html#A-5">A-5 (1)</a> では D=2 の場合に累乗の乗算から係数の加法公式を得た。一般の D でも、整数係数の数の積は次のように計算できる。</p><p>\[\begin{aligned}u&amp;=x+y\sqrt D,\quad v=z+t\sqrt D,\\uv&amp;=(xz+Dyt)+(xt+yz)\sqrt D,\\\overline{uv}&amp;=(xz+Dyt)-(xt+yz)\sqrt D\\&amp;=(x-y\sqrt D)(z-t\sqrt D)=\bar u\bar v.\end{aligned}\]</p>
+<p>従ってノルムの積について</p>
+<p>\[N(uv)=(uv)\overline{uv}=u\bar u\,v\bar v=N(u)N(v)\]</p>
+<p>が成立する。(1) はこの性質を整数係数で書いたものである。特に \(x^2-Dy^2=A,\ z^2-Dt^2=B\) なら</p>
+<p>\[(X,Y)=(xz+Dyt,\ xt+yz)\quad\Longrightarrow\quad X^2-DY^2=AB.\]</p>
+<p>これを解の合成と呼ぶことにする。整数の組から整数の組が得られる。全ての係数が正なら新しい組も正整数である。ただし元の方程式の右辺が保存されるのは、一方のノルムが1である場合などに限る。例えばノルム−1の解を二つ合成するとノルム1になる。</p>
+<h4 class="step">(2) 負のペル方程式の解を無限に生成する</h4>
+<p>\(D=2\) とする。まず \(y=1\) と置くと \(x^2=2-1=1\) なので \((1,1)\) は正整数解である。これを繰り返し大きくするにはノルム1の正整数解が欲しい。ノルム−1の数を二乗すればノルム1になるので</p>
+<p>\[(1+\sqrt2)^2=3+2\sqrt2,\qquad 3^2-2\cdot2^2=1.\]</p>
+<p>従って (1) に \(D=2,z=3,t=2\) を代入する。</p>
+<p>\[\begin{aligned}&amp;(x^2-2y^2)(3^2-2\cdot2^2)\\&amp;=(3x+4y)^2-2(2x+3y)^2,\\&amp;\therefore\quad (3x+4y)^2-2(2x+3y)^2=x^2-2y^2.\end{aligned}\]</p>
+<p>この式は、元の平方差が−1なら変換後も−1であることを保証する。初期値と連立漸化式を</p>
+<p>\[(x_0,y_0)=(1,1),\qquad\begin{cases}x_{n+1}=3x_n+4y_n,\\y_{n+1}=2x_n+3y_n\end{cases}\quad(n\ge0)\]</p>
+<p>と定める。初期値は正整数で平方差−1を満たす。ある \(n\) で \(x_n,y_n\) が正整数かつ平方差−1だと仮定する。漸化式の係数は正整数だから次の組も正整数で、先の恒等式から</p>
+<p>\[x_{n+1}^2-2y_{n+1}^2=x_n^2-2y_n^2=-1.\]</p>
+<p>よって帰納法により全ての非負整数 \(n\) に対して正整数解が得られる。しかし同じ解を繰り返すだけでは無限個の解を示したことにならない。各成分の差を計算すると</p>
+<p>\[\begin{aligned}x_{n+1}-x_n&amp;=2x_n+4y_n&gt;0,\\y_{n+1}-y_n&amp;=2x_n+2y_n&gt;0.\end{aligned}\]</p>
+<p>従って両成分は狭義増加し、異なる添字は相異なる解を与える。以上で無限個の正整数解の存在が証明された。</p>
+<h4 class="step">(3) x が100を超える解の計算</h4>
+<p>(2) の漸化式を初期値から順に適用する。</p>
+<p>\[\begin{aligned}(x_1,y_1)&amp;=(3+4,\ 2+3)=(7,5),\\(x_2,y_2)&amp;=(21+20,\ 14+15)=(41,29),\\(x_3,y_3)&amp;=(123+116,\ 82+87)=(239,169).\end{aligned}\]</p>
+<p>平方差の保存を各段階で確認すると次の表になる。</p>
+<p>\[\begin{array}{c|r|r|r}n&amp;x_n&amp;y_n&amp;x_n^2-2y_n^2\\\hline0&amp;1&amp;1&amp;1-2=-1\\1&amp;7&amp;5&amp;49-50=-1\\2&amp;41&amp;29&amp;1681-1682=-1\\3&amp;239&amp;169&amp;57121-57122=-1\end{array}\]</p>
+<p>\(239&gt;100\) かつ \(169&gt;0\) なので求める一組は \((239,169)\) である。本問は一組を求める問題なので、この段階で最小性や全解の分類は不要である。</p>
+<h4 class="step">補足：累乗表示と全解分類との関係</h4>
+<p>今回の更新は \(x_n+y_n\sqrt2\) に \(3+2\sqrt2\) を掛ける操作なので、初期値を用いると</p>
+<p>\[\begin{aligned}x_n+y_n\sqrt2&amp;=(1+\sqrt2)(3+2\sqrt2)^n\\&amp;=(1+\sqrt2)^{2n+1}.\end{aligned}\]</p>
+<p><a href="b.html#B-5">B-5 (4)</a> ではこの奇数乗が負のペル方程式の全正整数解を尽くすことまで証明した。今回の恒等式と帰納法だけで示したのは無限性であり、全解を尽くすという主張には B-5 の最小元による論証が必要である。なお、この合成法は右辺が ±1 以外の場合にも応用できる（<a href="#E-4">E-4</a>）。</p><section class="answer"><h3>答え</h3><p>(1) \((x^2-Dy^2)(z^2-Dt^2)=(xz+Dyt)^2-D(xt+yz)^2\)。</p>
+<p>(2) \((1,1)\) を初期値とする変換 \((x,y)\mapsto(3x+4y,2x+3y)\) が平方差−1を保存し、両成分を狭義増加させるため無限個。</p>
+<p>(3) \(\boxed{(x,y)=(239,169)}\) など。</p>
+</section><p class="note">タイトル：ブラーマグプタの恒等式 ― 平方差の積・ノルム・解の合成による負のペル方程式の無限性（1998年度お茶の水女子大学後期を参考に再構成）</p></details></article>
+<article id="E-2"><h2>E-2　負のペル方程式の不存在</h2><div class="meta"><span class="stars" aria-label="難易度 3/5">★★★☆☆</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>(1) \(x^2-3y^2=-1\) に整数解がないことを示せ。</p>
+<p>(2) \(x^2-7y^2=-1\) について同様に示せ。</p>
+<p>(3) 正整数 \(D\) が4で割って3余る素因数を持つなら、\(x^2-Dy^2=-1\) は整数解を持たないことを示せ。</p></section><details class="solution" open><summary>解答・解説</summary>
+<p>解法の方針：整数解が存在するなら、元の等式を任意の正整数で割った余りについても等式が成り立つ。そこで \(D\) の素因数を法に選び、\(x^2\equiv-1\) が可能かどうか調べる。小さな素数は表で確認し、一般の素数はフェルマーの小定理を必要な範囲で証明して利用する。</p>
+<h4 class="step">準備：合同式と平方剰余</h4>
+<p>整数 \(a,b\) と正整数 \(m\) について、\(a-b\) が \(m\) の倍数であるとき \(a\equiv b\pmod m\) と書く。これは \(a,b\) を \(m\) で割った余りが等しいという意味である。例えば \(x\equiv r\pmod m\) なら \(x=r+km\)（\(k\) は整数）と表せるため</p>
+<p>\[x^2-r^2=(x-r)(x+r)=km(x+r)\]</p>
+<p>も \(m\) の倍数となる。従って \(x^2\equiv r^2\pmod m\)。すべての整数の平方の余りを調べるには \(r=0,1,\ldots,m-1\) だけ調べれば十分である。以下では0も含め、平方として現れる余り全体を平方剰余の集合と呼ぶ。</p>
+<h4 class="step">(1) D=3 の場合</h4>
+<p>仮に整数解 \(x,y\) が存在するとすれば</p>
+<p>\[\begin{aligned}x^2-3y^2&amp;=-1,\\x^2&amp;=3y^2-1,\\x^2&amp;\equiv-1\equiv2\pmod3.\end{aligned}\]</p>
+<p>一方、\(x\) を3で割った余りは0,1,2のいずれかである。平方の余りを全て計算すると</p>
+<p>\[\begin{array}{c|rrr}x\bmod3&amp;0&amp;1&amp;2\\\hline x^2&amp;0&amp;1&amp;4\\x^2\bmod3&amp;0&amp;1&amp;1\end{array}\]</p>
+<p>よって平方の余りは0または1だけであり、2になることはない。これは必要条件と矛盾する。従って整数解は存在しない。正の整数に限らず、負の整数や0も合同式の代表元のいずれかに含まれているので、この証明ですべての整数を除外できる。</p>
+<h4 class="step">(2) D=7 の場合</h4>
+<p>同じ発想で法7を選ぶ。整数解があるなら</p>
+<p>\[x^2=7y^2-1\quad\Longrightarrow\quad x^2\equiv6\pmod7.\]</p>
+<p>今度は7種類の余りについて平方を計算する。</p>
+<p>\[\begin{array}{c|rrrrrrr}x\bmod7&amp;0&amp;1&amp;2&amp;3&amp;4&amp;5&amp;6\\\hline x^2&amp;0&amp;1&amp;4&amp;9&amp;16&amp;25&amp;36\\x^2\bmod7&amp;0&amp;1&amp;4&amp;2&amp;2&amp;4&amp;1\end{array}\]</p>
+<p>従って平方の余りの集合は \(\{0,1,2,4\}\) である。6は含まれないため必要条件に矛盾し、整数解は存在しない。表では \(r\) と \(7-r\) が同じ平方剰余を与える。これは \((7-r)^2\equiv(-r)^2=r^2\pmod7\) だからである。</p>
+<h4 class="step">準備：フェルマーの小定理（必要な範囲の証明）</h4>
+<p>3と7はともに4で割って3余る素数である。一般に素数 \(p=4k+3\) に対して \(-1\) が平方剰余にならないことを示したい。そのため、数論で用いられるフェルマーの小定理の次の形を証明する。</p>
+<p>\[\boxed{p\text{ は素数},\ p\nmid a\quad\Longrightarrow\quad a^{p-1}\equiv1\pmod p.}\]</p>
+<p>ここで \(p\nmid a\) は \(p\) が \(a\) を割り切らないという意味である。素数が積を割るなら少なくとも一方の因子を割るという性質を使う。整数 \(a,2a,\ldots,(p-1)a\) を法 \(p\) で考える。もし \(ia\equiv0\pmod p\) なら \(p\mid ia\)。\(p\nmid a\) なので \(p\mid i\) となるが、\(1\le i\le p-1\) に反する。従って各余りは非零である。</p>
+<p>さらに \(1\le i,j\le p-1\) に対し \(ia\equiv ja\pmod p\) なら</p>
+<p>\[\begin{aligned}p&amp;\mid (i-j)a,\\p&amp;\mid i-j.\end{aligned}\]</p>
+<p>ところが \(|i-j|\le p-2&lt;p\) だから \(i-j=0\)、すなわち \(i=j\) である。これで \(p-1\) 個の余りが全て異なり、しかも全て非零であると分かった。非零の余りは全部で \(p-1\) 種類なので、これは \(1,2,\ldots,p-1\) の並べ替えになる。例えば \(p=7,a=3\) では</p>
+<p>\[\begin{array}{c|rrrrrr}i&amp;1&amp;2&amp;3&amp;4&amp;5&amp;6\\\hline 3i\bmod7&amp;3&amp;6&amp;2&amp;5&amp;1&amp;4\end{array}\]</p>
+<p>両方の並べ方で全ての項を掛け合わせると積の余りは等しい。</p>
+<p>\[\begin{aligned}a\cdot2a\cdots(p-1)a&amp;\equiv1\cdot2\cdots(p-1)\pmod p,\\a^{p-1}(p-1)!&amp;\equiv(p-1)!\pmod p,\\p&amp;\mid (a^{p-1}-1)(p-1)!.\end{aligned}\]</p>
+<p>\(p\) は素数であり、階乗 \((p-1)!=1\cdot2\cdots(p-1)\) のどの因子も \(p\) の倍数ではない。素数が積を割る性質から \(p\nmid(p-1)!\)。従って \(p\mid(a^{p-1}-1)\) であり、\(a^{p-1}\equiv1\pmod p\) が証明できた。合同式での約分には、このように法と共通因子がないことの確認が必要である。</p>
+<h4 class="step">(3) 4で割って3余る素因数を持つ D の場合</h4>
+<p>\(D\) を正整数とし、素因数 \(p=4k+3\)（\(k\ge0\) は整数）を持つとする。\(p\mid D\) なので、仮に \(x^2-Dy^2=-1\) の整数解が存在すると</p>
+<p>\[x^2=Dy^2-1\equiv-1\pmod p.\]</p>
+<p>もし \(p\mid x\) なら \(x^2\equiv0\pmod p\) となって矛盾するため \(p\nmid x\)。ここで先ほど証明した小定理を適用できる。</p>
+<p>\[x^{p-1}\equiv1\pmod p.\]</p>
+<p>一方で、\(p-1=4k+2\) は偶数、その半分 \(2k+1\) は奇数である。従って \(x^2\equiv-1\) の両辺を \((p-1)/2=2k+1\) 乗すると</p>
+<p>\[\begin{aligned}x^{p-1}&amp;=(x^2)^{2k+1}\\&amp;\equiv(-1)^{2k+1}=-1\pmod p.\end{aligned}\]</p>
+<p>二つの合同式を合わせると \(1\equiv-1\pmod p\)、すなわち \(p\mid2\) となる。しかし \(p=4k+3\ge3\) は奇素数なので2を割らない。矛盾である。従ってこのような \(D\) について負のペル方程式は整数解を持たない。</p>
+<h4 class="step">補足：必要条件と十分条件を区別する</h4>
+<p>示した結果の対偶は「整数解が存在するなら、\(D\) は4で割って3余る素因数を持たない」である。これは解の存在の必要条件であって、その逆を示したわけではない。実際、\(D=8\) の素因数は2だけだが、法4で考えると</p>
+<p>\[x^2-8y^2=-1\quad\Longrightarrow\quad x^2\equiv3\pmod4.\]</p>
+<p>整数の平方は法4で0または1なので不可能である。このように、ある法で矛盾がないことは整数解の存在を保証しない。反対に \(D=5\) では \(2^2-5\cdot1^2=-1\) という実際の解がある。次問でその全解を調べる。</p>
+<section class="answer"><h3>答え</h3><p>(1) 法3で平方の余りは0,1のみ。必要な余り2は現れないため整数解なし。</p>
+<p>(2) 法7で平方の余りは0,1,2,4のみ。必要な余り6は現れないため整数解なし。</p>
+<p>(3) \(\boxed{p\mid D,\ p\equiv3\pmod4\text{ の素数 }p\text{ が存在}\ \Longrightarrow\ \text{整数解なし}}\)。</p>
+</section><p class="note">タイトル：負のペル方程式の不存在 ― 平方剰余の全探索・フェルマーの小定理の証明・合同式による一般化</p></details></article>
+<article id="E-3"><h2>E-3　平方根5と負のペル方程式</h2><div class="meta"><span class="stars" aria-label="難易度 4/5">★★★★☆</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>\(x^2-5y^2=-1\) について、次の問いに答えよ。</p>
+<p>(1) \(x\) が最小の正整数解を求めよ。</p>
+<p>(2) 全正整数解を求めよ。</p>
+<p>(3) \(x^2-5y^2=1\) の全正整数解も求めよ。</p></section><details class="solution" open><summary>解答・解説</summary>
+<p>解法の方針：負の方程式の最小解を見つけるだけでは、他の解がその累乗で表せるとは限らない。B-5 と同様、ノルムが1または−1の正の実数を一つの集合にまとめ、積・逆数の閉性と最小元を証明する。任意の元を基本区間に戻すことで、正負両方の方程式を同時に分類する。</p>
+<h4 class="step">(1) x が最小の正整数解</h4>
+<p>負のペル方程式 \(x^2-5y^2=-1\) を \(x^2=5y^2-1\) と変形する。正整数 \(y\ge1\) について</p>
+<p>\[x^2=5y^2-1\ge5-1=4,\qquad x\ge2.\]</p>
+<p>この下界が実現するかを調べる。\(y=1\) なら \(x^2=4\) であり、正の平方根を選べば \(x=2\)。実際 \(2^2-5\cdot1^2=-1\)。従って最小解は</p>
+<p>\[\boxed{(x,y)=(2,1).}\]</p>
+<p>また \(x=2\) なら \(5y^2=5\) より正整数 \(y=1\) に限るので、最小解は一意である。</p>
+<h4 class="step">(2) 全解分類の準備：整数係数の表示とノルム</h4>
+<p>まず \(\sqrt5\) は無理数である。もし互いに素な正整数 \(r,s\) を使って \(\sqrt5=r/s\) と書ければ \(r^2=5s^2\)。5は素数なので \(5\mid r\)。\(r=5t\) を代入すると \(s^2=5t^2\) となり \(5\mid s\)。これは互いに素という仮定に反する。この無理性により整数係数の表示 \(a+b\sqrt5\) は一意である（異なる表示を引き算すると \(\sqrt5\) が有理数になってしまう）。</p>
+<p>集合を</p>
+<p>\[G_5=\{a+b\sqrt5&gt;0\mid a,b\in\mathbb Z,\ a^2-5b^2=\pm1\}\]</p>
+<p>と定める。ここでは実数として正であることだけを要求し、係数 \(a,b\) の正負はまだ制限しない。\(g=a+b\sqrt5\) の共役を \(\bar g=a-b\sqrt5\)、ノルムを \(N(g)=g\bar g=a^2-5b^2\) と定義する。</p>
+<p><a href="b.html#B-5">B-5 (1)〜(3)</a> で D=2 に対して用いた方法を、D=5 について改めて実行する。特に最小元は D に依存するため、新たに証明しなければならない。</p><h4 class="step">積と逆数が集合の中に残ること</h4>
+<p>任意の \(g=a+b\sqrt5,\ h=c+d\sqrt5\in G_5\) に対して</p>
+<p>\[\begin{aligned}gh&amp;=(ac+5bd)+(ad+bc)\sqrt5,\\\overline{gh}&amp;=(ac+5bd)-(ad+bc)\sqrt5=\bar g\bar h.\end{aligned}\]</p>
+<p>積は正で係数は整数である。また E-1 (1) の恒等式と同じ計算により</p>
+<p>\[N(gh)=gh\overline{gh}=g\bar g\,h\bar h=N(g)N(h)\in\{1,-1\}.\]</p>
+<p>従って \(gh\in G_5\)。次に \(e=N(g)=\pm1\) と置けば \(g\bar g=e\) なので</p>
+<p>\[\begin{aligned}\frac1g&amp;=\frac{\bar g}{e}=e(a-b\sqrt5),\\N(1/g)&amp;=(ea)^2-5(-eb)^2=e^2N(g)=e.\end{aligned}\]</p>
+<p>ここで \(1/e=e\) を使った。逆数は正で整数係数、かつノルムが \(\pm1\) なので \(1/g\in G_5\)。さらに \(1\in G_5\)。このように積と逆数を取っても集合の中に残る性質を閉性と呼ぶ。乗法群という大学数学の概念に当たるが、以下では群論の定理を前提としない。</p>
+<h4 class="step">1より大きい元の最小値を決める</h4>
+<p>任意の \(g=a+b\sqrt5\in G_5\) が \(g&gt;1\) を満たすとする。\(e=N(g)=\pm1\) なら共役は \(\bar g=e/g\) である。\(e=-1\) の場合に共役が負となることに注意する。</p>
+<p>\[\begin{cases}a+b\sqrt5=g,\\a-b\sqrt5=e/g.\end{cases}\]</p>
+<p>二つの式を加減して</p>
+<p>\[\begin{aligned}a&amp;=\frac{g+e/g}{2},\\b&amp;=\frac{g-e/g}{2\sqrt5}.\end{aligned}\]</p>
+<p>\(g&gt;1\) より \(g-1/g=(g^2-1)/g&gt;0\)。また \(e=\pm1\) だから \(g+e/g\) と \(g-e/g\) はどちらも \(g-1/g\) 以上である。従って \(a&gt;0,b&gt;0\)。整数係数なので \(a,b\ge1\) となる。</p>
+<p>もし \(a=1\) なら \(N(g)=1-5b^2\le-4\) となり、ノルムが \(\pm1\) であることに反する。従って \(a\ge2,b\ge1\) であり</p>
+<p>\[g=a+b\sqrt5\ge2+\sqrt5.\]</p>
+<p>\(\eta=2+\sqrt5\) とすると \(N(\eta)=-1,\ \eta&gt;1\) であるから \(\eta\in G_5\)。下界が実際に達成されるので、1より大きい元の最小値は \(\boxed{\eta=2+\sqrt5}\) である。ここでは負の解だけでなく、正のノルムの元も含む集合全体について最小性を証明した。</p>
+<h4 class="step">任意の元を基本区間に帰着して整数乗と示す</h4>
+<p>任意の \(g\in G_5\) は正であり、\(\eta&gt;1\) なので対数を使える。床関数 \(\lfloor t\rfloor\) は \(t\) 以下の最大の整数である。</p>
+<p>\[k=\left\lfloor\frac{\log g}{\log\eta}\right\rfloor\in\mathbb Z\]</p>
+<p>と定めれば \(\log\eta&gt;0\) に注意して</p>
+<p>\[\begin{aligned}k&amp;\le\frac{\log g}{\log\eta}&lt;k+1,\\k\log\eta&amp;\le\log g&lt;(k+1)\log\eta,\\\eta^k&amp;\le g&lt;\eta^{k+1}.\end{aligned}\]</p>
+<p>指数が負であっても、積と逆数の閉性により \(\eta^k\in G_5\) である。そこで \(w=g/\eta^k\) と置くと、閉性により \(w\in G_5\)。先ほどの不等式を正数 \(\eta^k\) で割れば</p>
+<p>\[1\le w&lt;\eta.\]</p>
+<p>もし \(w&gt;1\) なら \(\eta\) が1より大きい最小元であることに反する。従って \(w=1\)、すなわち \(g=\eta^k\)。逆に \(\eta^k\) は全ての整数 \(k\) に対して集合に属する。また \(\eta&gt;1\) により整数乗は狭義増加するので指数は一意である。以上より</p>
+<p>\[\boxed{G_5=\{\eta^k\mid k\in\mathbb Z\}.}\]</p>
+<h4 class="step">(2) 負のペル方程式の全正整数解を取り出す</h4>
+<p>元の方程式の正整数解は \(g=x+y\sqrt5&gt;1\) かつ \(N(g)=-1\) を満たすので、先ほどの分類より \(g=\eta^k\) と書ける。\(g&gt;1\) から \(k\ge1\)、ノルムの乗法性により</p>
+<p>\[-1=N(g)=N(\eta)^k=(-1)^k.\]</p>
+<p>従って \(k\) は正の奇数である。逆に任意の非負整数 \(n\) に対して \(\eta^{2n+1}\) はノルム−1で1より大きい \(G_5\) の元である。最小元の証明の際に示した係数の符号の議論から、両係数は正整数である。従って必要十分な表示は</p>
+<p>\[\boxed{x+y\sqrt5=(2+\sqrt5)^{2n+1}\quad(n=0,1,2,\ldots).}\]</p>
+<h4 class="step">(3) 正のペル方程式の全正整数解</h4>
+<p>今度は \(x^2-5y^2=1\) の正整数解を考える。\(g=x+y\sqrt5&gt;1\) なので同じ分類を適用でき、\(g=\eta^k\)（\(k\ge1\)）となる。ノルムが1なので</p>
+<p>\[1=N(g)=(-1)^k.\]</p>
+<p>従って指数は正の偶数 \(k=2n+2\)（\(n\ge0\)）となる。指数0は \(g=1\)、つまり \((x,y)=(1,0)\) で、正整数解ではない。逆に全ての正の偶数乗はノルム1で1より大きい \(G_5\) の元であり、両係数は正整数となる。よって</p>
+<p>\[\boxed{x+y\sqrt5=(2+\sqrt5)^{2n+2}\quad(n=0,1,2,\ldots).}\]</p>
+<p>\(\eta^2=9+4\sqrt5\) なので \((9+4\sqrt5)^{n+1}\) と書いてもよい。両方の分類で指数は一意であり、無理性によって整数係数も一意なので重複がない。</p>
+<figure><svg viewBox="0 0 560 165" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="対数目盛で等間隔に並ぶηの整数乗。正の奇数指数はノルム−1、正の偶数指数はノルム1。指数0は係数の一方が0。"><path d="M30 76H535l-7 -4m7 4l-7 4" class="axis"/><path d="M45 70v12" class="axis"/><circle cx="45" cy="76" r="5" style="fill:#536472"/><text x="45" y="58" text-anchor="middle">1</text><text x="45" y="105" text-anchor="middle">y=0</text><path d="M135 70v12" class="axis"/><circle cx="135" cy="76" r="5" style="fill:#ba6c20"/><text x="135" y="58" text-anchor="middle">η</text><text x="135" y="105" text-anchor="middle">−1</text><path d="M225 70v12" class="axis"/><circle cx="225" cy="76" r="5" style="fill:#145a78"/><text x="225" y="58" text-anchor="middle">η²</text><text x="225" y="105" text-anchor="middle">+1</text><path d="M315 70v12" class="axis"/><circle cx="315" cy="76" r="5" style="fill:#ba6c20"/><text x="315" y="58" text-anchor="middle">η³</text><text x="315" y="105" text-anchor="middle">−1</text><path d="M405 70v12" class="axis"/><circle cx="405" cy="76" r="5" style="fill:#145a78"/><text x="405" y="58" text-anchor="middle">η⁴</text><text x="405" y="105" text-anchor="middle">+1</text><path d="M495 70v12" class="axis"/><circle cx="495" cy="76" r="5" style="fill:#ba6c20"/><text x="495" y="58" text-anchor="middle">η⁵</text><text x="495" y="105" text-anchor="middle">−1</text><text x="280" y="20" text-anchor="middle">正の整数乗とノルム（対数目盛）</text><text x="280" y="145" text-anchor="middle">奇数指数：負の解　　偶数指数：正の解</text></svg><figcaption>η=2+√5。横軸は対数目盛なので整数乗が等間隔に並ぶ。指数0は正整数解から除外する。</figcaption></figure><h4 class="step">具体値と符号の検算</h4>
+<p>非負整数 \(k\) について \(\eta^k=A_k+B_k\sqrt5\) とおく。初項は \((A_0,B_0)=(1,0)\)、\(\eta\) を一回掛けるごとに</p>
+<p>\[\begin{cases}A_{k+1}=2A_k+5B_k,\\B_{k+1}=A_k+2B_k.\end{cases}\]</p>
+<p>\[\begin{array}{c|r|r|r}k&amp;A_k&amp;B_k&amp;N(\eta^k)\\\hline0&amp;1&amp;0&amp;1\\1&amp;2&amp;1&amp;-1\\2&amp;9&amp;4&amp;1\\3&amp;38&amp;17&amp;-1\\4&amp;161&amp;72&amp;1\\5&amp;682&amp;305&amp;-1\end{array}\]</p>
+<p>例えば \((9,4)\) は \(81-80=1\)、\((38,17)\) は \(1444-1445=-1\)、\((161,72)\) は \(25921-25920=1\)。負の指数も集合 \(G_5\) には含まれるが、\(\eta^{-1}=\sqrt5-2\) は係数の一方が負である。正整数解を取り出す際に指数を正に限定した理由がここにも現れる。</p>
+<section class="answer"><h3>答え</h3><p>(1) \(\boxed{(x,y)=(2,1)}\)。</p>
+<p>(2) \[\boxed{x+y\sqrt5=(2+\sqrt5)^{2n+1}\quad(n\ge0)}\]</p>
+<p>(3) \[\boxed{x+y\sqrt5=(2+\sqrt5)^{2n+2}=(9+4\sqrt5)^{n+1}\quad(n\ge0)}\]</p>
+</section><p class="note">タイトル：平方根5と正負のペル方程式 ― ノルムの閉性・最小元・基本区間への帰着による全解分類</p></details></article>
 <article id="E-4"><h2>E-4　一般化ペル方程式</h2><div class="meta"><span class="stars" aria-label="難易度 5/5">★★★★★</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>\(x^2-2y^2=7\) の正整数解を考える。(1) \((3x+4y,2x+3y)\) も解であることを示せ。(2) 適当な非負整数 \(n\) に対し \(\sqrt7\le (x+y\sqrt2)/(3+2\sqrt2)^n&lt;\sqrt7(3+2\sqrt2)\) を示せ。(3) 全正整数解を求めよ。</p></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)　ノルムの保存</h4><p>恒等式または共役との積より \[(3x+4y)^2-2(2x+3y)^2=(9-8)(x^2-2y^2)=7.\]</p><p>\[\begin{aligned}(3x+4y)^2-2(2x+3y)^2&amp;=(9-8)x^2\\&amp;\quad+(24-24)xy+(16-18)y^2\\&amp;=x^2-2y^2.\end{aligned}\]
 右辺が1でなく7でもこの変換で値は保存される。</p>
 <h4 class="step">(2)　基本区間への帰着</h4><p>\(\varepsilon=3+2\sqrt2,\ \alpha=x+y\sqrt2\)。ノルム7で \(y&gt;0\) だから \(\alpha&gt;\sqrt7\)。\(n=\lfloor\log(\alpha/\sqrt7)/\log\varepsilon\rfloor\ge0\) を取れば主張が従う。</p><p>共役は \(x-y\sqrt2=7/\alpha\)。\(y&gt;0\) より \(\alpha-7/\alpha=2y\sqrt2&gt;0\)、従って \(\alpha&gt;\sqrt7\)。ゆえに選んだ指数は非負。
