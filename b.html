@@ -142,28 +142,164 @@
 <p>(2) 全正整数解は \[\boxed{x+y\sqrt6=(5+2\sqrt6)^n\quad(n=1,2,\ldots)}\]</p>
 <p>(3) \(\boxed{4\text{組}}\)。具体的には \((5,2),(49,20),(485,198),(4801,1960)\)。</p>
 </section><p class="note">タイトル：平方根6のペル方程式 ― 基本解の探索・降下法・漸化式による桁数条件の完全分類</p></details></article>
-<article id="B-4"><h2>B-4　解を飛び越えない変換</h2><div class="meta"><span class="stars" aria-label="難易度 4/5">★★★★☆</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>\(x^2-7y^2=1\) の正整数解について、(1) \(x\) の最小値を求めよ。(2) 整数 \(a,b,c,d\) を選んで \((x,y)\mapsto(ax+by,cx+dy)\) が非最小解をより小さい正整数解に移すことを示せ。(3) 全正整数解を求めよ。</p></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)　最小解</h4><p>\(y=1,2,3\) のとき \(x^2=8,29,64\)。最初の平方数は64であるため \((8,3)\) が基本解。</p><p>\(x=\sqrt{7y^2+1}\) は \(y&gt;0\) に対し狭義増加する。従って最初に平方数を与える \(y=3\) が \(x\) も最小にする。</p>
-<h4 class="step">(2)　逆変換の構成</h4><p>\(8-3\sqrt7\) を掛けると \[\begin{aligned}x'&amp;=8x-21y,\\y'&amp;=8y-3x.\end{aligned}\] 積のノルムは1である。非最小解なら \(y&gt;3\) より \[\sqrt7&lt; x/y &lt;8/3.\] \(\sqrt7&gt;21/8\) より \(x'&gt;0\)、上界から \(y'&gt;0\)。さらに \(x/y&gt;\sqrt7&gt;7/3\) より \(y'&lt;y\)。従って \(x'&lt;x\) も成り立つ。</p><p>共役を用いる理由は \((8+3\sqrt7)(8-3\sqrt7)=1\) である。検算すると
-\[\begin{aligned}(8x-21y)^2-7(8y-3x)^2&amp;=(64-63)x^2\\&amp;\quad+(-336+336)xy+(441-448)y^2\\&amp;=x^2-7y^2.\end{aligned}\]
-\(y&gt;3\) なら \(x/y&lt;\sqrt{7+1/9}=8/3\)。\((21/8)^2&lt;7\) より \(x'&gt;0\)、上界から \(y'&gt;0\)。\(x/y&gt;7/3\) から \(y'&lt;y\)、従って \(x'=\sqrt{7y'^2+1}&lt;x\)。</p>
-<h4 class="step">(3)　全解の決定</h4><p>正整数の減少により有限回で基本解へ到達する。逆変換は \(8+3\sqrt7\) の乗算。</p><p>正変換は \((x',y')\mapsto(8x'+21y',3x'+8y')\)。基本解から第2解は
-\[(8\cdot8+21\cdot3,\ 3\cdot8+8\cdot3)=(127,48).\]
-正変換は正整数解を保つ。任意の正整数解を降下によって基本解まで戻せるので、正の指数の累乗は全解を与える。</p><section class="answer"><h3>答え</h3><p>\[\boxed{(a,b,c,d)=(8,-21,-3,8),\quad x+y\sqrt7=(8+3\sqrt7)^n,\ n\ge1}\]</p></section><p class="note">タイトル：解を飛び越えない変換 ― ペル方程式のテーマ別演習</p></details></article>
-<article id="B-5"><h2>B-5　ペル方程式の解の集合の構造</h2><div class="meta"><span class="stars" aria-label="難易度 5/5">★★★★★</span>　<a href="https://prof-maltese.hatenablog.com/entry/2024/01/23/205049">1985年度 東京工業大学 第1問を参考にした再構成</a></div><section class="problem"><h3>問題</h3><p>\(G=\{a+b\sqrt2\mid a,b\in\mathbb Z,\ a^2-2b^2=\pm1,\ a+b\sqrt2&gt;0\}\) とする。</p>
-<p>(1) \(g,h\in G\) なら \(gh,1/g\in G\) を示せ。(2) 1より大きい元の最小値 \(u\) を求めよ。(3) 任意の \(g\in G\) は \(u^m\)（\(m\in\mathbb Z\)）と表せることを示せ。(4) \(x^2-2y^2=-1\) の全正整数解を求めよ。</p></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)　積と逆数</h4><p>\(N(a+b\sqrt2)=a^2-2b^2\) と定義する。共役との積より \(N(gh)=N(g)N(h)\)。積は整数係数で正、ノルムは \(\pm1\)。また \(1/g=(a-b\sqrt2)/N(g)\) も整数係数で正、ノルムは \(\pm1\)。</p><p>\(h=c+d\sqrt2\) と書けば
-\[\begin{aligned}gh&amp;=(ac+2bd)+(ad+bc)\sqrt2,\\N(gh)&amp;=(a^2-2b^2)(c^2-2d^2).\end{aligned}\]
-\(e=N(g)=\pm1\) なら \(g(a-b\sqrt2)=e\)、従って \(g^{-1}=e(a-b\sqrt2)\)。両演算で整数係数・ノルムの条件・正の実数という条件が保たれる。</p>
-<h4 class="step">(2)　最小元</h4><p>\(g&gt;1,\ N(g)=e=\pm1\) なら \[a=\frac{g+e/g}{2}&gt;0,\qquad b=\frac{g-e/g}{2\sqrt2}&gt;0.\] 整数だから \(a,b\ge1\) で \(g\ge1+\sqrt2\)。実際 \(N(1+\sqrt2)=-1\) より \(u=1+\sqrt2\)。</p><p>\(g&gt;1\) なら共役 \(e/g\) の絶対値は1未満なので \(g\pm e/g\ge g-1/g&gt;0\)。よって両係数は正整数であり、最小元を探す際には \(a,b\ge1\) だけを考えてよい。</p>
-<h4 class="step">(3)　整数乗による分類</h4><p>\(u&gt;1\) なので \(u^m\le g&lt;u^{m+1}\) を満たす整数 \(m\) がある（例えば \(\lfloor\log g/\log u\rfloor\)）。(1)により \(g/u^m\in G\) であり、 \[1\le g/u^m&lt;u.\] 最小性から \(g/u^m=1\)。従って \(g=u^m\)。</p><p>\(m=\lfloor\log g/\log u\rfloor\) と選ぶと \(g&lt;1\) では負の指数になるが、逆数について閉じることを示したので問題ない。商が1以外なら \(1&lt;g/u^m&lt;u\) となり最小性に反する。指数の一意性は \(u&gt;1\) による。</p>
-<h4 class="step">(4)　負の方程式</h4><p>\(N(u^m)=(-1)^m\)。正の係数を持つ解は \(g&gt;1\) だから \(m&gt;0\)。ノルムが負になるのは奇数指数であり、奇数正指数では係数がともに正である。</p><p>具体例は \((1+\sqrt2)^1=1+\sqrt2,\ (1+\sqrt2)^3=7+5\sqrt2,\ (1+\sqrt2)^5=41+29\sqrt2\)。逆に任意の正整数解は集合 \(G\) の元であり、負のノルムから指数は正の奇数に限られる。</p><section class="answer"><h3>答え</h3><p>\[\boxed{G=\{(1+\sqrt2)^m:m\in\mathbb Z\},\quad x+y\sqrt2=(1+\sqrt2)^{2n+1}\ (n\ge0)}\]</p></section><p class="note">タイトル：ペル方程式の解の集合の構造 ― ペル方程式のテーマ別演習</p></details></article>
+<article id="B-4"><h2>B-4　解を飛び越えない変換</h2><div class="meta"><span class="stars" aria-label="難易度 4/5">★★★★☆</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>\(x^2-7y^2=1\) の正整数解について、次の問いに答えよ。</p>
+<p>(1) \(x\) の最小値を求めよ。</p>
+<p>(2) 整数 \(a,b,c,d\) を選んで \((x,y)\mapsto(ax+by,cx+dy)\) が非最小解をより小さい正整数解に移すことを示せ。</p>
+<p>(3) 全正整数解を求めよ。</p></section><details class="solution" open><summary>解答・解説</summary>
+<p>解法の方針：B-1では基本解を探索し、問題に示された逆変換の意味を調べた。本問では変換の係数まで自分で決める。最小の解から作った数の共役がその逆数になることを利用すれば、方程式を保ちながら小さな解へ戻る操作を設計できる。</p>
+<h4 class="step">(1) 最小解の探索</h4>
+<p>正整数解では \(x=\sqrt{7y^2+1}\) である。\(y&gt;0\) で右辺は狭義増加するので、\(x\) を最小にするには \(y\) が最小となる解を探せばよい。\(y=1,2,3\) を順に代入する。</p>
+<p>\[\begin{array}{c|c|l}y&amp;7y^2+1&amp;\text{平方数か}\\\hline1&amp;8&amp;2^2&lt;8&lt;3^2\\2&amp;29&amp;5^2&lt;29&lt;6^2\\3&amp;64&amp;64=8^2\end{array}\]</p>
+<p>初めて平方数となるのは \(y=3\) のときである。正の平方根を選んで \(x=8\)。実際 \(8^2-7\cdot3^2=1\) なので基本解は \((8,3)\)、\(x\) の最小値は8である。</p>
+<h4 class="step">(2) 変換の係数を決める</h4>
+<p>整数解 \((x,y)\) を実数 \(z=x+y\sqrt7\) に対応させる。共役とは \(\sqrt7\) の符号を反転した \(\bar z=x-y\sqrt7\) のことで、積 \(z\bar z=x^2-7y^2\) をノルムと呼ぶ。この問題ではノルムが1である。基本解に対応する \(\varepsilon=8+3\sqrt7\) についても</p>
+<p>\[\varepsilon(8-3\sqrt7)=64-63=1.\]</p>
+<p>従って \(\varepsilon^{-1}=8-3\sqrt7\) は0より大きく1より小さい。\(z\) にこれを掛ければ実数としての大きさは減る。しかも整数係数の形を保つ。実際、</p>
+<p>\[\begin{aligned}\varepsilon^{-1}z&amp;=(8-3\sqrt7)(x+y\sqrt7)\\&amp;=8x-21y+(8y-3x)\sqrt7.\end{aligned}\]</p>
+<p>そこで \(x'=8x-21y,\ y'=8y-3x\) とする。問題の形と比較すれば</p>
+<p>\[\boxed{(a,b,c,d)=(8,-21,-3,8).}\]</p>
+<p>係数の選択はこれでできたが、変換が非最小解をより小さな正整数解に移すことは別に証明する必要がある。</p>
+<h4 class="step">方程式の保存・正値・減少性</h4>
+<p>整数性は整数の一次結合であることから従う。方程式が保存されることを直接展開して確かめる。</p>
+<p>\[\begin{aligned}x'^2-7y'^2&amp;=(8x-21y)^2-7(8y-3x)^2\\&amp;=64x^2-336xy+441y^2\\&amp;\quad-7(64y^2-48xy+9x^2)\\&amp;=(64-63)x^2+(-336+336)xy\\&amp;\quad+(441-448)y^2\\&amp;=x^2-7y^2=1.\end{aligned}\]</p>
+<p>次に基本解以外なら \(y&gt;3\) である。\(x^2=7y^2+1\) を \(y^2\) で割り、正の平方根を取ると</p>
+<p>\[\sqrt7&lt;\frac{x}{y}=\sqrt{7+\frac1{y^2}}&lt;\sqrt{7+\frac19}=\frac83.\]</p>
+<p>また \((21/8)^2=441/64&lt;7\)、\((7/3)^2=49/9&lt;7\) より \(\sqrt7&gt;21/8\) かつ \(\sqrt7&gt;7/3\)。これらを使うと</p>
+<p>\[\begin{aligned}x'&amp;=y\left(8\frac{x}{y}-21\right)&gt;0,\\y'&amp;=y\left(8-3\frac{x}{y}\right)&gt;0,\\y'-y&amp;=y\left(7-3\frac{x}{y}\right)&lt;0.\end{aligned}\]</p>
+<p>よって \(0&lt;y'&lt;y\) で、変換後も正整数解である。さらに \(x'=\sqrt{7y'^2+1}&lt;\sqrt{7y^2+1}=x\) だから両成分が減る。基本解に同じ変換を施すと \((64-63,24-24)=(1,0)\) となるため、正整数解の範囲では基本解が停止点になる。</p>
+<h4 class="step">(3) 全解の必要性と十分性</h4>
+<p>任意の正整数解から (2) の操作を繰り返す。第2成分は正整数として毎回減り、基本解以外では必ず次の操作ができる。従って有限回で \((8,3)\) に到達する（<a href="#B-1">B-1 (3)</a> の降下法と同じ停止性の論証）。</p><p>降下変換の逆向きが何になるか、代入で確かめる。</p>
+<p>\[\begin{aligned}8x'+21y'&amp;=8(8x-21y)+21(8y-3x)\\&amp;=(64-63)x+(-168+168)y=x,\\3x'+8y'&amp;=3(8x-21y)+8(8y-3x)\\&amp;=(24-24)x+(-63+64)y=y.\end{aligned}\]</p>
+<p>従って逆向きの変換は \((u,v)\mapsto(8u+21v,3u+8v)\) であり、\(\varepsilon\) を掛ける操作である。任意の解が \(r\) 回の降下で基本解へ到達すれば</p>
+<p>\[\begin{aligned}\varepsilon^{-r}(x+y\sqrt7)&amp;=\varepsilon,\\x+y\sqrt7&amp;=\varepsilon^{r+1}.\end{aligned}\]</p>
+<p>これで全ての正整数解が正整数指数 \(n=r+1\) の累乗の形になることが示された。逆に \(\varepsilon^n=X_n+Y_n\sqrt7\) とおけば、初期値 \((X_1,Y_1)=(8,3)\) と係数の乗算から</p>
+<p>\[\begin{cases}X_{n+1}=8X_n+21Y_n,\\Y_{n+1}=3X_n+8Y_n.\end{cases}\]</p>
+<p>右辺が正整数になることから帰納法で両係数は正整数である。共役の積は</p>
+<p>\[X_n^2-7Y_n^2=(\varepsilon\varepsilon^{-1})^n=1.\]</p>
+<p>従って逆も成立し、全ての正整数指数が解を与える。初めの3解は</p>
+<p>\[\begin{aligned}(X_1,Y_1)&amp;=(8,3),\\(X_2,Y_2)&amp;=(64+63,24+24)=(127,48),\\(X_3,Y_3)&amp;=(1016+1008,381+384)=(2024,765).\end{aligned}\]</p>
+<p>例えば \((2024,765)\) を降下させると \((16192-16065,6120-6072)=(127,48)\) となる。正変換で第2成分は \(3X_n+8Y_n&gt;Y_n\) となるため、指数は一意であり、正変換は順序の上で直後の解へ移る。間に別の正整数解があるとすれば全解の累乗表示に反する。これが題名の「解を飛び越えない」の意味である。</p>
+<section class="answer"><h3>答え</h3><p>(1) 最小値は \(\boxed{x=8}\)（基本解は \((8,3)\)）。</p>
+<p>(2) \(\boxed{(a,b,c,d)=(8,-21,-3,8)}\)。非最小解で \(0&lt;x'&lt;x,\ 0&lt;y'&lt;y\)。</p>
+<p>(3) \[\boxed{x+y\sqrt7=(8+3\sqrt7)^n\quad(n=1,2,\ldots)}\]</p>
+</section><p class="note">タイトル：解を飛び越えない変換 ― 基本解の共役・降下変換の構成・全正整数解の順序付け</p></details></article>
+<article id="B-5"><h2>B-5　ペル方程式の解の集合の構造</h2><div class="meta"><span class="stars" aria-label="難易度 5/5">★★★★★</span>　<a href="https://prof-maltese.hatenablog.com/entry/2024/01/23/205049">1985年度 東京工業大学 第1問を参考にした再構成</a></div><p class="note">1985年度東京工業大学第1問の公開問題文を照合。元題は最小元、整数乗を掛けたときの閉性、整数乗による分類の3小問。本教材は積・逆数の閉性を先に証明し、負のペル方程式の全正整数解を追加した再構成。大学公式原本は未照合。</p><section class="problem"><h3>問題</h3><p>\(G=\{a+b\sqrt2\mid a,b\in\mathbb Z,\ a^2-2b^2=\pm1,\ a+b\sqrt2&gt;0\}\) とする。</p>
+<p>(1) \(g,h\in G\) なら \(gh,1/g\in G\) を示せ。</p>
+<p>(2) 1より大きい元の最小値 \(u\) を求めよ。</p>
+<p>(3) 任意の \(g\in G\) は \(u^m\)（\(m\in\mathbb Z\)）と表せることを示せ。</p>
+<p>(4) \(x^2-2y^2=-1\) の全正整数解を求めよ。</p></section><details class="solution" open><summary>解答・解説</summary>
+<p>解法の方針：B-1では右辺1の方程式だけを扱った。ここでは右辺が1または−1となる整数係数の数を一つの集合にまとめる。積と逆数がその集合の中に残ることを示せば、1より大きい最小の要素を基準として、正の指数だけでなく負の指数も含めた全体の分類ができる。</p>
+<h4 class="step">(1) ノルムの定義と積・逆数についての閉性</h4>
+<p>\(\sqrt2\) は無理数なので整数係数による \(a+b\sqrt2\) の表示は一意である。従って共役 \(\bar g=a-b\sqrt2\) とノルム \(N(g)=g\bar g=a^2-2b^2\) は \(g\) の値から一意に決まる。本問の集合 \(G\) に属するためには、整数係数で表せること、ノルムが \(\pm1\) であること、実数として正であることの3条件が必要である。</p>
+<p>\(g=a+b\sqrt2,\ h=c+d\sqrt2\) を \(G\) の任意の要素とする。積を計算すると</p>
+<p>\[\begin{aligned}gh&amp;=(ac+2bd)+(ad+bc)\sqrt2,\\\overline{gh}&amp;=(ac+2bd)-(ad+bc)\sqrt2\\&amp;=(a-b\sqrt2)(c-d\sqrt2)=\bar g\bar h.\end{aligned}\]</p>
+<p>積の係数は整数であり、\(g,h&gt;0\) だから \(gh&gt;0\)。また</p>
+<p>\[\begin{aligned}N(gh)&amp;=(gh)\overline{gh}\\&amp;=gh\bar g\bar h=(g\bar g)(h\bar h)\\&amp;=N(g)N(h)\in\{1,-1\}.\end{aligned}\]</p>
+<p>従って \(gh\in G\)。次に \(e=N(g)=\pm1\) とおくと \(g\bar g=e\) であるから</p>
+<p>\[\frac1g=\frac{\bar g}{e}=e(a-b\sqrt2)=ea-eb\sqrt2.\]</p>
+<p>ここで \(1/e=e\) を用いた。逆数も整数係数で \(1/g&gt;0\)、そのノルムは</p>
+<p>\[N(1/g)=(ea)^2-2(-eb)^2=e^2(a^2-2b^2)=e.\]</p>
+<p>従って \(1/g\in G\)。また \(1=1+0\sqrt2\in G\) である。このように集合の任意の元に演算を施してもその集合の中に残る性質を閉性という。実数の乗法の結合法則、単位元1、逆元の存在を合わせると、\(G\) は大学数学でいう乗法群である。ただし以下の証明には群論の定理を用いない。</p>
+<h4 class="step">(2) 1より大きい最小元の決定</h4>
+<p>\(g=a+b\sqrt2\in G,\ g&gt;1\) とする。問題の条件では \(a,b\) は負でもよいので、初めから正整数と仮定してはならない。\(e=N(g)=\pm1\) とすれば \(\bar g=e/g\)。これを利用して係数を解く。</p>
+<p>\[\begin{cases}a+b\sqrt2=g,\\a-b\sqrt2=e/g.\end{cases}\]</p>
+<p>\[\begin{aligned}a&amp;=\frac{g+e/g}{2},\\b&amp;=\frac{g-e/g}{2\sqrt2}.\end{aligned}\]</p>
+<p>\(g&gt;1\) だから \(g-1/g=(g^2-1)/g&gt;0\)。さらに \(e=\pm1\) より \(g\pm e/g\ge g-1/g&gt;0\)。従ってどちらの係数も正となる。整数性を合わせると \(a\ge1,\ b\ge1\) なので</p>
+<p>\[g=a+b\sqrt2\ge1+\sqrt2.\]</p>
+<p>この下界が実際に達成されるかを確認する。\(u=1+\sqrt2\) とすると \(N(u)=1-2=-1,\ u&gt;1\) であり \(u\in G\)。従って下界を達成し、1より大きい元の最小値は</p>
+<p>\[\boxed{u=1+\sqrt2.}\]</p>
+<p>この論法は単なる候補の発見ではなく、任意の \(g&gt;1\) に対する下界を先に示し、その下界が集合の元であることを確認している。なお \(G\) 全体には最小元がない。任意の \(g\in G\) に対し \(g/u\in G\) かつ \(0&lt;g/u&lt;g\) だからである。</p>
+<h4 class="step">(3) 任意の元を整数乗で表す</h4>
+<p>\(u&gt;1\) なので \(u^m\) は整数 \(m\) の増加とともに大きくなる。任意の \(g\in G\) に対し、\(g\) を挟む連続した二つの整数乗を探す。床関数 \(\lfloor t\rfloor\) を \(t\) 以下の最大の整数とすると</p>
+<p>\[m=\left\lfloor\frac{\log g}{\log u}\right\rfloor\quad(m\in\mathbb Z)\]</p>
+<p>と取れば、\(g&gt;0,\ u&gt;1\) により対数は定義され、\(\log u&gt;0\) なので</p>
+<p>\[\begin{aligned}m&amp;\le\frac{\log g}{\log u}&lt;m+1,\\m\log u&amp;\le\log g&lt;(m+1)\log u,\\u^m&amp;\le g&lt;u^{m+1}.\end{aligned}\]</p>
+<p>\(g=1\) なら \(m=0\)、\(0&lt;g&lt;1\) なら \(m&lt;0\) となる。負の指数も許されることが本問の特徴である。(1) から \(u^m\in G\) は全整数 \(m\) について成り立つ。正の指数は積を繰り返し、負の指数は逆数を繰り返し、指数0は1となるからである。</p>
+<p>そこで \(t=g/u^m\) とおく。積・逆数についての閉性により \(t\in G\) で、前の不等式を正数 \(u^m\) で割ると</p>
+<p>\[1\le t=\frac{g}{u^m}&lt;u.\]</p>
+<p>もし \(t&gt;1\) なら、1より大きい \(G\) の元であって \(u\) より小さいものが存在することになり、(2) の最小性に反する。従って \(t=1\)、すなわち \(g=u^m\) である。</p>
+<p>逆に全ての整数乗が \(G\) に属することは既に示した。\(u&gt;1\) から整数乗は狭義増加するので指数 \(m\) は一意である。以上より</p>
+<p>\[\boxed{G=\{(1+\sqrt2)^m\mid m\in\mathbb Z\}.}\]</p>
+<h4 class="step">(4) 負のペル方程式の全正整数解</h4>
+<p>\(x^2-2y^2=-1\) の正整数解なら \(g=x+y\sqrt2&gt;1\) かつ \(N(g)=-1\) なので \(g\in G\) である。(3) により \(g=u^m\) と表せ、\(g&gt;1\) から \(m\ge1\)。ノルムは積について掛け算になるので</p>
+<p>\[-1=N(g)=N(u^m)=N(u)^m=(-1)^m.\]</p>
+<p>従って \(m\) は正の奇数であり、\(m=2n+1\)（\(n=0,1,2,\ldots\)）と書ける。逆に任意の \(n\ge0\) に対して \(u^{2n+1}\) はノルム−1で1より大きい \(G\) の元だから、(2) の係数の符号の議論により両係数は正整数である。従って全正整数解は漏れなく</p>
+<p>\[\boxed{x+y\sqrt2=(1+\sqrt2)^{2n+1}\quad(n\ge0).}\]</p>
+<p>また \(u^2=3+2\sqrt2\) なので、正のペル方程式は正の偶数指数 \(m=2,4,\ldots\) から得られる。これは <a href="#B-1">B-1 (3)</a> の分類と一致する。</p><h4 class="step">具体例：正負のノルムと指数の関係</h4>
+<p>\(u^m=A_m+B_m\sqrt2\) とおくと、\(u\) を掛けることにより \(A_{m+1}=A_m+2B_m,\ B_{m+1}=A_m+B_m\)。例えば \(u^{-1}=\sqrt2-1\)、\(u^{-2}=3-2\sqrt2\) である。初めの値を並べると</p>
+<p>\[\begin{array}{r|r|r|r}m&amp;A_m&amp;B_m&amp;N(u^m)\\\hline-2&amp;3&amp;-2&amp;1\\-1&amp;-1&amp;1&amp;-1\\0&amp;1&amp;0&amp;1\\1&amp;1&amp;1&amp;-1\\2&amp;3&amp;2&amp;1\\3&amp;7&amp;5&amp;-1\\4&amp;17&amp;12&amp;1\\5&amp;41&amp;29&amp;-1\end{array}\]</p>
+<p>負の指数の元も実数としては正だが、係数の両方が正とは限らない。指数0の \((1,0)\) も正整数解には含まれない。ノルム−1の正整数解は \((1,1),(7,5),(41,29),\ldots\) となる。例えば \(41^2-2\cdot29^2=1681-1682=-1\) である。</p>
+<section class="answer"><h3>答え</h3><p>(1) \(gh,1/g\in G\)（積と逆数について閉じている）。</p>
+<p>(2) \(\boxed{u=1+\sqrt2}\)。</p>
+<p>(3) \(\boxed{G=\{u^m\mid m\in\mathbb Z\}}\)（指数は一意）。</p>
+<p>(4) \[\boxed{x+y\sqrt2=(1+\sqrt2)^{2n+1}\quad(n=0,1,2,\ldots)}\]</p>
+</section><p class="note">タイトル：ペル方程式の解の集合の構造 ― ノルム・乗法の閉性・最小元による整数乗の分類（1985年度 東京工業大学 第1問を参考に再構成）</p></details></article>
 <article id="B-6"><h2>B-6　一般のペル方程式の構造定理</h2><div class="meta"><span class="stars" aria-label="難易度 5/5">★★★★★</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>平方数でない正整数 \(D\) に対し、\(x^2-Dy^2=1\) が正整数解を持つと仮定する。\(x+y\sqrt D\) が最小となる正整数解を \((a,b)\)、\(\varepsilon=a+b\sqrt D\) とする。</p>
-<p>(1) 逆数を求めよ。(2) 任意の正整数解に対し \(1\le (x+y\sqrt D)/\varepsilon^n&lt;\varepsilon\) を満たす非負整数 \(n\) の存在を示せ。(3) この商が1であることを示せ。(4) 全正整数解を求めよ。</p></section><details class="solution" open><summary>解答・解説</summary><p>基本解は存在する。実際、\(y\) の最小値を取る解では \(x=\sqrt{1+Dy^2}\) も最小となる。</p><p>正整数解の第2成分の集合は空でない自然数の部分集合なので最小元 \(b\) を持つ。\(x=\sqrt{1+Dy^2}\) と \(x+y\sqrt D\) はともに \(y\) の増加関数だから、対応する \(a\) が基本解を与える。</p>
-<h4 class="step">(1)　逆数</h4><p>\((a+b\sqrt D)(a-b\sqrt D)=1\) より \(\varepsilon^{-1}=a-b\sqrt D\)。</p>
-<h4 class="step">(2)　指数の選択</h4><p>\(\alpha=x+y\sqrt D&gt;1\)。\(\varepsilon&gt;1\) なので \(n=\lfloor\log\alpha/\log\varepsilon\rfloor\) とすれば \(n\ge0,\ \varepsilon^n\le\alpha&lt;\varepsilon^{n+1}\)。</p><p>\[n\le\frac{\log\alpha}{\log\varepsilon}&lt;n+1\quad\Longrightarrow\quad\varepsilon^n\le\alpha&lt;\varepsilon^{n+1}.\]
-\(\varepsilon&gt;1\) で指数関数が狭義増加することを用いた。</p>
-<h4 class="step">(3)　商の最小性</h4><p>商 \(t=\alpha\varepsilon^{-n}=c+d\sqrt D\) は整数係数で、共役との積が1。\(t&gt;1\) なら \[c=(t+t^{-1})/2&gt;0,\quad d=(t-t^{-1})/(2\sqrt D)&gt;0.\] したがって \(t\) は基本解より小さい正整数解に対応し、最小性に反する。ゆえに \(t=1\)。</p><p>積の公式
-\[(u+v\sqrt D)(r+s\sqrt D)=(ur+Dvs)+(us+vr)\sqrt D\]
-により商の係数は整数である。共役との積も \(N(\alpha)N(\varepsilon^{-1})^n=1\)。ここで \(N(u+v\sqrt D)=u^2-Dv^2\) とする。従って \(c^2-Dd^2=1\) であり、\(t&gt;1\) なら両係数が正になるため基本解の最小性に反する。</p>
-<h4 class="step">(4)　全解の確認</h4><p>\(\alpha=\varepsilon^n\) で、\(\alpha&gt;1\) だから \(n\ge1\)。逆に正の整数指数の累乗は正整数係数でノルム1。これは存在を仮定した全解の分類であり、存在定理そのものではない。</p><p>逆向きには \(\varepsilon^n=X_n+Y_n\sqrt D\) とおき、\(X_1=a,Y_1=b\) および
-\[X_{n+1}=aX_n+DbY_n,\quad Y_{n+1}=bX_n+aY_n\]
-から帰納法で係数が正整数になることを示す。共役との積は1なので、必要条件と十分条件の両方が証明された。</p><section class="answer"><h3>答え</h3><p>\[\boxed{x+y\sqrt D=(a+b\sqrt D)^n\quad(n\ge1)}\]</p></section><p class="note">タイトル：一般のペル方程式の構造定理 ― ペル方程式のテーマ別演習</p></details></article><nav class="chapter" aria-label="章の移動"><a href="index.html">目次</a><a href="a.html">A</a><strong aria-current="page">B</strong><a href="c.html">C</a><a href="d.html">D</a><a href="e.html">E</a><a href="f.html">F</a></nav></main><footer class="wrap"><a href="index.html">全36題の目次へ</a></footer><script>document.getElementById('openAll').addEventListener('click',()=>document.querySelectorAll('details').forEach(d=>d.open=true));document.getElementById('closeAll').addEventListener('click',()=>document.querySelectorAll('details').forEach(d=>d.open=false));</script></body></html>
+<p>(1) \(\varepsilon\) の逆数を求めよ。</p>
+<p>(2) 任意の正整数解に対し \(1\le (x+y\sqrt D)/\varepsilon^n&lt;\varepsilon\) を満たす非負整数 \(n\) の存在を示せ。</p>
+<p>(3) この商が1であることを示せ。</p>
+<p>(4) 全正整数解を求めよ。</p></section><details class="solution" open><summary>解答・解説</summary>
+<p>解法の方針：B-1〜B-4では個別の不等式により降下変換を作った。B-5では最小元で割って一定区間に入れることで全解を決定した。本問では後者を一般の非平方数 \(D\) に適用する。正整数解が少なくとも一つ存在するという仮定の下で、基本解の正整数乗が全解を与えることを示す。</p>
+<h4 class="step">準備：基本解はなぜ存在するか</h4>
+<p>正整数解の第2成分を集めた集合を</p>
+<p>\[S=\{y\in\mathbb Z_{&gt;0}\mid 1+Dy^2\text{ が平方数である}\}\]</p>
+<p>とする。問題の仮定より \(S\) は空でない。正整数の空でない部分集合には最小元が存在する（自然数の整列性）。従って \(b=\min S\) が取れ、\(a=\sqrt{1+Db^2}\) は正整数である。任意の正整数解では \(y\ge b\) で、</p>
+<p>\[\begin{aligned}x=\sqrt{1+Dy^2}&amp;\ge\sqrt{1+Db^2}=a,\\x+y\sqrt D&amp;\ge a+b\sqrt D.\end{aligned}\]</p>
+<p>等号が成り立つのは \(y=b,\ x=a\) の場合だけである。よって問題でいう最小の正整数解は存在し、一意である。これを基本解と呼ぶ。なおこれは正整数解の存在を仮定した上での最小性の議論であって、任意の \(D\) に解が存在すること自体の証明ではない。</p>
+<h4 class="step">準備：一般の平方根に対する共役とノルム</h4>
+<p>\(D\) は平方数でない正整数なので \(\sqrt D\) は無理数である。実際、平方数でないなら素因数分解で奇数の指数を持つ素数 \(p\) がある。仮に \(\sqrt D=r/s\)（正整数 \(r,s\)）とすれば \(r^2=Ds^2\) となるが、素因数 \(p\) の指数は左辺で偶数、右辺で奇数になり矛盾する。従って \(c+d\sqrt D\) の整数係数表示は一意である。</p>
+<p>この形の数 \(z=c+d\sqrt D\) に対して、共役とノルムをそれぞれ</p>
+<p>\[\bar z=c-d\sqrt D,\qquad N_D(z)=z\bar z=c^2-Dd^2\]</p>
+<p>と定義する。<a href="#B-5">B-5 (1)</a> の \(D=2\) と同じ考え方である。二つの整数係数の数 \(z=c+d\sqrt D,\ w=r+s\sqrt D\) に対して</p>
+<p>\[\begin{aligned}zw&amp;=(cr+Dds)+(cs+dr)\sqrt D,\\\overline{zw}&amp;=(cr+Dds)-(cs+dr)\sqrt D\\&amp;=\bar z\bar w.\end{aligned}\]</p>
+<p>従って積の係数は整数であり、</p>
+<p>\[N_D(zw)=(zw)(\bar z\bar w)=N_D(z)N_D(w).\]</p>
+<p>特に \(N_D(z)=1\) のときは \(z^{-1}=\bar z\) なので逆数も整数係数でノルム1となる。この性質を以下の商の計算に使う。</p>
+<h4 class="step">(1) 基本解に対応する数の逆数</h4>
+<p>基本解は \(a^2-Db^2=1\) を満たすので</p>
+<p>\[\begin{aligned}(a+b\sqrt D)(a-b\sqrt D)&amp;=a^2-Db^2=1,\\\boxed{\varepsilon^{-1}}&amp;=\boxed{a-b\sqrt D}.\end{aligned}\]</p>
+<p>\(\varepsilon=a+b\sqrt D&gt;1\) だから \(0&lt;\varepsilon^{-1}&lt;1\)。基本解の逆数を掛けることは、数の大きさを \(\varepsilon\) 分の1にする操作である。しかも整数係数であることとノルム1という条件が保存される。</p>
+<h4 class="step">(2) 商を基本区間に収める指数の存在</h4>
+<p>任意の正整数解 \((x,y)\) に対し \(\alpha=x+y\sqrt D&gt;1\) とおく。<a href="#B-5">B-5 (3)</a> で導入した床関数を用いて、\(\alpha\) を挟む隣り合う累乗を探す。</p>
+<p>\[n=\left\lfloor\frac{\log\alpha}{\log\varepsilon}\right\rfloor.\]</p>
+<p>床関数の定義から \(n\le\log\alpha/\log\varepsilon&lt;n+1\)。\(\alpha&gt;1,\ \varepsilon&gt;1\) により商は正なので \(n\ge0\)。さらに \(\log\varepsilon&gt;0\) を掛け、指数関数の狭義増加性を使うと</p>
+<p>\[\begin{aligned}n\log\varepsilon&amp;\le\log\alpha&lt;(n+1)\log\varepsilon,\\\varepsilon^n&amp;\le\alpha&lt;\varepsilon^{n+1},\\1&amp;\le\alpha\varepsilon^{-n}&lt;\varepsilon.\end{aligned}\]</p>
+<p>最後は正数 \(\varepsilon^n\) で割った。従って目的の非負整数 \(n\) が存在する。半開区間 \([1,\varepsilon)\) をここで基本区間と呼ぶ。右端を含めないことで隣接する区間の重複を避けられる。</p>
+<figure><svg viewBox="0 0 600 215" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="対数目盛上で隣接する累乗の間の数を基本区間に移す模式図"><defs><marker id="b6-log-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#a14d12"/></marker></defs>
+<rect x="62" y="73" width="116" height="28" fill="#dbeef5"/>
+<path d="M35 87H567" class="axis"/><path d="M567 87l-7 -4m7 4l-7 4" class="axis"/>
+<path d="M62 80v14" class="axis"/><text x="62" y="119" text-anchor="middle">1</text><path d="M178 80v14" class="axis"/><text x="178" y="119" text-anchor="middle">ε</text><path d="M294 80v14" class="axis"/><text x="294" y="119" text-anchor="middle">ε²</text><path d="M410 80v14" class="axis"/><text x="410" y="119" text-anchor="middle">ε³</text><path d="M526 80v14" class="axis"/><text x="526" y="119" text-anchor="middle">ε⁴</text>
+<circle cx="468" cy="87" r="5" class="point"/><text x="468" y="69" text-anchor="middle">α</text>
+<path d="M468 57Q294 -1 120 57" stroke="#a14d12" stroke-width="2" fill="none" marker-end="url(#b6-log-arrow)"/>
+<circle cx="120" cy="87" r="5" class="point"/><text x="120" y="69" text-anchor="middle">t</text>
+<text x="294" y="19" text-anchor="middle">÷ ε³</text>
+<text x="120" y="147" text-anchor="middle">基本区間 [1, ε)</text><text x="562" y="147" text-anchor="end">対数目盛</text>
+<text x="300" y="183" text-anchor="middle">同じ倍率の区間は対数目盛で同じ長さになる</text></svg><figcaption>対数目盛での基本区間への帰着（n=3 の仮の候補を示す模式図）。次の小問で、解に対応する α が区間の内部にある可能性を除外する。</figcaption></figure><h4 class="step">(3) 商が1であることの証明</h4>
+<p>\(t=\alpha\varepsilon^{-n}\) とおく。正整数解から得た \(\alpha=x+y\sqrt D\) と、(1) の \(\varepsilon^{-1}=a-b\sqrt D\) はともに整数係数でノルム1である。準備で示した積の公式を \(n\) 回適用すれば</p>
+<p>\[\begin{aligned}t&amp;=(x+y\sqrt D)(a-b\sqrt D)^n=c+d\sqrt D,\\c,d&amp;\in\mathbb Z,\\N_D(t)&amp;=N_D(\alpha)N_D(\varepsilon^{-1})^n=1.\end{aligned}\]</p>
+<p>\(n=0\) の場合も \(\varepsilon^0=1\) だから成立する。従って \(t\bar t=1\) であり \(t\ge1&gt;0\) なので \(\bar t=1/t\)。係数を取り出すために和と差を求めると</p>
+<p>\[\begin{cases}c+d\sqrt D=t,\\c-d\sqrt D=t^{-1},\end{cases}\qquad\begin{aligned}c&amp;=\frac{t+t^{-1}}2,\\d&amp;=\frac{t-t^{-1}}{2\sqrt D}.\end{aligned}\]</p>
+<p>ここが論証の核心である。係数 \(c,d\) は整数と分かっているものの、まだ正であるとは限らない。もし \(t&gt;1\) なら \(0&lt;t^{-1}&lt;1\) なので \(c&gt;0,\ d&gt;0\)。従って \(c,d\) は正整数となり</p>
+<p>\[c^2-Dd^2=1,\qquad 1&lt;c+d\sqrt D=t&lt;\varepsilon.\]</p>
+<p>しかしこれは基本解より小さい正整数解が存在することを意味し、基本解の最小性に反する。従って \(t&gt;1\) は不可能であり、(2) の \(t\ge1\) と合わせて \(t=1\)。この場合の係数は \(c=1,d=0\) であり、正整数解の範囲外となるため最小性と矛盾しない。</p>
+<h4 class="step">(4) 全解の分類と逆向きの確認</h4>
+<p>(3) より</p>
+<p>\[\alpha\varepsilon^{-n}=1\quad\Longrightarrow\quad x+y\sqrt D=\varepsilon^n.\]</p>
+<p>\(\alpha&gt;1\) なので \(n=0\) は不可能。よって任意の正整数解は正整数指数の累乗で表される。逆に任意の正整数 \(n\) に対して</p>
+<p>\[\varepsilon^n=X_n+Y_n\sqrt D\]</p>
+<p>とおく。初項は \((X_1,Y_1)=(a,b)\)。\(\varepsilon\) を掛けて係数を比較すれば</p>
+<p>\[\begin{aligned}(a+b\sqrt D)(X_n+Y_n\sqrt D)&amp;=(aX_n+DbY_n)\\&amp;\quad+(bX_n+aY_n)\sqrt D,\\X_{n+1}&amp;=aX_n+DbY_n,\\Y_{n+1}&amp;=bX_n+aY_n.\end{aligned}\]</p>
+<p>\(a,b,D\) は正整数であるから、帰納法で全ての \(X_n,Y_n\) は正整数となる。また</p>
+<p>\[X_n^2-DY_n^2=N_D(\varepsilon^n)=N_D(\varepsilon)^n=1.\]</p>
+<p>従って累乗から得られる組はすべて正整数解である。必要性と十分性が成立した。さらに \(\varepsilon&gt;1\) なので指数が異なれば累乗の値も異なり、解の表示は一意である。</p>
+<h4 class="step">補足：一般項と具体例</h4>
+<p>共役の積が1であることから \(\overline{\varepsilon^n}=\varepsilon^{-n}\)。元の式と共役な式を加減することで</p>
+<p>\[\boxed{\begin{aligned}X_n&amp;=\frac{\varepsilon^n+\varepsilon^{-n}}2,\\Y_n&amp;=\frac{\varepsilon^n-\varepsilon^{-n}}{2\sqrt D}.\end{aligned}}\]</p>
+<p>両成分は漸化式から狭義増加する。実際 \(a\ge2,\ b\ge1\)（\(a^2=1+Db^2&gt;1\)）なので \(X_{n+1}-X_n=(a-1)X_n+DbY_n&gt;0\)、\(Y_{n+1}-Y_n=bX_n+(a-1)Y_n&gt;0\)。個別に求めた結果も次の表のように統一される。</p>
+<p>\[\begin{array}{c|c|c|c}D&amp;(a,b)&amp;(X_2,Y_2)&amp;\varepsilon\\\hline2&amp;(3,2)&amp;(17,12)&amp;3+2\sqrt2\\3&amp;(2,1)&amp;(7,4)&amp;2+\sqrt3\\6&amp;(5,2)&amp;(49,20)&amp;5+2\sqrt6\\7&amp;(8,3)&amp;(127,48)&amp;8+3\sqrt7\end{array}\]</p>
+<p>一般の非平方数 \(D\) に対する正整数解の存在はペル方程式の存在定理として知られているが、本問ではそれを仮定しており、証明していない。後続の応用問題では具体的な基本解をまず見つけた後、この構造定理を用いて全解を分類できる。</p>
+<section class="answer"><h3>答え</h3><p>(1) \(\boxed{\varepsilon^{-1}=a-b\sqrt D}\)。</p>
+<p>(2) \(\displaystyle n=\left\lfloor\frac{\log(x+y\sqrt D)}{\log\varepsilon}\right\rfloor\ge0\) とすれば \(1\le(x+y\sqrt D)\varepsilon^{-n}&lt;\varepsilon\)。</p>
+<p>(3) \(\boxed{(x+y\sqrt D)\varepsilon^{-n}=1}\)。</p>
+<p>(4) 正整数解が存在するとの仮定の下で全正整数解は \[\boxed{x+y\sqrt D=(a+b\sqrt D)^n\quad(n=1,2,\ldots)}\] であり指数は一意である。</p>
+</section><p class="note">タイトル：一般のペル方程式の構造定理 ― 共役・ノルム・基本区間への帰着による全正整数解の分類</p></details></article><nav class="chapter" aria-label="章の移動"><a href="index.html">目次</a><a href="a.html">A</a><strong aria-current="page">B</strong><a href="c.html">C</a><a href="d.html">D</a><a href="e.html">E</a><a href="f.html">F</a></nav></main><footer class="wrap"><a href="index.html">全36題の目次へ</a></footer><script>document.getElementById('openAll').addEventListener('click',()=>document.querySelectorAll('details').forEach(d=>d.open=true));document.getElementById('closeAll').addEventListener('click',()=>document.querySelectorAll('details').forEach(d=>d.open=false));</script></body></html>
