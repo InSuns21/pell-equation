@@ -140,17 +140,149 @@
 <p>(3) \(\boxed{(5,5,6),\ (65,65,66)}\)（周長16、196）。</p>
 <p>(4) \[\boxed{(3b-2)+h\sqrt3=(7+4\sqrt3)^n\quad(n\ge1)}\] により相異なる三角形を無限個得る。</p>
 </section><p class="note">タイトル：整数面積をもつ二等辺三角形 ― 三平方の定理・有理数の整数性・合同式によるペル方程式の解の選別</p></details></article>
-<article id="C-4"><h2>C-4　三角数の平方数倍</h2><div class="meta"><span class="stars" aria-label="難易度 3/5">★★★☆☆</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>\(1+2+\cdots+n=3m^2\) を満たす正整数 \(m,n\) について、(1) ペル方程式へ帰着せよ。(2) 全正整数解を求めよ。(3) \(n\le1000\) の解を求めよ。</p></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)　平方完成</h4><p>\(n(n+1)=6m^2\) だから \[(2n+1)^2-24m^2=1.\]</p><p>\[\begin{aligned}4n^2+4n&amp;=24m^2,\\4n^2+4n+1&amp;=24m^2+1,\\(2n+1)^2-24m^2&amp;=1.\end{aligned}\]</p>
-<h4 class="step">(2)　全解の決定</h4><p>\(X=2n+1,\ Y=m\)。\(Y=1\) で \(X=5\) となるから最小解は \((5,1)\)。B-6により \(X+Y\sqrt{24}=(5+\sqrt{24})^k\)。法2から \(X\) は奇数なので \(n=(X-1)/2\) は正整数、すべての正指数が元の解に対応する。</p><p>\(D=24\) は平方数でなく、\((5,1)\) が正整数解なので B-6 の仮定を満たす。 \(X\) は奇数で \(X\ge5\)、従って \(n=(X-1)/2\ge2\) は整数である。逆代入すれば元の方程式を満たす。</p>
-<h4 class="step">(3)　上限の吟味</h4><p>\(X'=5X+24Y,\ Y'=X+5Y\) を用いて \[(X,Y)=(5,1),(49,10),(485,99),(4801,980),\ldots\] \(X\le2001\) の条件を満たすのは最初の3組のみ。</p><p>\[\begin{array}{c|r|r|r}k&amp;X_k&amp;Y_k&amp;n\\\hline1&amp;5&amp;1&amp;2\\2&amp;25+24=49&amp;5+5=10&amp;24\\3&amp;245+240=485&amp;49+50=99&amp;242\\4&amp;2425+2376=4801&amp;485+495=980&amp;2400\end{array}\]
-第4解から上限を超える。\(X'=5X+24Y&gt;X\) なので以降の解も除外できる。</p><section class="answer"><h3>答え</h3><p>\[\boxed{2n+1+m\sqrt{24}=(5+\sqrt{24})^k\ (k\ge1)}\] \[\boxed{(n,m)=(2,1),(24,10),(242,99)}\]</p></section><p class="note">タイトル：三角数の平方数倍 ― ペル方程式のテーマ別演習</p></details></article>
-<article id="C-5"><h2>C-5　左右の和が釣り合う整数</h2><div class="meta"><span class="stars" aria-label="難易度 4/5">★★★★☆</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>正整数 \(n,r\) に対し \(1+\cdots+(n-1)=(n+1)+\cdots+(n+r)\) とする。(1) \(\{2(n+r)+1\}^2-8n^2=1\) を導け。(2) \(n\) の値を小さい順に4個求めよ。(3) 無限個あることを示せ。</p></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)　和の変形</h4><p>\(M=n+r\) とおく。右辺は \(M(M+1)/2-n(n+1)/2\)。移項すると \[\begin{aligned}\frac{M(M+1)}2&amp;=\frac{n(n-1)}2+\frac{n(n+1)}2=n^2,\\ (2M+1)^2-8n^2&amp;=1.\end{aligned}\]</p><p>総和公式から
-\[\frac{n(n-1)}2=\frac{(n+r)(n+r+1)}2-\frac{n(n+1)}2.\]
-移項すれば \(\frac{(n+r)(n+r+1)}2=n^2\)。逆にこの式から元の和の等式を復元できる。</p>
-<h4 class="step">(2)・(3)　全解と具体値</h4><p>C-1と同じ方程式より \(2M+1+n\sqrt8=(3+\sqrt8)^k\)。最初の5組 \((M,n)\) は \[(1,1),(8,6),(49,35),(288,204),(1681,1189).\] \(k=1\) は \(r=0\) のため除く。\(n&gt;1\) なら \(n(n+1)/2&lt;n^2=M(M+1)/2\) より \(M&gt;n\)、従って \(r&gt;0\)。すべての \(k\ge2\) が解となり、無限個存在する。</p><p>\(X=2M+1\) とし \((X',n')=(3X+8n,X+3n)\) で計算する。
-\[\begin{array}{c|r|r|r|r}k&amp;X&amp;M&amp;n&amp;r=M-n\\\hline1&amp;3&amp;1&amp;1&amp;0\\2&amp;17&amp;8&amp;6&amp;2\\3&amp;99&amp;49&amp;35&amp;14\\4&amp;577&amp;288&amp;204&amp;84\\5&amp;3363&amp;1681&amp;1189&amp;492\end{array}\]
-第1解は不適。第2解では \(1+2+3+4+5=15=7+8\)。\(k\ge2\) では \(n&gt;1\) だから \(n(n+1)/2&lt;n^2=M(M+1)/2\)。三角数は添字とともに増加するので \(M&gt;n\) が保証される。</p><section class="answer"><h3>答え</h3><p>\[\boxed{n=6,\ 35,\ 204,\ 1189;\quad 2(n+r)+1+n\sqrt8=(3+\sqrt8)^k,\ k\ge2}\]</p></section><p class="note">タイトル：左右の和が釣り合う整数 ― ペル方程式のテーマ別演習</p></details></article>
-<article id="C-6"><h2>C-6　2倍すると別の三角数になる三角数</h2><div class="meta"><span class="stars" aria-label="難易度 4/5">★★★★☆</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>\(T_n=n(n+1)/2\) とする。(1) \(T_n=2T_m\) をペル型方程式で表せ。(2) 全正整数組 \((n,m)\) を求めよ。(3) \(n\) の小さい順に3組求めよ。</p></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)　平方完成</h4><p>\(n(n+1)=2m(m+1)\) を4倍して平方完成すると \[(2n+1)^2-2(2m+1)^2=-1.\] 従って \(X=2n+1,\ Y=2m+1\) と置けば負のペル方程式になる。</p><p>\[\begin{aligned}4n(n+1)&amp;=8m(m+1),\\(2n+1)^2-1&amp;=2\{(2m+1)^2-1\},\\(2n+1)^2-2(2m+1)^2&amp;=-1.\end{aligned}\]</p>
-<h4 class="step">(2)　全解の吟味</h4><p>B-5から \(X+Y\sqrt2=(1+\sqrt2)^{2k+1}\ (k\ge0)\)。法2より \(X\) は奇数、法4より \(Y\) も奇数。逆に奇数の \(X,Y&gt;1\) から \(n,m\) が正整数として復元される。基本解 \(k=0\) は \(X=Y=1\) なので除く。以後の係数はともに増加する。</p><p>\(X\) が奇数なので法4で \(1-2Y^2\equiv-1\)、従って \(2Y^2\equiv2\pmod4\) から \(Y\) も奇数。正変換 \((X',Y')=(3X+4Y,2X+3Y)\) によって \(k\ge1\) では \(X\ge7,Y\ge5\)。よって \(n=(X-1)/2,m=(Y-1)/2\) は正整数で、元の等式に戻せる。</p>
-<h4 class="step">(3)　具体値</h4><p>\(k=1,2,3\) で \((X,Y)=(7,5),(41,29),(239,169)\)。</p><p>\[\begin{array}{c|r|r|r|r|r}k&amp;X&amp;Y&amp;n&amp;m&amp;T_n\\\hline1&amp;7&amp;5&amp;3&amp;2&amp;6\\2&amp;41&amp;29&amp;20&amp;14&amp;210\\3&amp;239&amp;169&amp;119&amp;84&amp;7140\end{array}\]
-例えば第3解は \(119\cdot120/2=7140=2\cdot84\cdot85/2\)。両係数は増加するので \(n\) の増加順に一致する。</p><section class="answer"><h3>答え</h3><p>\[\boxed{2n+1+(2m+1)\sqrt2=(1+\sqrt2)^{2k+1}\ (k\ge1)}\] \[\boxed{(n,m)=(3,2),(20,14),(119,84)}\]</p></section><p class="note">タイトル：2倍すると別の三角数になる三角数 ― ペル方程式のテーマ別演習</p></details></article><nav class="chapter" aria-label="章の移動"><a href="index.html">目次</a><a href="a.html">A</a><a href="b.html">B</a><strong aria-current="page">C</strong><a href="d.html">D</a><a href="e.html">E</a><a href="f.html">F</a></nav></main><footer class="wrap"><a href="index.html">全36題の目次へ</a></footer><script>document.getElementById('openAll').addEventListener('click',()=>document.querySelectorAll('details').forEach(d=>d.open=true));document.getElementById('closeAll').addEventListener('click',()=>document.querySelectorAll('details').forEach(d=>d.open=false));</script></body></html>
+<article id="C-4"><h2>C-4　三角数の平方数倍</h2><div class="meta"><span class="stars" aria-label="難易度 3/5">★★★☆☆</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>\(1+2+\cdots+n=3m^2\) を満たす正整数 \(m,n\) について、次の問いに答えよ。</p>
+<p>(1) ペル方程式へ帰着せよ。</p>
+<p>(2) 全正整数解を求めよ。</p>
+<p>(3) \(n\le1000\) の解を求めよ。</p></section><details class="solution" open><summary>解答・解説</summary>
+<p>解法の方針：C-1では三角数が平方数そのものになる条件を考えた。今回は三角数が平方数の3倍になる条件である。三角数の式を平方完成する方法は同じだが、得られるペル方程式の係数が8から24に変わるので、基本解を改めて決める必要がある。</p>
+<h4 class="step">(1) 三角数の公式と平方完成</h4>
+<p><a href="#C-1">C-1 (1)</a> で示した三角数の公式を使う。正整数 n に対し、</p><p>\[T_n=1+2+\cdots+n=\frac{n(n+1)}2.\]</p>
+<p>与式は \(T_n=3m^2\) だから、分母を払って \(n(n+1)=6m^2\) を得る。ここで左辺には二次項と一次項がある。平方完成すると \(n^2+n=(n+1/2)^2-1/4\) であるため、分数を避けるには全体を4倍してから1を加えるとよい。</p>
+<p>\[\begin{aligned}n(n+1)&amp;=6m^2\\4n^2+4n&amp;=24m^2\\4n^2+4n+1&amp;=24m^2+1\\(2n+1)^2-24m^2&amp;=1.\end{aligned}\]</p>
+<p>以上の変形はすべて逆向きにも成立する。そこで \(X=2n+1,\ Y=m\) と置くと</p>
+<p>\[\boxed{X^2-24Y^2=1.}\]</p>
+<p>これが求めるペル方程式である。元の正整数 \(n,m\) からは必ず \(X,Y\) が正整数として得られる。ただし逆向きには、\(X\) の奇数性と \(X\ge3\) を確認する必要がある。</p>
+<h4 class="step">(2) 基本解を特定し、全正整数解を求める</h4>
+<p>まず \(D=24\) は \(4^2&lt;24&lt;5^2\) より平方数でない。正整数 \(Y\) の最小候補 \(Y=1\) を代入すると</p>
+<p>\[X^2=24\cdot1^2+1=25,\qquad X=5.\]</p>
+<p>ここで正の平方根を選んだ。実際 \(5^2-24=1\) なので正整数解の存在が確認できる。また \(X=\sqrt{24Y^2+1}\) は \(Y&gt;0\) で狭義増加するから、\(Y=1\) の解が \(X+Y\sqrt{24}\) を最小にする。従って基本解は \((5,1)\) である。</p>
+<p><a href="b.html#B-6">B-6 (4) の構造定理</a> によれば、非平方数 D のペル方程式に正整数解が存在する場合、全正整数解は基本解に対応する数の正整数乗として一意に表せる。本問では D=24 が非平方数であり、基本解も確認したので、この定理を適用できる。</p><p>\[X_k+Y_k\sqrt{24}=(5+\sqrt{24})^k\qquad(k=1,2,\ldots).\]</p>
+<p>次に元の問題への逆変換を調べる。任意のペル方程式の正整数解について</p>
+<p>\[X^2=24Y^2+1\equiv1\pmod2.\]</p>
+<p>偶数の平方は偶数なので \(X\) は奇数である。さらに \(Y\ge1\) から \(X^2\ge25\)、\(X&gt;0\) より \(X\ge5\)。従って</p>
+<p>\[n=\frac{X-1}{2}\ge2,\qquad m=Y\ge1\]</p>
+<p>はいずれも正整数である。これらを元の式に戻すと</p>
+<p>\[\begin{aligned}\frac{n(n+1)}2&amp;=\frac{(X-1)(X+1)}8\\&amp;=\frac{X^2-1}8\\&amp;=\frac{24Y^2}8=3m^2.\end{aligned}\]</p>
+<p>したがってペル方程式の正整数解はすべて元の問題の解を与える。逆に (1) で元の解がすべてペル方程式の正整数解になることを示したので、全解は漏れなく</p>
+<p>\[\boxed{(2n+1)+m\sqrt{24}=(5+\sqrt{24})^k\quad(k\ge1).}\]</p>
+<p>指数0の累乗は \(X=1,Y=0\) となり \(n=m=0\) に対応するため、正整数という条件から除かれる。指数の一意性と逆変換の一意性により、異なる正整数指数が同じ組を与えることもない。</p>
+<h4 class="step">(3) n の上限を指数の上限に変える</h4>
+<p>条件 \(n\le1000\) は、\(X=2n+1\) を使えば \(X\le2001\) と同値である。全解を順に計算するため、累乗の指数を1増やして</p>
+<p>\[\begin{aligned}X_{k+1}+Y_{k+1}\sqrt{24}&amp;=(5+\sqrt{24})(X_k+Y_k\sqrt{24})\\&amp;=(5X_k+24Y_k)+(X_k+5Y_k)\sqrt{24}.\end{aligned}\]</p>
+<p>係数比較から、初期値 \((X_1,Y_1)=(5,1)\) と漸化式</p>
+<p>\[\begin{cases}X_{k+1}=5X_k+24Y_k,\\Y_{k+1}=X_k+5Y_k.\end{cases}\]</p>
+<p>を得る。ここで \(X_k,Y_k&gt;0\) だから</p>
+<p>\[X_{k+1}-X_k=4X_k+24Y_k&gt;0.\]</p>
+<p>従って \(X_k\) は狭義増加する。一度上限2001を超えたら、それ以降も超えるため、最初の超過まで計算すればすべての解を調べたことになる。</p>
+<p>\[\begin{aligned}(X_2,Y_2)&amp;=(25+24,5+5)=(49,10),\\(X_3,Y_3)&amp;=(245+240,49+50)=(485,99),\\(X_4,Y_4)&amp;=(2425+2376,485+495)=(4801,980).\end{aligned}\]</p>
+<p>\[\begin{array}{c|r|r|r|c}k&amp;X_k&amp;Y_k=m&amp;n=(X_k-1)/2&amp;n\le1000\\\hline1&amp;5&amp;1&amp;2&amp;\text{○}\\2&amp;49&amp;10&amp;24&amp;\text{○}\\3&amp;485&amp;99&amp;242&amp;\text{○}\\4&amp;4801&amp;980&amp;2400&amp;\text{×}\end{array}\]</p>
+<p>\(X_3=485\le2001&lt;X_4=4801\) なので、条件を満たす指数は \(k=1,2,3\) に限る。復元した組を元の等式に代入して確認する。</p>
+<p>\[\begin{aligned}T_2&amp;=\frac{2\cdot3}2=3=3\cdot1^2,\\T_{24}&amp;=\frac{24\cdot25}2=300=3\cdot10^2,\\T_{242}&amp;=\frac{242\cdot243}2=29403=3\cdot99^2.\end{aligned}\]</p>
+<p>以上より指定範囲での解はちょうど3組である。</p>
+<section class="answer"><h3>答え</h3><p>(1) \(X=2n+1,\ Y=m\) とおけば \(\boxed{X^2-24Y^2=1}\)。</p>
+<p>(2) \[\boxed{(2n+1)+m\sqrt{24}=(5+\sqrt{24})^k\quad(k=1,2,\ldots)}\]</p>
+<p>(3) \(\boxed{(n,m)=(2,1),(24,10),(242,99)}\)。</p>
+</section><p class="note">タイトル：三角数が平方数の3倍になる条件 ― 平方完成・基本解の特定・単調性による有限範囲の全解分類</p></details></article>
+<article id="C-5"><h2>C-5　左右の和が釣り合う整数</h2><div class="meta"><span class="stars" aria-label="難易度 4/5">★★★★☆</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>正整数 \(n,r\) に対し \(1+\cdots+(n-1)=(n+1)+\cdots+(n+r)\) とする（項がない和は0とする）。</p>
+<p>(1) \(\{2(n+r)+1\}^2-8n^2=1\) を導け。</p>
+<p>(2) \(n\) の値を小さい順に4個求めよ。</p>
+<p>(3) 無限個あることを示せ。</p></section><details class="solution" open><summary>解答・解説</summary>
+<p>解法の方針：左右の和が等しいという条件を、1から右端までの総和にまとめ直す。すると中央の整数 \(n\) の平方が三角数になる条件が現れる。C-1で分類した平方三角数と同じ方程式を使えるが、今回は右側に少なくとも1項が必要なので、その条件も調べる。</p>
+<h4 class="step">(1) 左右の和から平方三角数への帰着</h4>
+<p>右端の整数を \(M=n+r\) と置く。\(r\) は正整数なので \(M&gt;n\)。左辺は1から \(n-1\) までの和、右辺は \(n+1\) から \(M\) までの和である。中央の \(n\) はどちらにも入らない。\(n=1\) なら左辺は空和（0）となるが、右辺には正整数が少なくとも1個あるから等式は成立しない。</p>
+<p><a href="#C-1">C-1 (1)</a> の和の公式を使い、三角数を \(T_j=j(j+1)/2\) と書く（\(T_0=0\)）。すると右辺は \(T_M-T_n\) であり、問題の等式は</p><p>\[\begin{aligned}T_{n-1}&amp;=T_M-T_n\\T_M&amp;=T_{n-1}+T_n\\&amp;=\frac{(n-1)n}{2}+\frac{n(n+1)}2\\&amp;=\frac{n\{(n-1)+(n+1)\}}2=n^2.\end{aligned}\]</p>
+<p>となる。つまり右端までの総和 \(T_M\) が、中央の整数の平方 \(n^2\) に等しい。この等式の変形はすべて同値である。三角数の定義を代入して平方完成すると</p>
+<p>\[\begin{aligned}\frac{M(M+1)}2&amp;=n^2\\4M^2+4M&amp;=8n^2\\(2M+1)^2-1&amp;=8n^2\\(2M+1)^2-8n^2&amp;=1.\end{aligned}\]</p>
+<p>\(M=n+r\) だったので、求める式は</p>
+<p>\[\boxed{\{2(n+r)+1\}^2-8n^2=1.}\]</p>
+<h4 class="step">(2) 全解を復元して n の小さい順に4個求める</h4>
+<p>\(X=2M+1,\ Y=n\) と置けば \(X^2-8Y^2=1\)。元の問題の解からは \(X,Y\) が正整数として得られる。</p>
+<p><a href="#C-1">C-1 (2)</a> では、D=8 の基本解が (3,1) であることと、B-6の構造定理から全正整数解が次の形になることを証明済みである。</p><p>\[X_k+Y_k\sqrt8=(3+\sqrt8)^k\qquad(k=1,2,\ldots).\]</p>
+<p>また C-1 では \(X_k\) が奇数であることも示した。従って \(M_k=(X_k-1)/2,\ n_k=Y_k\) は正整数である。しかし \(r_k=M_k-n_k\) まで正になるとは限らないので、別に確認する。</p>
+<p>指数 \(k=1\) では \((X_1,Y_1)=(3,1)\) で \(M_1=n_1=1\)、従って \(r_1=0\) である。この解は元の \(r\ge1\) の条件を満たさないため除外する。</p>
+<p>指数 \(k\ge2\) の場合を考える。C-1 の乗算公式から</p>
+<p>\[\begin{cases}X_{k+1}=3X_k+8Y_k,\\Y_{k+1}=X_k+3Y_k.\end{cases}\]</p>
+<p>両係数は正整数なので \(Y_{k+1}-Y_k=X_k+2Y_k&gt;0\)。従って \(k\ge2\) では \(n_k=Y_k&gt;Y_1=1\)。一方、ペル方程式から</p>
+<p>\[\begin{aligned}T_{M_k}&amp;=\frac{X_k^2-1}{8}=Y_k^2=n_k^2,\\T_{M_k}-T_{n_k}&amp;=n_k^2-\frac{n_k(n_k+1)}2\\&amp;=\frac{n_k(n_k-1)}2&gt;0.\end{aligned}\]</p>
+<p>三角数は \(T_{j+1}-T_j=j+1&gt;0\) だから、非負整数の添字 \(j\) に関して狭義増加する。従って \(T_{M_k}&gt;T_{n_k}\) より \(M_k&gt;n_k\)、すなわち \(r_k\ge1\)。さらに</p>
+<p>\[\begin{aligned}T_{M_k}-T_{n_k}&amp;=n_k^2-\frac{n_k(n_k+1)}2\\&amp;=\frac{n_k(n_k-1)}2=T_{n_k-1}.\end{aligned}\]</p>
+<p>となり、元の左右の和の等式も成立する。以上から、指数 \(k\ge2\) が必要十分である。全解は</p>
+<p>\[\boxed{2(n+r)+1+n\sqrt8=(3+\sqrt8)^k\quad(k=2,3,\ldots).}\]</p>
+<p>\(n_k=Y_k\) は狭義増加するので、最初の4個は \(k=2,3,4,5\) に対応する。漸化式により</p>
+<p>\[\begin{aligned}(X_2,Y_2)&amp;=(9+8,3+3)=(17,6),\\(X_3,Y_3)&amp;=(51+48,17+18)=(99,35),\\(X_4,Y_4)&amp;=(297+280,99+105)=(577,204),\\(X_5,Y_5)&amp;=(1731+1632,577+612)=(3363,1189).\end{aligned}\]</p>
+<p>各組について \(M_k=(X_k-1)/2,\ r_k=M_k-Y_k\) を計算する。</p>
+<p>\[\begin{array}{c|r|r|r|r}k&amp;X_k&amp;M_k&amp;n_k&amp;r_k\\\hline1&amp;3&amp;1&amp;1&amp;0\\2&amp;17&amp;8&amp;6&amp;2\\3&amp;99&amp;49&amp;35&amp;14\\4&amp;577&amp;288&amp;204&amp;84\\5&amp;3363&amp;1681&amp;1189&amp;492\end{array}\]</p>
+<figure><svg viewBox="0 0 560 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="最小解 n=6,r=2。1から5までの和と7から8までの和がともに15。6は和に含めない。">
+<rect x="39" y="65" width="290" height="60" rx="7" fill="#145a78" fill-opacity=".13"/>
+<rect x="394" y="65" width="116" height="60" rx="7" fill="#ba6c20" fill-opacity=".15"/>
+<path d="M25 100H532l-7 -4m7 4l-7 4" class="axis"/>
+<path d="M68 95v10" class="axis"/><circle cx="68" cy="100" r="6" fill="#145a78" stroke="#145a78" stroke-width="1.7"/><text x="68" y="122" text-anchor="middle">1</text><path d="M127 95v10" class="axis"/><circle cx="127" cy="100" r="6" fill="#145a78" stroke="#145a78" stroke-width="1.7"/><text x="127" y="122" text-anchor="middle">2</text><path d="M186 95v10" class="axis"/><circle cx="186" cy="100" r="6" fill="#145a78" stroke="#145a78" stroke-width="1.7"/><text x="186" y="122" text-anchor="middle">3</text><path d="M245 95v10" class="axis"/><circle cx="245" cy="100" r="6" fill="#145a78" stroke="#145a78" stroke-width="1.7"/><text x="245" y="122" text-anchor="middle">4</text><path d="M304 95v10" class="axis"/><circle cx="304" cy="100" r="6" fill="#145a78" stroke="#145a78" stroke-width="1.7"/><text x="304" y="122" text-anchor="middle">5</text><path d="M363 95v10" class="axis"/><circle cx="363" cy="100" r="6" fill="white" stroke="#536472" stroke-width="1.7"/><text x="363" y="122" text-anchor="middle">6</text><path d="M422 95v10" class="axis"/><circle cx="422" cy="100" r="6" fill="#ba6c20" stroke="#ba6c20" stroke-width="1.7"/><text x="422" y="122" text-anchor="middle">7</text><path d="M481 95v10" class="axis"/><circle cx="481" cy="100" r="6" fill="#ba6c20" stroke="#ba6c20" stroke-width="1.7"/><text x="481" y="122" text-anchor="middle">8</text>
+<text x="186" y="54" text-anchor="middle" fill="#145a78">左辺：1 + 2 + 3 + 4 + 5</text>
+<text x="452" y="54" text-anchor="middle" fill="#ba6c20">右辺：7 + 8</text>
+<path d="M68 145H304 M68 140V150 M304 140V150 M422 145H481 M422 140V150 M481 140V150" class="axis"/>
+<text x="186" y="166" text-anchor="middle">和 = 15</text><text x="452" y="166" text-anchor="middle">和 = 15</text>
+<path d="M363 89V71" class="dash"/><text x="363" y="22" text-anchor="middle">n=6</text><path d="M363 29V62" class="dash"/>
+<text x="363" y="190" text-anchor="middle">中央の6は除く</text><text x="452" y="210" text-anchor="middle">r=2</text>
+</svg><figcaption>最小の非退化解 n=6、r=2 の数直線。左側5項と右側2項の和が等しく、中央の n はどちらにも含まれない。</figcaption></figure><p>例えば最初の有効な解では \(1+2+3+4+5=15=7+8\)。残りも元の左右の和を三角数で計算して検算する。</p>
+<p>\[\begin{array}{r|r|r|r}n&amp;r&amp;T_{n-1}&amp;T_{n+r}-T_n\\\hline6&amp;2&amp;15&amp;36-21=15\\35&amp;14&amp;595&amp;1225-630=595\\204&amp;84&amp;20706&amp;41616-20910=20706\\1189&amp;492&amp;706266&amp;1413721-707455=706266\end{array}\]</p>
+<h4 class="step">(3) 無限個存在することの証明</h4>
+<p>全ての整数 \(k\ge2\) に対し (2) の復元によって正整数組 \((n_k,r_k)\) が得られる。しかも \(n_{k+1}&gt;n_k\) を証明済みなので、異なる指数から異なる \(n\) が得られる。従って条件を満たす \(n\) は無限個存在する。これは、解を生成するだけでなく、異なる解であることまで確認した結論である。</p>
+<p>補足として、C-1との対応では平方三角数の値が \(n_k^2\) で、三角数の添字が \(M_k=n_k+r_k\) である。例えば平方三角数36は \(6^2=T_8\) だから、中央が6、右端が8となる。平方三角数のうち1だけが右側の項を持たない例外である。</p>
+<section class="answer"><h3>答え</h3><p>(1) \(\boxed{\{2(n+r)+1\}^2-8n^2=1}\)。</p>
+<p>(2) \(\boxed{n=6,\ 35,\ 204,\ 1189}\)（対応する \(r=2,14,84,492\)）。</p>
+<p>(3) \[\boxed{2(n+r)+1+n\sqrt8=(3+\sqrt8)^k\quad(k\ge2)}\] の全ての指数が異なる解を与えるため、無限個存在する。</p>
+</section><p class="note">タイトル：左右の和が釣り合う整数 ― 区間和・平方三角数への帰着・退化解の除外による全解分類</p></details></article>
+<article id="C-6"><h2>C-6　2倍すると別の三角数になる三角数</h2><div class="meta"><span class="stars" aria-label="難易度 4/5">★★★★☆</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>非負整数 \(j\) に対して \(T_j=j(j+1)/2\) とする。</p>
+<p>(1) \(T_n=2T_m\) をペル型方程式で表せ。</p>
+<p>(2) 全正整数組 \((n,m)\) を求めよ。</p>
+<p>(3) \(n\) の小さい順に3組求めよ。</p></section><details class="solution" open><summary>解答・解説</summary>
+<p>解法の方針：C-1やC-4では三角数の添字の一方だけを平方完成した。今回は両辺が三角数なので、両方の添字に対して同時に平方完成する。その結果、右辺が−1のペル方程式が得られる。整数解から元の添字に戻るには、両係数が奇数であることが重要になる。</p>
+<h4 class="step">(1) 両方の三角数を平方完成する</h4>
+<p>正整数 \(n,m\) に対し \(T_n=n(n+1)/2,\ T_m=m(m+1)/2\) である。C-1 と同じ平方完成の式</p>
+<p>\[8T_j=4j(j+1)=(2j+1)^2-1\]</p>
+<p>を使えば、三角数を奇数の平方によって表せる。これを両辺に適用すると</p>
+<p>\[\begin{aligned}T_n=2T_m&amp;\Longleftrightarrow 8T_n=16T_m\\&amp;\Longleftrightarrow (2n+1)^2-1=2\{(2m+1)^2-1\}\\&amp;\Longleftrightarrow (2n+1)^2-2(2m+1)^2=-1.\end{aligned}\]</p>
+<p>従って \(X=2n+1,\ Y=2m+1\) と置けば</p>
+<p>\[\boxed{X^2-2Y^2=-1.}\]</p>
+<p>元の添字が正整数なら \(X,Y\) は3以上の奇数である。逆にこのペル型方程式の解から \(n=(X-1)/2,\ m=(Y-1)/2\) を復元するには、両係数が奇数かつ3以上でなければならない。次の小問でこの条件を確認する。</p>
+<h4 class="step">(2) 負のペル方程式の全解と偶奇条件</h4>
+<p><a href="b.html#B-5">B-5 (4)</a> では、右辺が−1の方程式 X²−2Y²=−1 の全正整数解を、(1+√2) の正の奇数乗として分類した。したがって本問でも</p><p>\[X_k+Y_k\sqrt2=(1+\sqrt2)^{2k+1}\qquad(k=0,1,2,\ldots)\]</p>
+<p>と表せる。この分類は、全ての正整数解がこの形になり、逆に全てのこの形の係数が正整数解になることまで保証している。ただし、元の添字の整数条件はここで別に確認する。</p>
+<p>まず \(X_k^2=2Y_k^2-1\) を法2で考えると \(X_k^2\equiv1\pmod2\)。従って \(X_k\) は奇数である。奇数 \(X_k=2s+1\) の平方は</p>
+<p>\[X_k^2=4s(s+1)+1\equiv1\pmod4.\]</p>
+<p>元の方程式を法4で考えると</p>
+<p>\[\begin{aligned}X_k^2-2Y_k^2&amp;=-1,\\1-2Y_k^2&amp;\equiv-1\pmod4,\\2Y_k^2&amp;\equiv2\pmod4.\end{aligned}\]</p>
+<p>最後の合同式は \(4\mid2(Y_k^2-1)\) を意味するので \(2\mid(Y_k^2-1)\)、すなわち \(Y_k^2\equiv1\pmod2\)。よって \(Y_k\) も奇数である。合同式を2で割る際に法も4から2に変わることに注意する。</p>
+<h4 class="step">正の添字の条件と逆向きの確認</h4>
+<p>\(k=0\) では \((X_0,Y_0)=(1,1)\) だから \(n=m=0\) となる。これは正整数組ではない。\(k\ge1\) なら条件を満たすことを示すため、指数を2増やす操作を考える。</p>
+<p>\[\begin{aligned}(1+\sqrt2)^2&amp;=3+2\sqrt2,\\X_{k+1}+Y_{k+1}\sqrt2&amp;=(3+2\sqrt2)(X_k+Y_k\sqrt2)\\&amp;=(3X_k+4Y_k)+(2X_k+3Y_k)\sqrt2.\end{aligned}\]</p>
+<p>係数の一意性により</p>
+<p>\[\begin{cases}X_{k+1}=3X_k+4Y_k,\\Y_{k+1}=2X_k+3Y_k.\end{cases}\]</p>
+<p>全ての \(k\ge0\) で係数は正なので</p>
+<p>\[\begin{aligned}X_{k+1}-X_k&amp;=2X_k+4Y_k&gt;0,\\Y_{k+1}-Y_k&amp;=2X_k+2Y_k&gt;0.\end{aligned}\]</p>
+<p>従って \(k\ge1\) では \(X_k\ge X_1=7,\ Y_k\ge Y_1=5\)。偶奇条件と合わせ、</p>
+<p>\[n_k=\frac{X_k-1}{2}\ge3,\qquad m_k=\frac{Y_k-1}{2}\ge2\]</p>
+<p>は正整数となる。ペル方程式を用いて元の三角数を確認すると</p>
+<p>\[\begin{aligned}8T_{n_k}&amp;=X_k^2-1\\&amp;=2Y_k^2-2\\&amp;=2(Y_k^2-1)=16T_{m_k}.\end{aligned}\]</p>
+<p>従って \(T_{n_k}=2T_{m_k}\)。逆に元の条件を満たす正整数組は (1) からペル方程式の正整数解に対応し、B-5 の分類によりいずれかの奇数乗となる。指数 \(k=0\) は除外されるから、全正整数組は漏れなく</p>
+<p>\[\boxed{(2n+1)+(2m+1)\sqrt2=(1+\sqrt2)^{2k+1}\quad(k\ge1).}\]</p>
+<p>係数の一意性と累乗の指数の一意性により重複もない。\(X_k,Y_k\) の狭義増加から \(n_k,m_k\) も狭義増加するため、解は無限個存在する。</p>
+<h4 class="step">(3) n の小さい順に3組を求める</h4>
+<p>(2) で \(n_k\) が指数の順に狭義増加することを示したので、\(k=1,2,3\) を求めればよい。初期値 \((X_0,Y_0)=(1,1)\) を漸化式に代入する。</p>
+<p>\[\begin{aligned}(X_1,Y_1)&amp;=(3+4,2+3)=(7,5),\\(X_2,Y_2)&amp;=(21+20,14+15)=(41,29),\\(X_3,Y_3)&amp;=(123+116,82+87)=(239,169).\end{aligned}\]</p>
+<p>両係数から1を引いて2で割り、三角数の値も計算する。</p>
+<p>\[\begin{array}{c|r|r|r|r|r|r}k&amp;X_k&amp;Y_k&amp;n&amp;m&amp;T_n&amp;T_m\\\hline1&amp;7&amp;5&amp;3&amp;2&amp;6&amp;3\\2&amp;41&amp;29&amp;20&amp;14&amp;210&amp;105\\3&amp;239&amp;169&amp;119&amp;84&amp;7140&amp;3570\end{array}\]</p>
+<figure><svg viewBox="0 0 560 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="3段の三角数6と2段の三角数3を2組並べたものは同じ6個。">
+<circle cx="150" cy="26" r="8" fill="#145a78"/><circle cx="136" cy="51" r="8" fill="#145a78"/><circle cx="164" cy="51" r="8" fill="#145a78"/><circle cx="122" cy="76" r="8" fill="#145a78"/><circle cx="150" cy="76" r="8" fill="#145a78"/><circle cx="178" cy="76" r="8" fill="#145a78"/><circle cx="352" cy="56" r="8" fill="#ba6c20"/><circle cx="338" cy="81" r="8" fill="#ba6c20"/><circle cx="366" cy="81" r="8" fill="#ba6c20"/><circle cx="456" cy="56" r="8" fill="#ba6c20"/><circle cx="442" cy="81" r="8" fill="#ba6c20"/><circle cx="470" cy="81" r="8" fill="#ba6c20"/>
+<text x="150" y="115" text-anchor="middle">T₃ = 6</text><text x="255" y="77" text-anchor="middle" font-size="22">=</text><text x="404" y="77" text-anchor="middle" font-size="20">+</text><text x="404" y="115" text-anchor="middle">T₂ + T₂ = 3 + 3</text>
+<text x="280" y="161" text-anchor="middle">n=3, m=2</text>
+</svg><figcaption>最小の正整数組 (n,m)=(3,2) における三角数の配置。3段の6個が2段の3個の2組に等しい。</figcaption></figure><p>実際に元の条件に代入すると</p>
+<p>\[\begin{aligned}T_3&amp;=\frac{3\cdot4}{2}=6=2\cdot\frac{2\cdot3}{2},\\T_{20}&amp;=\frac{20\cdot21}{2}=210=2\cdot\frac{14\cdot15}{2},\\T_{119}&amp;=\frac{119\cdot120}{2}=7140=2\cdot\frac{84\cdot85}{2}.\end{aligned}\]</p>
+<h4 class="step">補足：元の添字を直接生成する漸化式</h4>
+<p>\(X=2n+1,\ Y=2m+1\) を乗算公式に代入することで、ペル方程式の係数を経由しなくても次の添字が求まる。</p>
+<p>\[\begin{aligned}2n'+1&amp;=3(2n+1)+4(2m+1)=6n+8m+7,\\2m'+1&amp;=2(2n+1)+3(2m+1)=4n+6m+5,\\n'&amp;=3n+4m+3,\\m'&amp;=2n+3m+2.\end{aligned}\]</p>
+<p>初期値 \((n,m)=(0,0)\) は除外された解だが、1回の変換で \((3,2)\)、次に \((20,14)\)、さらに \((119,84)\) が得られる。全解分類で示した必要十分性により、この漸化式は全ての正整数組を小さい順に生成する。</p>
+<section class="answer"><h3>答え</h3><p>(1) \(\boxed{(2n+1)^2-2(2m+1)^2=-1}\)。</p>
+<p>(2) \[\boxed{(2n+1)+(2m+1)\sqrt2=(1+\sqrt2)^{2k+1}\quad(k=1,2,\ldots)}\]</p>
+<p>(3) \(\boxed{(n,m)=(3,2),(20,14),(119,84)}\)。</p>
+</section><p class="note">タイトル：三角数の2倍が再び三角数となる条件 ― 二重の平方完成・負のペル方程式・奇数条件による全解の分類</p></details></article><nav class="chapter" aria-label="章の移動"><a href="index.html">目次</a><a href="a.html">A</a><a href="b.html">B</a><strong aria-current="page">C</strong><a href="d.html">D</a><a href="e.html">E</a><a href="f.html">F</a></nav></main><footer class="wrap"><a href="index.html">全36題の目次へ</a></footer><script>document.getElementById('openAll').addEventListener('click',()=>document.querySelectorAll('details').forEach(d=>d.open=true));document.getElementById('closeAll').addEventListener('click',()=>document.querySelectorAll('details').forEach(d=>d.open=false));</script></body></html>
