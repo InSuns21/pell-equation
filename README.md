@@ -20,3 +20,7 @@ Settings → Pages → Build and deployment → Source: Deploy from a branch →
 ## 教材・UIの編集方針
 
 `AGENTS.md` を参照。各小問の立式、非自明な途中式、必要十分性、整数性、最小性、収束条件を省略しない。UIラベルの簡潔さと数学解説の詳しさは区別する。
+
+## 詳解再構築計画
+
+[PLAN.md](PLAN.md) — 全36題の個別チェックリスト、推奨バッチ、品質ゲート、進捗。作業単位は品質を維持できる範囲で柔軟にまとめる。
