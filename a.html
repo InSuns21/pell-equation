@@ -1,25 +1,126 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script><title>A — 無理数の累乗・漸化式・基本恒等式 | ペル方程式</title></head><body><header><div class="wrap"><a href="index.html">ペル方程式の総合研究</a><p class="eyebrow">THEME A / 6題</p><h1>無理数の累乗・漸化式・基本恒等式</h1><p>共役な数の積を不変量として扱い、整数解を生み出す仕組みを学ぶ。</p></div></header><main class="wrap"><nav class="chapter" aria-label="章の移動"><a href="index.html">目次</a><strong aria-current="page">A</strong><a href="b.html">B</a><a href="c.html">C</a><a href="d.html">D</a><a href="e.html">E</a><a href="f.html">F</a></nav><div class="toc" aria-label="問題へのリンク"><a href="#A-1">A-1</a><a href="#A-2">A-2</a><a href="#A-3">A-3</a><a href="#A-4">A-4</a><a href="#A-5">A-5</a><a href="#A-6">A-6</a></div><p class="note">難易度：★★＝標準、★★★＝難関、★★★★＝最難関、★★★★★＝発展。</p><button type="button" id="openAll">すべて開く</button><button type="button" id="closeAll">すべて閉じる</button><article id="A-1"><h2>A-1　共役な無理数の累乗</h2><div class="meta"><span class="stars" aria-label="難易度 2/5">★★☆☆☆</span>　<a href="https://mathclinic314.com/ペル方程式１/">2010年度 三重大学の出題を参考にした改題</a></div><section class="problem"><h3>問題</h3><p>正の整数 \(n\) に対して \((2+\sqrt3)^n=a_n+b_n\sqrt3\) とおく。</p>
-<p>(1) \(a_n,b_n\) が正の整数であることを示せ。(2) 連立漸化式を求めよ。(3) \(a_n^2-3b_n^2=1\) を示せ。(4) 一般項を求めよ。</p></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)・(2)　係数比較と帰納法</h4><p>初項は \(a_1=2,\ b_1=1\)。両辺に \(2+\sqrt3\) を掛けると \[\begin{aligned}(2+\sqrt3)(a_n+b_n\sqrt3)&amp;=(2a_n+3b_n)+(a_n+2b_n)\sqrt3.\end{aligned}\] \(\sqrt3\) の無理性より係数は一意であり、 \[a_{n+1}=2a_n+3b_n,\quad b_{n+1}=a_n+2b_n.\] 初項が正の整数で、右辺も正の整数だから帰納法で示された。</p><p>係数比較の根拠は \(\sqrt3\) の無理性である。整数 \(u,v\) に対して \(u+v\sqrt3=0\) なら、\(v\ne0\) のとき \(\sqrt3=-u/v\) となり矛盾する。従って \(u=v=0\)。初項から漸化式を用いれば \((a_2,b_2)=(7,4),\ (a_3,b_3)=(26,15)\) と正整数のまま進む。</p>
-<h4 class="step">(3)　共役との積</h4><p>共役な数を用いる。二項展開で \(\sqrt3\) を \(-\sqrt3\) に置き換えると \[(2-\sqrt3)^n=a_n-b_n\sqrt3.\] 両辺の積を取れば \[a_n^2-3b_n^2=((2+\sqrt3)(2-\sqrt3))^n=1.\]</p>
-<h4 class="step">(4)　一般項</h4><p>二つの累乗の式を加減する。</p><p>\[\begin{aligned}2a_n&amp;=(2+\sqrt3)^n+(2-\sqrt3)^n,\\2\sqrt3\,b_n&amp;=(2+\sqrt3)^n-(2-\sqrt3)^n.\end{aligned}\]
-それぞれ \(2,2\sqrt3\) で割る。また \((2+\sqrt3)(2-\sqrt3)=1\) なので、共役の累乗は逆数の累乗に等しい。</p><section class="answer"><h3>答え</h3><p>\[\boxed{\begin{aligned}a_n&amp;=\frac{(2+\sqrt3)^n+(2-\sqrt3)^n}{2},\\ b_n&amp;=\frac{(2+\sqrt3)^n-(2-\sqrt3)^n}{2\sqrt3}.\end{aligned}}\]</p></section><p class="note">タイトル：共役な無理数の累乗 ― ペル方程式のテーマ別演習</p></details></article>
-<article id="A-2"><h2>A-2　ペル方程式と二項展開</h2><div class="meta"><span class="stars" aria-label="難易度 3/5">★★★☆☆</span>　<a href="https://science-log.com/ホームページ/数学topページ/雑題ログ/雑題ログ：ペル型数列の問題/">2004年度 名古屋大学後期の関連問題を参考にした改題</a></div><section class="problem"><h3>問題</h3><p>\((3+2\sqrt2)^n=a_n+b_n\sqrt2\)（\(n\ge1\)）とする。</p>
-<p>(1) 二項係数による総和で表せ。(2) \(a_n\) は奇数、\(b_n\) は偶数であることを示せ。(3) \(a_n^2-2b_n^2=1\) を示せ。(4) \(a_n,b_n\) が互いに素であることを示せ。</p></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)　偶数次・奇数次の分離</h4><p>\((2\sqrt2)^{2k}=8^k,\ (2\sqrt2)^{2k+1}=2\sqrt2\,8^k\) だから、二項定理の偶数次・奇数次を分けて \[\begin{aligned}a_n&amp;=\sum_{k=0}^{\lfloor n/2\rfloor}\binom n{2k}3^{n-2k}8^k,\\ b_n&amp;=2\sum_{k=0}^{\lfloor(n-1)/2\rfloor}\binom n{2k+1}3^{n-2k-1}8^k.\end{aligned}\]</p><p>二項展開で偶数次・奇数次を分ける途中式は
-\[\begin{aligned}(3+2\sqrt2)^n&amp;=\sum_{j=0}^n\binom nj3^{n-j}(2\sqrt2)^j\\&amp;=\sum_{2k\le n}\binom n{2k}3^{n-2k}8^k\\&amp;\quad+\sqrt2\sum_{2k+1\le n}\binom n{2k+1}3^{n-2k-1}2\cdot8^k.\end{aligned}\]
-各和の \(k\) は非負整数。添字の上限が異なる理由は \(2k\le n\) と \(2k+1\le n\) の違いにある。</p>
-<h4 class="step">(2)　偶奇の判定</h4><p>\(a_n\) の第0項は奇数 \(3^n\)、残りは8の倍数。\(b_n\) は式全体が2の倍数。</p><p>例えば \(n=2\) では \(a_2=9+8=17,\ b_2=2\cdot2\cdot3=12\)。偶奇の主張は、二項展開の全項ではなく定数項と残りの倍数性から従う。</p>
-<h4 class="step">(3)　共役との積</h4><p>共役との積により \[(a_n+b_n\sqrt2)(a_n-b_n\sqrt2)=(9-8)^n=1.\]</p>
-<h4 class="step">(4)　公約数</h4><p>公約数 \(d\) があれば \(d^2\mid a_n^2-2b_n^2=1\)。したがって正の最大公約数は1。</p><p>\(d=\gcd(a_n,b_n)\) とし \(a_n=dA,\ b_n=dB\) と書くと
-\[d^2(A^2-2B^2)=1.\]
-括弧内は整数なので正整数 \(d^2\) は1の約数に限られる。従って \(d=1\)。</p><section class="answer"><h3>答え</h3><p>\[\boxed{a_n\equiv1\pmod2,\quad b_n\equiv0\pmod2,\quad a_n^2-2b_n^2=1,\quad\gcd(a_n,b_n)=1}\]</p></section><p class="note">タイトル：ペル方程式と二項展開 ― ペル方程式のテーマ別演習</p></details></article>
-<article id="A-3"><h2>A-3　不変量を持つ漸化式</h2><div class="meta"><span class="stars" aria-label="難易度 3/5">★★★☆☆</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>\(u_0=0,\ u_1=1,\ u_{n+2}=6u_{n+1}-u_n\) とする。</p>
-<p>(1) 一般項を求めよ。(2) \(u_{n+1}^2-u_nu_{n+2}=1\) を証明せよ。(3) \(v_n=u_{n+1}-3u_n\) に対し \(v_n^2-8u_n^2=1\) を示せ。</p></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)　一般項</h4><p>特性方程式は \(t^2-6t+1=0\)。根を \(\alpha=3+2\sqrt2,\ \beta=3-2\sqrt2\) とすれば、\((\alpha^n-\beta^n)/(\alpha-\beta)\) は漸化式と初期条件を満たす。漸化式による一意性より \[u_n=\frac{\alpha^n-\beta^n}{4\sqrt2}.\]</p><p>特性方程式による一般項の導出を確認する。 \(\alpha+\beta=6,\ \alpha\beta=1\) だから
-\[\begin{aligned}u_{n+2}-\alpha u_{n+1}&amp;=\beta u_{n+1}-u_n\\&amp;=\beta(u_{n+1}-\alpha u_n).\end{aligned}\]
-初期値より \(u_1-\alpha u_0=1\) なので \(u_{n+1}-\alpha u_n=\beta^n\)。同様に \(u_{n+1}-\beta u_n=\alpha^n\)。両式の差から \((\alpha-\beta)u_n=\alpha^n-\beta^n\) を得る。</p>
-<h4 class="step">(2)　不変量</h4><p>\(I_n=u_{n+1}^2-u_nu_{n+2}\) とおくと \[\begin{aligned}I_{n+1}&amp;=u_{n+2}^2-u_{n+1}(6u_{n+2}-u_{n+1})\\&amp;=u_{n+1}^2+u_{n+2}(u_{n+2}-6u_{n+1})\\&amp;=u_{n+1}^2-u_nu_{n+2}=I_n.\end{aligned}\] \(I_0=1\) より結論を得る。</p><p>\(u_2=6\) より \(I_0=1^2-0\cdot6=1\)。従って \(I_{n+1}=I_n\) を繰り返せばすべての非負整数 \(n\) で \(I_n=1\)。</p>
-<h4 class="step">(3)　ペル方程式への接続</h4><p>平方を展開し、漸化式を使う。 \[\begin{aligned}v_n^2-8u_n^2&amp;=u_{n+1}^2-6u_nu_{n+1}+u_n^2\\&amp;=u_{n+1}^2-u_nu_{n+2}=1.\end{aligned}\]</p><p>一般項から
-\[\begin{aligned}v_n&amp;=\frac{\alpha^n(\alpha-3)-\beta^n(\beta-3)}{4\sqrt2}\\&amp;=\frac{\alpha^n+\beta^n}{2}.\end{aligned}\]
-従って \(v_n+u_n\sqrt8=(3+\sqrt8)^n\)。不変量がペル方程式そのものになっている。</p><section class="answer"><h3>答え</h3><p>\[\boxed{u_n=\frac{(3+2\sqrt2)^n-(3-2\sqrt2)^n}{4\sqrt2},\quad I_n=v_n^2-8u_n^2=1}\]</p></section><p class="note">タイトル：不変量を持つ漸化式 ― ペル方程式のテーマ別演習</p></details></article>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script><title>A — 無理数の累乗・漸化式・基本恒等式 | ペル方程式</title></head><body><header><div class="wrap"><a href="index.html">ペル方程式の総合研究</a><p class="eyebrow">THEME A / 6題</p><h1>無理数の累乗・漸化式・基本恒等式</h1><p>共役な数の積を不変量として扱い、整数解を生み出す仕組みを学ぶ。</p></div></header><main class="wrap"><nav class="chapter" aria-label="章の移動"><a href="index.html">目次</a><strong aria-current="page">A</strong><a href="b.html">B</a><a href="c.html">C</a><a href="d.html">D</a><a href="e.html">E</a><a href="f.html">F</a></nav><div class="toc" aria-label="問題へのリンク"><a href="#A-1">A-1</a><a href="#A-2">A-2</a><a href="#A-3">A-3</a><a href="#A-4">A-4</a><a href="#A-5">A-5</a><a href="#A-6">A-6</a></div><p class="note">難易度：★★＝標準、★★★＝難関、★★★★＝最難関、★★★★★＝発展。</p><button type="button" id="openAll">すべて開く</button><button type="button" id="closeAll">すべて閉じる</button><article id="A-1"><h2>A-1　共役な無理数の累乗</h2><div class="meta"><span class="stars" aria-label="難易度 2/5">★★☆☆☆</span>　<a href="https://mathclinic314.com/ペル方程式１/">2010年度 三重大学の出題を参考にした改題</a></div><p class="note">参考元は2010年度三重大学の平方根2に関するペル方程式の問題。本問は平方根3に変更し、共役と一般項を加えた独自改題。大学公式原本は未照合。</p><section class="problem"><h3>問題</h3><p>正の整数 \(n\) に対して \((2+\sqrt3)^n=a_n+b_n\sqrt3\) とおく。</p>
+<p>(1) \(a_n,b_n\) が正の整数であることを示せ。(2) 連立漸化式を求めよ。(3) \(a_n^2-3b_n^2=1\) を示せ。(4) 一般項を求めよ。</p></section><details class="solution" open><summary>解答・解説</summary>
+<p>解法の方針：\(2+\sqrt3\) を繰り返し掛けると、\(\sqrt3\) の偶数乗は整数となり、奇数乗は整数倍の \(\sqrt3\) となる。このため整数部分の係数と \(\sqrt3\) の係数を二つの数列として扱える。さらに符号を変えた \(2-\sqrt3\) を利用すれば、二つの係数を分離できる。</p>
+<h4 class="step">(1) 正の整数係数の存在と一意性</h4>
+<p>まず、整数 \(a,b\) による表示 \(a+b\sqrt3\) が一意であることを確認する。もし \(a+b\sqrt3=c+d\sqrt3\) なら、移項して</p>
+<p>\[a-c=(d-b)\sqrt3.\]</p>
+<p>\(d\ne b\) なら \(\sqrt3=(a-c)/(d-b)\) は有理数となる。しかし \(\sqrt3\) は無理数である。実際、互いに素な正整数 \(r,s\) で \(\sqrt3=r/s\) と書けると仮定すれば \(r^2=3s^2\) より \(3\mid r\)。\(r=3k\) を代入すると \(s^2=3k^2\) より \(3\mid s\) となり、互いに素であることに反する。従って \(d=b\)、さらに \(a=c\) である。</p>
+<p>次に数学的帰納法で存在と正の整数性を示す。\(n=1\) では</p>
+<p>\[(2+\sqrt3)^1=2+1\sqrt3\]</p>
+<p>より \(a_1=2,\ b_1=1\) と取れる。ある正整数 \(n=k\) に対して \(a_k,b_k\) が正整数であり、\((2+\sqrt3)^k=a_k+b_k\sqrt3\) と表せると仮定する。すると</p>
+<p>\[\begin{aligned}(2+\sqrt3)^{k+1}&amp;=(a_k+b_k\sqrt3)(2+\sqrt3)\\&amp;=2a_k+a_k\sqrt3+2b_k\sqrt3+3b_k\\&amp;=(2a_k+3b_k)+(a_k+2b_k)\sqrt3.\end{aligned}\]</p>
+<p>\(2a_k+3b_k,\ a_k+2b_k\) はともに正整数であるから \(n=k+1\) でも表示できる。初項と帰納段階を示したので、すべての正整数 \(n\) で \(a_n,b_n\) は正整数として一意に定まる。</p>
+<h4 class="step">(2) 連立漸化式を求める</h4>
+<p>(1) の展開を一般の \(n\) で書くと \((2+\sqrt3)^{n+1}=(2a_n+3b_n)+(a_n+2b_n)\sqrt3\) である。一方、定義により左辺は \(a_{n+1}+b_{n+1}\sqrt3\)。表示の一意性から係数を比較して</p>
+<p>\[\boxed{\begin{cases}a_{n+1}=2a_n+3b_n,\\b_{n+1}=a_n+2b_n\end{cases}\qquad(n\ge1).}\]</p>
+<p>この二つの式を連立漸化式という。初期値 \(a_1=2,\ b_1=1\) から順に計算できる。</p>
+<p>\[\begin{aligned}a_2&amp;=2\cdot2+3\cdot1=7,&amp; b_2&amp;=2+2\cdot1=4,\\a_3&amp;=2\cdot7+3\cdot4=26,&amp; b_3&amp;=7+2\cdot4=15.\end{aligned}\]</p>
+<h4 class="step">(3) 共役な数を掛けて不変量を求める</h4>
+<p>\(a+b\sqrt3\) に対して \(a-b\sqrt3\) を共役な数と呼ぶ。共役を取ると和・積の計算が保たれる。積の場合は</p>
+<p>\[\begin{aligned}(a+b\sqrt3)(c+d\sqrt3)&amp;=(ac+3bd)+(ad+bc)\sqrt3,\\(a-b\sqrt3)(c-d\sqrt3)&amp;=(ac+3bd)-(ad+bc)\sqrt3.\end{aligned}\]</p>
+<p>である。従って共役を取る操作は繰り返しの積にも適用でき、\((2+\sqrt3)^n=a_n+b_n\sqrt3\) の共役を取ると</p>
+<p>\[(2-\sqrt3)^n=a_n-b_n\sqrt3.\]</p>
+<p>ここで \(a_n^2-3b_n^2\) は平方差の形であるため、元の式と共役な式を掛けることを考える。</p>
+<p>\[\begin{aligned}a_n^2-3b_n^2&amp;=(a_n+b_n\sqrt3)(a_n-b_n\sqrt3)\\&amp;=(2+\sqrt3)^n(2-\sqrt3)^n\\&amp;=\{(2+\sqrt3)(2-\sqrt3)\}^n\\&amp;=(4-3)^n=1.\end{aligned}\]</p>
+<p>このように \(n\) が変わっても値が一定の式を不変量という。実際、初めの3組では</p>
+<p>\[\begin{array}{c|r|r|r}n&amp;a_n&amp;b_n&amp;a_n^2-3b_n^2\\\hline1&amp;2&amp;1&amp;4-3=1\\2&amp;7&amp;4&amp;49-48=1\\3&amp;26&amp;15&amp;676-675=1\end{array}\]</p>
+<h4 class="step">(4) 連立方程式の加減による一般項</h4>
+<p>元の累乗と (3) で得た共役の累乗を、未知数 \(a_n,b_n\) に関する連立方程式とみなす。</p>
+<p>\[\begin{cases}a_n+b_n\sqrt3=(2+\sqrt3)^n,\\a_n-b_n\sqrt3=(2-\sqrt3)^n.\end{cases}\]</p>
+<p>上の式と下の式を足すと \(\sqrt3\) の項が消え、引くと整数係数の項が消える。</p>
+<p>\[\begin{aligned}2a_n&amp;=(2+\sqrt3)^n+(2-\sqrt3)^n,\\2b_n\sqrt3&amp;=(2+\sqrt3)^n-(2-\sqrt3)^n.\end{aligned}\]</p>
+<p>従ってそれぞれ \(2,\ 2\sqrt3\) で割ると答えの一般項を得る。\(n=1\) を代入すれば \(a_1=2,\ b_1=1\) に戻る。また \((2+\sqrt3)(2-\sqrt3)=1\) なので、\((2-\sqrt3)^n=(2+\sqrt3)^{-n}\) とも書ける。</p>
+<h4 class="step">補足：ペル方程式との関係</h4>
+<p>(3) は \(x^2-3y^2=1\) の正整数解を作っている。漸化式より \(b_{n+1}-b_n=a_n+b_n&gt;0\) であるから、互いに異なる解が無限個得られる。ただし、ここでは全ての正整数解がこの方法で得られることまでは示していない。それは <a href="b.html#B-2">B-2（平方根3の場合）</a> で証明する。</p><section class="answer"><h3>答え</h3><p>(1) 任意の正整数 \(n\) について \(a_n,b_n\) は一意に定まる正整数。</p>
+<p>(2) \[\boxed{a_1=2,\ b_1=1,\quad a_{n+1}=2a_n+3b_n,\ b_{n+1}=a_n+2b_n}\]</p>
+<p>(3) \[\boxed{a_n^2-3b_n^2=1}\]</p>
+<p>(4) \[\boxed{\begin{aligned}a_n&amp;=\frac{(2+\sqrt3)^n+(2-\sqrt3)^n}{2},\\b_n&amp;=\frac{(2+\sqrt3)^n-(2-\sqrt3)^n}{2\sqrt3}.\end{aligned}}\]</p>
+</section><p class="note">タイトル：共役な無理数の累乗 ― 係数比較・数学的帰納法・共役の積によるペル方程式の解の生成</p></details></article>
+<article id="A-2"><h2>A-2　ペル方程式と二項展開</h2><div class="meta"><span class="stars" aria-label="難易度 3/5">★★★☆☆</span>　<a href="https://science-log.com/ホームページ/数学topページ/雑題ログ/雑題ログ：ペル型数列の問題/">2004年度 名古屋大学後期の関連問題を参考にした改題</a></div><p class="note">参考元は2004年度名古屋大学後期（自然情報）第3問（選択）。同じ累乗を題材に漸化式・不変量・有理近似を問う。本問は二項展開・偶奇・互いに素の証明に再構成したもの。大学公式原本は未照合。</p><section class="problem"><h3>問題</h3><p>\((3+2\sqrt2)^n=a_n+b_n\sqrt2\)（\(n\ge1\)）とする。</p>
+<p>(1) 二項係数による総和で表せ。(2) \(a_n\) は奇数、\(b_n\) は偶数であることを示せ。(3) \(a_n^2-2b_n^2=1\) を示せ。(4) \(a_n,b_n\) が互いに素であることを示せ。</p></section><details class="solution" open><summary>解答・解説</summary>
+<p>解法の方針：A-1では積を1回ずつ計算したが、本問では二項定理で \(n\) 乗を一度に展開する。指数の偶奇によって \(\sqrt2\) が残るかどうかが決まるため、二つの係数を直接求められる。</p>
+<h4 class="step">(1) 二項展開を偶数次と奇数次に分ける</h4>
+<p>二項係数 \(\binom nj=n!/(j!(n-j)!)\) は \(n\) 個のものから \(j\) 個を選ぶ組合せの数であり、\(0\le j\le n\) のとき正整数である。二項定理を適用すると</p>
+<p>\[(3+2\sqrt2)^n=\sum_{j=0}^{n}\binom nj3^{n-j}(2\sqrt2)^j.\]</p>
+<p>最初の数項を展開した形を見れば、どの項がどちらの係数に入るか分かりやすい。例えば \(n=3\) のとき</p>
+<p>\[\begin{aligned}(3+2\sqrt2)^3&amp;=27+3\cdot9\cdot2\sqrt2\\&amp;\quad+3\cdot3\cdot8+16\sqrt2\\&amp;=(27+72)+(54+16)\sqrt2\\&amp;=99+70\sqrt2.\end{aligned}\]</p>
+<p>一般の \(n\) では偶数 \(j=2k\) と奇数 \(j=2k+1\) に分ける。</p>
+<p>\[\begin{aligned}(2\sqrt2)^{2k}&amp;=\{(2\sqrt2)^2\}^{k}=8^k,\\(2\sqrt2)^{2k+1}&amp;=2\sqrt2\,8^k.\end{aligned}\]</p>
+<p>\(\lfloor t\rfloor\) を \(t\) 以下の最大の整数とする。偶数次では \(0\le 2k\le n\) より \(0\le k\le\lfloor n/2\rfloor\)、奇数次では \(0\le 2k+1\le n\) より \(0\le k\le\lfloor(n-1)/2\rfloor\) である。従って</p>
+<p>\[\begin{aligned}(3+2\sqrt2)^n&amp;=\sum_{k=0}^{\lfloor n/2\rfloor}\binom n{2k}3^{n-2k}8^k\\&amp;\quad+\sqrt2\left(2\sum_{k=0}^{\lfloor(n-1)/2\rfloor}\binom n{2k+1}3^{n-2k-1}8^k\right).\end{aligned}\]</p>
+<p>それぞれの和の各項は正整数である。また \(n\ge1\) ではどちらの和も少なくとも \(k=0\) の項を含むため、両係数は正整数である。\(\sqrt2\) の無理性（既約分数で表すと分子・分母がともに偶数となることから示せる）により、A-1と同様に整数係数の表示は一意である。よって</p>
+<p>\[\begin{aligned}a_n&amp;=\sum_{k=0}^{\lfloor n/2\rfloor}\binom n{2k}3^{n-2k}8^k,\\b_n&amp;=2\sum_{k=0}^{\lfloor(n-1)/2\rfloor}\binom n{2k+1}3^{n-2k-1}8^k.\end{aligned}\]</p>
+<h4 class="step">(2) 奇数・偶数の判定</h4>
+<p>(1) の \(a_n\) の式の \(k=0\) の項は \(\binom n0 3^n8^0=3^n\)。残りの項では \(k\ge1\) なので \(8^k\) は8の倍数である。従って</p>
+<p>\[a_n=3^n+8\sum_{k=1}^{\lfloor n/2\rfloor}\binom n{2k}3^{n-2k}8^{k-1}.\]</p>
+<p>\(n=1\) では和が空であり、0とする。右辺第1項は奇数、第2項は偶数だから \(a_n\) は奇数である。一方 \(b_n\) は (1) の式全体に整数2が掛かっているため偶数である。</p>
+<h4 class="step">(3) 共役の積によるペル方程式</h4>
+<p>二項展開において \(2\sqrt2\) を \(-2\sqrt2\) に置き換えると、偶数次の項は変化せず、奇数次の項は符号が反転する。(1) の係数をそのまま用いて</p>
+<p>\[(3-2\sqrt2)^n=a_n-b_n\sqrt2\]</p>
+<p>が成り立つ。元の累乗と掛け合わせると</p>
+<p>\[\begin{aligned}a_n^2-2b_n^2&amp;=(a_n+b_n\sqrt2)(a_n-b_n\sqrt2)\\&amp;=(3+2\sqrt2)^n(3-2\sqrt2)^n\\&amp;=(3^2-(2\sqrt2)^2)^n\\&amp;=(9-8)^n=1.\end{aligned}\]</p>
+<p>従って \((a_n,b_n)\) は \(x^2-2y^2=1\) の正整数解となる。二項展開による係数の式は複雑でも、共役との積は非常に簡単になる。</p>
+<h4 class="step">(4) 最大公約数が1であることの証明</h4>
+<p>二つの整数が互いに素であるとは、最大公約数が1であることである。\(d=\gcd(a_n,b_n)\) とおけば、\(d\) は正整数であり、ある正整数 \(A,B\) に対して \(a_n=dA,\ b_n=dB\) と書ける。(3) に代入して</p>
+<p>\[\begin{aligned}1&amp;=(dA)^2-2(dB)^2\\&amp;=d^2(A^2-2B^2).\end{aligned}\]</p>
+<p>括弧の中は整数である。したがって正整数 \(d^2\) は1を割り切る。\(d^2=1\) でなければならないから \(d=1\)。これで互いに素であることが示された。</p>
+<h4 class="step">具体例と漸化式による検算</h4>
+<p>A-1と同じ係数比較を使うと \((3+2\sqrt2)^{n+1}=(3a_n+4b_n)+(2a_n+3b_n)\sqrt2\) なので</p>
+<p>\[\begin{cases}a_{n+1}=3a_n+4b_n,\\b_{n+1}=2a_n+3b_n.\end{cases}\]</p>
+<p>初期値 \((a_1,b_1)=(3,2)\) から計算すると次のようになる。</p>
+<p>\[\begin{array}{c|r|r|r}n&amp;a_n&amp;b_n&amp;a_n^2-2b_n^2\\\hline1&amp;3&amp;2&amp;9-8=1\\2&amp;17&amp;12&amp;289-288=1\\3&amp;99&amp;70&amp;9801-9800=1\\4&amp;577&amp;408&amp;332929-332928=1\end{array}\]</p>
+<p>(4) の論証は \(D=2\) に限らず、整数 \(D,x,y\) に対して \(x^2-Dy^2=\pm1\) が成り立つときにもそのまま使える。共通の約数の平方が1を割るため、常に \(\gcd(x,y)=1\) となる。</p>
+<section class="answer"><h3>答え</h3><p>(1) \[\boxed{\begin{aligned}a_n&amp;=\sum_{k=0}^{\lfloor n/2\rfloor}\binom n{2k}3^{n-2k}8^k,\\b_n&amp;=2\sum_{k=0}^{\lfloor(n-1)/2\rfloor}\binom n{2k+1}3^{n-2k-1}8^k.\end{aligned}}\]</p>
+<p>(2) \(a_n\) は奇数、\(b_n\) は偶数。</p>
+<p>(3) \(\boxed{a_n^2-2b_n^2=1}\)</p>
+<p>(4) \(\boxed{\gcd(a_n,b_n)=1}\)</p>
+</section><p class="note">タイトル：ペル方程式と二項展開 ― 偶奇による係数分離・共役の積・最大公約数の評価</p></details></article>
+<article id="A-3"><h2>A-3　不変量を持つ漸化式</h2><div class="meta"><span class="stars" aria-label="難易度 3/5">★★★☆☆</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>\(u_0=0,\ u_1=1,\ u_{n+2}=6u_{n+1}-u_n\)（\(n\ge0\)）とする。</p>
+<p>(1) 一般項を求めよ。(2) \(u_{n+1}^2-u_nu_{n+2}=1\) を証明せよ。(3) \(v_n=u_{n+1}-3u_n\) に対し \(v_n^2-8u_n^2=1\) を示せ。</p></section><details class="solution" open><summary>解答・解説</summary>
+<p>解法の方針：本問には無理数の累乗が最初から現れない。二階の漸化式を等比数列の形に変形して一般項を求め、次に隣り合う項の組合せが一定値を保つことを示す。その一定値がペル方程式につながる。</p>
+<h4 class="step">(1) 二階漸化式から等比数列を作る</h4>
+<p>与えられた漸化式は \(u_{n+2}=6u_{n+1}-u_n\)（\(n\ge0\)）。初期値が整数で、整数の加減・乗算だけで次項が決まるから、帰納法によりすべての \(u_n\) は整数である。最初の数項は</p>
+<p>\[\begin{aligned}u_0&amp;=0,\quad u_1=1,\\u_2&amp;=6\cdot1-0=6,\\u_3&amp;=6\cdot6-1=35,\\u_4&amp;=6\cdot35-6=204.\end{aligned}\]</p>
+<p>一般項を求めるため、\(w_n=u_{n+1}-r u_n\) という隣接2項の差を取り、\(w_{n+1}=s w_n\) となる定数 \(r,s\) を探す。元の漸化式から</p>
+<p>\[\begin{aligned}w_{n+1}&amp;=u_{n+2}-r u_{n+1}\\&amp;=(6-r)u_{n+1}-u_n.\end{aligned}\]</p>
+<p>一方 \(s w_n=s u_{n+1}-sr u_n\) である。係数が一致するように選べば</p>
+<p>\[6-r=s,\qquad sr=1.\]</p>
+<p>第1式を第2式に代入して</p>
+<p>\[r(6-r)=1\quad\Longleftrightarrow\quad r^2-6r+1=0.\]</p>
+<p>このように現れる方程式を特性方程式と呼ぶ。解の公式を使うと</p>
+<p>\[r=\frac{6\pm\sqrt{36-4}}2=3\pm2\sqrt2.\]</p>
+<p>そこで \(\alpha=3+2\sqrt2,\ \beta=3-2\sqrt2\) とおく。解と係数の関係より \(\alpha+\beta=6,\ \alpha\beta=1\)。\(r=\alpha,\ s=\beta\) と選ぶと</p>
+<p>\[\begin{aligned}u_{n+2}-\alpha u_{n+1}&amp;=(6-\alpha)u_{n+1}-u_n\\&amp;=\beta u_{n+1}-\alpha\beta u_n\\&amp;=\beta(u_{n+1}-\alpha u_n).\end{aligned}\]</p>
+<p>従って \(u_{n+1}-\alpha u_n\) は初項 \(u_1-\alpha u_0=1\)、公比 \(\beta\) の等比数列となる。</p>
+<p>\[u_{n+1}-\alpha u_n=\beta^n\qquad(n\ge0).\]</p>
+<p>逆に \(r=\beta,\ s=\alpha\) を選んでも同様に \(u_{n+1}-\beta u_n=\alpha^n\) が成り立つ。両式を並べ、下の式から上の式を引く。</p>
+<p>\[\begin{aligned}u_{n+1}-\alpha u_n&amp;=\beta^n,\\u_{n+1}-\beta u_n&amp;=\alpha^n,\\(\alpha-\beta)u_n&amp;=\alpha^n-\beta^n.\end{aligned}\]</p>
+<p>\(\alpha-\beta=4\sqrt2\ne0\) であるから</p>
+<p>\[\boxed{u_n=\frac{(3+2\sqrt2)^n-(3-2\sqrt2)^n}{4\sqrt2}\quad(n\ge0).}\]</p>
+<p>この式は \(n=0\) では0、\(n=1\) では1を与える。また二つの特性根は \(t^2-6t+1=0\) を満たすため、一般項から \(u_{n+2}-6u_{n+1}+u_n=0\) を確認できる。</p>
+<h4 class="step">(2) 隣接項から作られる不変量</h4>
+<p>示すべき左辺をそのまま \(I_n=u_{n+1}^2-u_nu_{n+2}\) とおく。すべての \(n\) で1になることを示すには、初期値 \(I_0=1\) と、\(n\) を1増やしても値が変わらないこと \(I_{n+1}=I_n\) を証明すればよい。まず \(I_0=1^2-0\cdot6=1\)。次に</p>
+<p>\[\begin{aligned}I_{n+1}&amp;=u_{n+2}^2-u_{n+1}u_{n+3}\\&amp;=u_{n+2}^2-u_{n+1}(6u_{n+2}-u_{n+1})\\&amp;=u_{n+1}^2-6u_{n+1}u_{n+2}+u_{n+2}^2\\&amp;=u_{n+1}^2+u_{n+2}(u_{n+2}-6u_{n+1})\\&amp;=u_{n+1}^2-u_nu_{n+2}\\&amp;=I_n.\end{aligned}\]</p>
+<p>最後から2行目では \(u_{n+2}-6u_{n+1}=-u_n\) を用いた。従って帰納法により</p>
+<p>\[\boxed{u_{n+1}^2-u_nu_{n+2}=1\quad(n\ge0).}\]</p>
+<h4 class="step">(3) 不変量を平方完成する</h4>
+<p>(2) の恒等式に \(u_{n+2}=6u_{n+1}-u_n\) を代入し、隣接する二項 \(u_{n+1},u_n\) だけで書く。</p>
+<p>\[\begin{aligned}1&amp;=u_{n+1}^2-u_n(6u_{n+1}-u_n)\\&amp;=u_{n+1}^2-6u_nu_{n+1}+u_n^2.\end{aligned}\]</p>
+<p>ここで \(u_{n+1}\) について平方完成する。交差項の係数が \(-6u_n\) なので、平方の中に \(-3u_n\) を入れ、増えた \(9u_n^2\) を引けばよい。</p>
+<p>\[\begin{aligned}1&amp;=(u_{n+1}-3u_n)^2-9u_n^2+u_n^2\\&amp;=(u_{n+1}-3u_n)^2-8u_n^2\\&amp;=v_n^2-8u_n^2.\end{aligned}\]</p>
+<p>従って \(v_n^2-8u_n^2=1\)。この平方完成こそが、与えられた \(v_n=u_{n+1}-3u_n\) を導入する理由である。</p>
+<h4 class="step">補足：ペル方程式の解を直接表す</h4>
+<p>(1) の一般項を \(v_n\) の定義に代入すると</p>
+<p>\[\begin{aligned}v_n&amp;=\frac{\alpha^{n+1}-\beta^{n+1}}{4\sqrt2}-3\frac{\alpha^n-\beta^n}{4\sqrt2}\\&amp;=\frac{\alpha^n(\alpha-3)-\beta^n(\beta-3)}{4\sqrt2}\\&amp;=\frac{2\sqrt2\alpha^n+2\sqrt2\beta^n}{4\sqrt2}\\&amp;=\frac{\alpha^n+\beta^n}{2}.\end{aligned}\]</p>
+<p>また \(\sqrt8=2\sqrt2\) であるから</p>
+<p>\[\begin{aligned}v_n+u_n\sqrt8&amp;=\frac{\alpha^n+\beta^n}{2}+\frac{\alpha^n-\beta^n}{2}\\&amp;=\alpha^n=(3+\sqrt8)^n.\end{aligned}\]</p>
+<p>これは A-1・A-2 の共役な累乗による表示と同じ仕組みである。具体例は次の通り。</p>
+<p>\[\begin{array}{c|r|r|r|r}n&amp;u_n&amp;u_{n+1}&amp;v_n&amp;v_n^2-8u_n^2\\\hline0&amp;0&amp;1&amp;1&amp;1\\1&amp;1&amp;6&amp;3&amp;9-8=1\\2&amp;6&amp;35&amp;17&amp;289-288=1\\3&amp;35&amp;204&amp;99&amp;9801-9800=1\end{array}\]</p>
+<p>\(n=0\) では \((v_n,u_n)=(1,0)\) で正整数解ではないが、恒等式自体は成立する。\(n\ge1\) では \(\alpha&gt;1,\ 0&lt;\beta&lt;1\) なので \(u_n,v_n&gt;0\)。従って \(x^2-8y^2=1\) の正整数解を得る。A-2の \(a_n,b_n\) とは \(v_n=a_n,\ 2u_n=b_n\) の関係がある。</p>
+<section class="answer"><h3>答え</h3><p>(1) \[\boxed{u_n=\frac{(3+2\sqrt2)^n-(3-2\sqrt2)^n}{4\sqrt2}}\]</p>
+<p>(2) \(\boxed{u_{n+1}^2-u_nu_{n+2}=1}\)</p>
+<p>(3) \(\boxed{v_n^2-8u_n^2=1}\)（いずれも \(n\ge0\)）。</p>
+</section><p class="note">タイトル：不変量を持つ二階漸化式 ― 特性方程式・隣接項の不変量・平方完成によるペル方程式への帰着</p></details></article>
 <article id="A-4"><h2>A-4　無理数の累乗と互いに素</h2><div class="meta"><span class="stars" aria-label="難易度 4/5">★★★★☆</span>　<a href="https://www.riruraru.com/cfv21/math/kum09fb6.htm">2009年度 京都大学理系乙 第6問を参考にした再構成</a></div><section class="problem"><h3>問題</h3><p>互いに素な正の整数 \(a,b\) を取り、\(a\) は奇数とする。\((a+b\sqrt2)^n=a_n+b_n\sqrt2\) と定める。</p>
 <p>(1) \(a_2\) が奇数で、\(a_2,b_2\) が互いに素であることを示せ。(2) 任意の正の整数 \(n\) について \(\gcd(a_n,b_n)=1\) を示せ。</p></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)　二乗の係数</h4><p>展開から \(a_2=a^2+2b^2,\ b_2=2ab\)。前者は奇数。共通素因数 \(p\) があれば奇素数であり、\(p\mid a\) または \(p\mid b\)。さらに \(p\mid a^2+2b^2\) だからいずれの場合も \(p\mid a,b\) となり矛盾。</p><p>場合分けすると、\(p\mid a\) なら \(2b^2\equiv0\pmod p\) なので \(p\mid b\)。\(p\mid b\) なら \(a^2\equiv0\pmod p\) なので \(p\mid a\)。どちらも \(\gcd(a,b)=1\) に反する。</p>
 <h4 class="step">(2)　共通素因数を仮定</h4><p>係数比較から \[a_{n+1}=aa_n+2bb_n,\qquad b_{n+1}=ba_n+ab_n.\] したがって \(a_n\) は常に奇数。ある \(n\) に対し共通素因数 \(p\) が存在すると仮定する。共役との積から \[a_n^2-2b_n^2=(a^2-2b^2)^n\] なので \(p\mid a^2-2b^2\)。また \(p\ne2\) であり、\(p\mid a\) なら \(p\mid b\) となるから \(p\nmid 2a\)。</p><p>\(p\mid a^2-2b^2\) を得た後、\(p\mid a\) なら \(2b^2\equiv0\pmod p\) となり互いに素という仮定に反する。従って \(p\nmid2a\)。以下、\(u+v\sqrt2\equiv U+V\sqrt2\pmod p\) とは整数係数がそれぞれ合同であるという意味とする。積の係数は整数の和と積で求まるため、この関係は乗算で保存される。</p>
