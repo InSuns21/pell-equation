@@ -1,0 +1,23 @@
+name: MathJax rendering validation
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mathjax:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install pinned validation tools
+        run: npm install --no-save --package-lock=false --ignore-scripts mathjax@3.2.2 playwright@1.56.1
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Render every formula and fail on errors
+        run: node scripts/check-mathjax.mjs
