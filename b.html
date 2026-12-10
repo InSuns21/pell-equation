@@ -146,7 +146,7 @@
 <p>(1) \(x\) の最小値を求めよ。</p>
 <p>(2) 整数 \(a,b,c,d\) を選んで \((x,y)\mapsto(ax+by,cx+dy)\) が非最小解をより小さい正整数解に移すことを示せ。</p>
 <p>(3) 全正整数解を求めよ。</p></section><details class="solution" open><summary>解答・解説</summary>
-<p>解法の方針：B-1では基本解と逆変換が与えられていた。本問では変換の係数まで自分で決める。最小の解から作った数の共役がその逆数になることを利用すれば、方程式を保ちながら小さな解へ戻る操作を設計できる。</p>
+<p>解法の方針：B-1では基本解を探索し、問題に示された逆変換の意味を調べた。本問では変換の係数まで自分で決める。最小の解から作った数の共役がその逆数になることを利用すれば、方程式を保ちながら小さな解へ戻る操作を設計できる。</p>
 <h4 class="step">(1) 最小解の探索</h4>
 <p>正整数解では \(x=\sqrt{7y^2+1}\) である。\(y&gt;0\) で右辺は狭義増加するので、\(x\) を最小にするには \(y\) が最小となる解を探せばよい。\(y=1,2,3\) を順に代入する。</p>
 <p>\[\begin{array}{c|c|l}y&amp;7y^2+1&amp;\text{平方数か}\\\hline1&amp;8&amp;2^2&lt;8&lt;3^2\\2&amp;29&amp;5^2&lt;29&lt;6^2\\3&amp;64&amp;64=8^2\end{array}\]</p>
@@ -250,7 +250,7 @@
 <p>\(D\) は平方数でない正整数なので \(\sqrt D\) は無理数である。実際、平方数でないなら素因数分解で奇数の指数を持つ素数 \(p\) がある。仮に \(\sqrt D=r/s\)（正整数 \(r,s\)）とすれば \(r^2=Ds^2\) となるが、素因数 \(p\) の指数は左辺で偶数、右辺で奇数になり矛盾する。従って \(c+d\sqrt D\) の整数係数表示は一意である。</p>
 <p>この形の数 \(z=c+d\sqrt D\) に対して、共役とノルムをそれぞれ</p>
 <p>\[\bar z=c-d\sqrt D,\qquad N_D(z)=z\bar z=c^2-Dd^2\]</p>
-<p>と定義する。B-5の \(D=2\) と同じ考え方である。二つの整数係数の数 \(z=c+d\sqrt D,\ w=r+s\sqrt D\) に対して</p>
+<p>と定義する。<a href="#B-5">B-5 (1)</a> の \(D=2\) と同じ考え方である。二つの整数係数の数 \(z=c+d\sqrt D,\ w=r+s\sqrt D\) に対して</p>
 <p>\[\begin{aligned}zw&amp;=(cr+Dds)+(cs+dr)\sqrt D,\\\overline{zw}&amp;=(cr+Dds)-(cs+dr)\sqrt D\\&amp;=\bar z\bar w.\end{aligned}\]</p>
 <p>従って積の係数は整数であり、</p>
 <p>\[N_D(zw)=(zw)(\bar z\bar w)=N_D(z)N_D(w).\]</p>
@@ -260,7 +260,7 @@
 <p>\[\begin{aligned}(a+b\sqrt D)(a-b\sqrt D)&amp;=a^2-Db^2=1,\\\boxed{\varepsilon^{-1}}&amp;=\boxed{a-b\sqrt D}.\end{aligned}\]</p>
 <p>\(\varepsilon=a+b\sqrt D&gt;1\) だから \(0&lt;\varepsilon^{-1}&lt;1\)。基本解の逆数を掛けることは、数の大きさを \(\varepsilon\) 分の1にする操作である。しかも整数係数であることとノルム1という条件が保存される。</p>
 <h4 class="step">(2) 商を基本区間に収める指数の存在</h4>
-<p>任意の正整数解 \((x,y)\) に対し \(\alpha=x+y\sqrt D&gt;1\) とおく。B-5 (3) のように、\(\alpha\) を挟む隣り合う累乗を探す。</p>
+<p>任意の正整数解 \((x,y)\) に対し \(\alpha=x+y\sqrt D&gt;1\) とおく。<a href="#B-5">B-5 (3)</a> で導入した床関数を用いて、\(\alpha\) を挟む隣り合う累乗を探す。</p>
 <p>\[n=\left\lfloor\frac{\log\alpha}{\log\varepsilon}\right\rfloor.\]</p>
 <p>床関数の定義から \(n\le\log\alpha/\log\varepsilon&lt;n+1\)。\(\alpha&gt;1,\ \varepsilon&gt;1\) により商は正なので \(n\ge0\)。さらに \(\log\varepsilon&gt;0\) を掛け、指数関数の狭義増加性を使うと</p>
 <p>\[\begin{aligned}n\log\varepsilon&amp;\le\log\alpha&lt;(n+1)\log\varepsilon,\\\varepsilon^n&amp;\le\alpha&lt;\varepsilon^{n+1},\\1&amp;\le\alpha\varepsilon^{-n}&lt;\varepsilon.\end{aligned}\]</p>
@@ -270,11 +270,11 @@
 <path d="M35 87H567" class="axis"/><path d="M567 87l-7 -4m7 4l-7 4" class="axis"/>
 <path d="M62 80v14" class="axis"/><text x="62" y="119" text-anchor="middle">1</text><path d="M178 80v14" class="axis"/><text x="178" y="119" text-anchor="middle">ε</text><path d="M294 80v14" class="axis"/><text x="294" y="119" text-anchor="middle">ε²</text><path d="M410 80v14" class="axis"/><text x="410" y="119" text-anchor="middle">ε³</text><path d="M526 80v14" class="axis"/><text x="526" y="119" text-anchor="middle">ε⁴</text>
 <circle cx="468" cy="87" r="5" class="point"/><text x="468" y="69" text-anchor="middle">α</text>
-<path d="M468 66Q294 -13 120 66" stroke="#a14d12" stroke-width="2" fill="none" marker-end="url(#b6-log-arrow)"/>
+<path d="M468 57Q294 -1 120 57" stroke="#a14d12" stroke-width="2" fill="none" marker-end="url(#b6-log-arrow)"/>
 <circle cx="120" cy="87" r="5" class="point"/><text x="120" y="69" text-anchor="middle">t</text>
-<text x="294" y="24" text-anchor="middle">÷ ε³</text>
+<text x="294" y="19" text-anchor="middle">÷ ε³</text>
 <text x="120" y="147" text-anchor="middle">基本区間 [1, ε)</text><text x="562" y="147" text-anchor="end">対数目盛</text>
-<text x="300" y="183" text-anchor="middle">同じ倍率の区間は対数目盛で同じ長さになる</text></svg><figcaption>対数目盛での基本区間への帰着（n=3 の場合の模式図）。一般の α でも同じ操作を行う。</figcaption></figure><h4 class="step">(3) 商が1であることの証明</h4>
+<text x="300" y="183" text-anchor="middle">同じ倍率の区間は対数目盛で同じ長さになる</text></svg><figcaption>対数目盛での基本区間への帰着（n=3 の仮の候補を示す模式図）。次の小問で、解に対応する α が区間の内部にある可能性を除外する。</figcaption></figure><h4 class="step">(3) 商が1であることの証明</h4>
 <p>\(t=\alpha\varepsilon^{-n}\) とおく。正整数解から得た \(\alpha=x+y\sqrt D\) と、(1) の \(\varepsilon^{-1}=a-b\sqrt D\) はともに整数係数でノルム1である。準備で示した積の公式を \(n\) 回適用すれば</p>
 <p>\[\begin{aligned}t&amp;=(x+y\sqrt D)(a-b\sqrt D)^n=c+d\sqrt D,\\c,d&amp;\in\mathbb Z,\\N_D(t)&amp;=N_D(\alpha)N_D(\varepsilon^{-1})^n=1.\end{aligned}\]</p>
 <p>\(n=0\) の場合も \(\varepsilon^0=1\) だから成立する。従って \(t\bar t=1\) であり \(t\ge1&gt;0\) なので \(\bar t=1/t\)。係数を取り出すために和と差を求めると</p>
