@@ -150,27 +150,168 @@
 <p>(2) \[\boxed{x+y\sqrt5=(2+\sqrt5)^{2n+1}\quad(n\ge0)}\]</p>
 <p>(3) \[\boxed{x+y\sqrt5=(2+\sqrt5)^{2n+2}=(9+4\sqrt5)^{n+1}\quad(n\ge0)}\]</p>
 </section><p class="note">タイトル：平方根5と正負のペル方程式 ― ノルムの閉性・最小元・基本区間への帰着による全解分類</p></details></article>
-<article id="E-4"><h2>E-4　一般化ペル方程式</h2><div class="meta"><span class="stars" aria-label="難易度 5/5">★★★★★</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>\(x^2-2y^2=7\) の正整数解を考える。(1) \((3x+4y,2x+3y)\) も解であることを示せ。(2) 適当な非負整数 \(n\) に対し \(\sqrt7\le (x+y\sqrt2)/(3+2\sqrt2)^n&lt;\sqrt7(3+2\sqrt2)\) を示せ。(3) 全正整数解を求めよ。</p></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)　ノルムの保存</h4><p>恒等式または共役との積より \[(3x+4y)^2-2(2x+3y)^2=(9-8)(x^2-2y^2)=7.\]</p><p>\[\begin{aligned}(3x+4y)^2-2(2x+3y)^2&amp;=(9-8)x^2\\&amp;\quad+(24-24)xy+(16-18)y^2\\&amp;=x^2-2y^2.\end{aligned}\]
-右辺が1でなく7でもこの変換で値は保存される。</p>
-<h4 class="step">(2)　基本区間への帰着</h4><p>\(\varepsilon=3+2\sqrt2,\ \alpha=x+y\sqrt2\)。ノルム7で \(y&gt;0\) だから \(\alpha&gt;\sqrt7\)。\(n=\lfloor\log(\alpha/\sqrt7)/\log\varepsilon\rfloor\ge0\) を取れば主張が従う。</p><p>共役は \(x-y\sqrt2=7/\alpha\)。\(y&gt;0\) より \(\alpha-7/\alpha=2y\sqrt2&gt;0\)、従って \(\alpha&gt;\sqrt7\)。ゆえに選んだ指数は非負。
-\[\varepsilon^n\le\alpha/\sqrt7&lt;\varepsilon^{n+1}\]
-を \(\sqrt7/\varepsilon^n\) 倍すれば所定の範囲を得る。</p>
-<h4 class="step">(3)　有限探索</h4><p>\(t=\alpha\varepsilon^{-n}=u+v\sqrt2\) は整数係数、ノルム7。共役は \(7/t&gt;0\) であり \[u=\frac{t+7/t}{2},\qquad v=\frac{t-7/t}{2\sqrt2}.\] \(t\ge\sqrt7\) から \(u&gt;0,\ v\ge0\)。関数 \(t-7/t\) は増加するので \[0\le v&lt;\frac{\sqrt7(\varepsilon-\varepsilon^{-1})}{2\sqrt2}=2\sqrt7&lt;6.\] \(v=0,1,2,3,4,5\) に対して \(u^2=7+2v^2\) は順に \(7,9,15,25,39,57\)。平方数は9と25のみ。対応する \((u,v)=(3,1),(5,3)\) はどちらも (2) の範囲にある。したがって全解はそれらに \(\varepsilon^n\) を掛けて得られる。逆にその累乗積は正整数係数でノルム7。</p><p>上端 \(t=\sqrt7\varepsilon\) における \(v\) の値は
-\[\frac{\sqrt7\varepsilon-7/(\sqrt7\varepsilon)}{2\sqrt2}=\frac{\sqrt7(4\sqrt2)}{2\sqrt2}=2\sqrt7.\]
-従って \(v=0,\ldots,5\) の有限探索で十分である。
-\[\begin{array}{c|rrrrrr}v&amp;0&amp;1&amp;2&amp;3&amp;4&amp;5\\\hline7+2v^2&amp;7&amp;9&amp;15&amp;25&amp;39&amp;57\\u&amp;-&amp;3&amp;-&amp;5&amp;-&amp;-\end{array}\]
-二つの代表元 \(3+\sqrt2,5+3\sqrt2\) はともに \(\sqrt7\) より大きく10未満。一方、上端は \(\sqrt7(3+2\sqrt2)&gt;2.5\cdot5&gt;10\) である。各代表元は半開区間に一度だけ現れるので、二つの解系列に重複はない。</p><section class="answer"><h3>答え</h3><p>\[\boxed{x+y\sqrt2=(3+\sqrt2)(3+2\sqrt2)^n\ \text{または}\ (5+3\sqrt2)(3+2\sqrt2)^n,\quad n\ge0}\]</p></section><p class="note">タイトル：一般化ペル方程式 ― ペル方程式のテーマ別演習</p></details></article>
-<article id="E-5"><h2>E-5　法8による完全分類</h2><div class="meta"><span class="stars" aria-label="難易度 4/5">★★★★☆</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>\(x^2-2y^2=k\) が整数解を持つとする。(1) 平方数の法8の剰余を求めよ。(2) 可能な \(k\bmod8\) をすべて求めよ。(3) \(k=3,5\) では整数解がないことを示せ。(4) \(k=2\) で無限個の正整数解を示せ。</p></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)　平方剰余</h4><p>整数を法8の代表元 \(0,1,\ldots,7\) に分けて平方すると \(0,1,4\) のいずれかになる。</p><p>\[\begin{array}{c|rrrrrrrr}x\bmod8&amp;0&amp;1&amp;2&amp;3&amp;4&amp;5&amp;6&amp;7\\\hline x^2\bmod8&amp;0&amp;1&amp;4&amp;1&amp;0&amp;1&amp;4&amp;1\end{array}\]
-\(y^2\bmod8\) も同じ集合であり、2倍した剰余は0または2。</p>
-<h4 class="step">(2)　剰余の分類</h4><p>\(2y^2\bmod8\) は \(0,2\)。したがって \[\begin{array}{c|cc}x^2\bmod8&amp;2y^2=0&amp;2y^2=2\\\hline0&amp;0&amp;6\\1&amp;1&amp;7\\4&amp;4&amp;2\end{array}\] 各行列の組合せは整数 \(x,y\) で実現できるので可能な剰余は \(0,1,2,4,6,7\) の6つ。</p><p>実現例は \((x,y)=(0,0),(1,0),(2,1),(2,0),(0,1),(1,1)\) で、剰余は順に \(0,1,2,4,6,7\)。従って剰余については必要条件だけでなく実現可能性も示した。ただし個別の整数 \(k\) の可解性の十分条件ではない。</p>
-<h4 class="step">(3)　不存在</h4><p>3と5は上の表に存在しないので不可。ただし表は一般の \(k\) の可解性の十分条件ではない。</p>
-<h4 class="step">(4)　解の生成</h4><p>\((2,1)\) はノルム2。これに \(3+2\sqrt2\) を繰り返し掛けるとノルム2を保ち、整数係数は正で狭義増加する。</p><p>実際に
-\[(2+\sqrt2)(3+2\sqrt2)=10+7\sqrt2,\qquad10^2-2\cdot7^2=2.\]
-以後も \((x,y)\mapsto(3x+4y,2x+3y)\) によってノルム2の解が得られ、正の両係数が増加する。</p><section class="answer"><h3>答え</h3><p>\[\boxed{k\bmod8\in\{0,1,2,4,6,7\},\quad x+y\sqrt2=(2+\sqrt2)(3+2\sqrt2)^n\ (n\ge0)\text{ は }k=2\text{ の解}}\]</p></section><p class="note">タイトル：法8による完全分類 ― ペル方程式のテーマ別演習</p></details></article>
-<article id="E-6"><h2>E-6　正と負のペル方程式の関係</h2><div class="meta"><span class="stars" aria-label="難易度 5/5">★★★★★</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>平方数でない正整数 \(D\) について負のペル方程式が正整数解を持つと仮定する。その基本解を \((a,b)\)、\(\eta=a+b\sqrt D\) とする。(1) \((a^2+Db^2)^2-D(2ab)^2=1\) を示せ。(2) 正のペル方程式の基本解は \(\eta^2\) であることを示せ。(3) 正の基本解 \(\varepsilon\) に対して、負の方程式に正整数解があるための必要十分条件は \(\sqrt\varepsilon=a+b\sqrt D\) が正整数係数で表されることであると示せ。</p></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)　二乗</h4><p>展開すれば左辺は \((a^2-Db^2)^2=(-1)^2=1\)。</p><p>\[\begin{aligned}(a^2+Db^2)^2-D(2ab)^2&amp;=a^4+2Da^2b^2+D^2b^4-4Da^2b^2\\&amp;=(a^2-Db^2)^2=1.\end{aligned}\]
-ノルム \(-1\) の解の二乗はノルム1の解となる。ただしこれだけでは基本解であるとは限らないので、次の最小性の証明が必要となる。</p>
-<h4 class="step">(2)　最小元と全解</h4><p>ノルムが \(\pm1\) の正の実数 \(g=c+d\sqrt D\)（\(c,d\in\mathbb Z\)）全体を \(G\) とする。B-5と同様に積と逆数で閉じる。\(g&gt;1\) なら \(c=(g+N(g)/g)/2&gt;0,\ d=(g-N(g)/g)/(2\sqrt D)&gt;0\)。また任意の上限 \(M\) のもとで \(1&lt;g\le M\) なら \(c,d\) が有界なので元は有限個。従って1より大きい最小元 \(u\) が存在する。</p><p>最小元の存在に必要な有界性を具体化する。\(1&lt;g\le M,\ e=N(g)=\pm1\) なら
-\[0&lt;c=\frac{g+e/g}{2}\le\frac{M+1}{2},\qquad0&lt;d=\frac{g-e/g}{2\sqrt D}\le\frac{M+1}{2\sqrt D}.\]
-整数係数の候補は有限。負の解 \(\eta\) があるので \(M=\eta\) とすれば候補は空でなく、最小元が存在する。</p>
-<p>任意の元について \(1\le g/u^m&lt;u\) とする整数 \(m\) を取れば商は \(G\) の元、最小性により1である。従って \(G=\{u^m:m\in\mathbb Z\}\)。負のノルムの元が存在するため \(N(u)=-1\) でなければならない。すると最小の負のノルムの元は \(u=\eta\)、最小の正のノルムで1より大きい元は \(u^2=\eta^2\)。</p><p>任意の \(g&gt;0\) に \(m=\lfloor\log g/\log u\rfloor\) を選ぶ。積と逆数の閉性から商は \(G\) に属する。もし \(N(u)=1\) ならどの整数乗もノルム1となり負の解の存在に反する。従って \(N(u)=-1\)。正の指数で負のノルムとなる最小は1、正のノルムとなる最小は2。これで \(\eta=u,\ \varepsilon=u^2\) が示された。</p>
-<h4 class="step">(3)　必要十分条件</h4><p>必要性は (2)。十分性は \(\sqrt\varepsilon=a+b\sqrt D\) と表せるとき \(N(a+b\sqrt D)^2=N(\varepsilon)=1\)。もしノルムが1なら \(1&lt;\sqrt\varepsilon&lt;\varepsilon\) が正の方程式の解となって最小性に反する。よってノルムは \(-1\)。ここでは正の基本解が存在する場合を考えている。</p><p>十分性では負の解の存在を仮定しない。正の基本解が存在し、\(\sqrt\varepsilon=a+b\sqrt D\) が正整数係数で表されるとする。この数のノルムは整数で、二乗は \(N(\varepsilon)=1\)。ノルムが1なら基本解より小さい正整数解となり矛盾するため、必ず \(-1\) である。</p><section class="answer"><h3>答え</h3><p>\[\boxed{\varepsilon=\eta^2,\quad N(\sqrt\varepsilon)=-1\ \text{（正整数係数で表せる場合）}}\]</p></section><p class="note">タイトル：正と負のペル方程式の関係 ― ペル方程式のテーマ別演習</p></details></article><nav class="chapter" aria-label="章の移動"><a href="index.html">目次</a><a href="a.html">A</a><a href="b.html">B</a><a href="c.html">C</a><a href="d.html">D</a><strong aria-current="page">E</strong><a href="f.html">F</a></nav></main><footer class="wrap"><a href="index.html">全36題の目次へ</a></footer><script>document.getElementById('openAll').addEventListener('click',()=>document.querySelectorAll('details').forEach(d=>d.open=true));document.getElementById('closeAll').addEventListener('click',()=>document.querySelectorAll('details').forEach(d=>d.open=false));</script></body></html>
+<article id="E-4"><h2>E-4　一般化ペル方程式</h2><div class="meta"><span class="stars" aria-label="難易度 5/5">★★★★★</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>\(x^2-2y^2=7\) の正整数解を考える。</p>
+<p>(1) \((3x+4y,2x+3y)\) も解であることを示せ。</p>
+<p>(2) 適当な非負整数 \(n\) に対し \(\sqrt7\le (x+y\sqrt2)/(3+2\sqrt2)^n&lt;\sqrt7(3+2\sqrt2)\) を示せ。</p>
+<p>(3) 全正整数解を求めよ。</p></section><details class="solution" open><summary>解答・解説</summary>
+<p>解法の方針：右辺1のペル方程式では、基本区間に戻すと必ず1になった（B-6）。右辺7ではノルムが7のままなので、基本区間に複数の解が残る可能性がある。そこで、解を大きくする変換と小さくする逆変換を用意し、小さな範囲に残る整数解を漏れなく調べる。</p>
+<h4 class="step">(1) ノルム7を保存する変換</h4>
+<p><a href="#E-1">E-1 (1)</a> で証明した恒等式に D=2, z=3, t=2 を代入する。3²−2·2²=1 なので、</p><p>\[\begin{aligned}(x^2-2y^2)(3^2-2\cdot2^2)&amp;=(3x+4y)^2-2(2x+3y)^2,\\(3x+4y)^2-2(2x+3y)^2&amp;=x^2-2y^2=7.\end{aligned}\]</p>
+<p>\(x,y\) が正整数なら \(3x+4y,2x+3y\) も正整数である。従って \((3x+4y,2x+3y)\) も解である。</p>
+<p>共役とノルムの言葉を用いると、整数係数の数 \(z=c+d\sqrt2\) の共役は \(\bar z=c-d\sqrt2\)、ノルムは \(N(z)=z\bar z=c^2-2d^2\) である。E-1で示した \(N(zw)=N(z)N(w)\) を使う。</p>
+<p>\[\begin{aligned}\varepsilon&amp;=3+2\sqrt2,\qquad N(\varepsilon)=1,\\\alpha&amp;=x+y\sqrt2,\qquad N(\alpha)=7,\\\alpha\varepsilon&amp;=(3x+4y)+(2x+3y)\sqrt2.\end{aligned}\]</p>
+<p>つまり先ほどの変換は \(\varepsilon\) を掛ける操作である。さらに</p>
+<p>\[\varepsilon^{-1}=3-2\sqrt2&gt;0,\qquad N(\varepsilon^{-1})=1\]</p>
+<p>だから、逆に \(\varepsilon^{-1}\) を掛ければ</p>
+<p>\[\alpha\varepsilon^{-1}=(3x-4y)+(3y-2x)\sqrt2\]</p>
+<p>となり、整数係数とノルム7は保存される。ただし逆変換後の係数が常に正とは限らない。次の小問で、係数の符号を制御できる範囲まで戻すことを考える。</p>
+<h4 class="step">(2) 基本区間へ帰着する指数の選び方</h4>
+<p>正整数解に対応する \(\alpha=x+y\sqrt2&gt;0\) について、ノルム7より共役は \(\bar\alpha=7/\alpha\)。両者の差は</p>
+<p>\[\alpha-\frac7\alpha=(x+y\sqrt2)-(x-y\sqrt2)=2y\sqrt2&gt;0.\]</p>
+<p>正数 \(\alpha\) を掛けると \(\alpha^2&gt;7\)、従って \(\alpha&gt;\sqrt7\)。つまり正整数解の値はすべて \(\sqrt7\) より右にある。</p>
+<p><a href="b.html#B-6">B-6 (2)</a> では床関数（実数以下の最大の整数）によって、ある数を隣り合う累乗の間に挟んだ。本問では左端を1ではなく √7 に変えるため、α/√7 に同じ方法を適用する。</p><p>\[n=\left\lfloor\frac{\log(\alpha/\sqrt7)}{\log\varepsilon}\right\rfloor.\]</p>
+<p>\(\alpha/\sqrt7&gt;1,\ \varepsilon&gt;1\) なので \(n\ge0\)。床関数の定義と指数関数の増加性から</p>
+<p>\[\begin{aligned}n&amp;\le\frac{\log(\alpha/\sqrt7)}{\log\varepsilon}&lt;n+1,\\\varepsilon^n&amp;\le\frac{\alpha}{\sqrt7}&lt;\varepsilon^{n+1},\\\sqrt7&amp;\le\alpha\varepsilon^{-n}&lt;\sqrt7\varepsilon.\end{aligned}\]</p>
+<p>従って所定の非負整数 \(n\) が存在する。この半開区間 \([\sqrt7,\sqrt7\varepsilon)\) を基本区間と呼ぶ。右端を含めないため、隣り合う倍率の区間が重複せず、指数 \(n\) は一意に決まる。</p>
+<h4 class="step">(3) 基本区間に残る整数解を有限個に絞る</h4>
+<p>\(t=\alpha\varepsilon^{-n}=u+v\sqrt2\) とおく。(1) で逆変換の係数が整数でノルム1を持つことを確認したので、積を繰り返しても \(u,v\) は整数であり、</p>
+<p>\[N(t)=N(\alpha)N(\varepsilon^{-1})^n=7\cdot1^n=7.\]</p>
+<p>\(t&gt;0\) なので \(\bar t=7/t\)。和と差を取って係数を取り出す。</p>
+<p>\[\begin{aligned}u+v\sqrt2&amp;=t,\quad u-v\sqrt2=7/t,\\u&amp;=\frac{t+7/t}{2},\\v&amp;=\frac{t-7/t}{2\sqrt2}.\end{aligned}\]</p>
+<p>ここから \(u&gt;0\) が分かる。また \(t\ge\sqrt7\) より \(t^2\ge7\)、従って \(t-7/t\ge0\) で \(v\ge0\)。上限を得るために、正数 \(s&lt;t\) に対して</p>
+<p>\[(t-7/t)-(s-7/s)=(t-s)\left(1+\frac7{st}\right)&gt;0\]</p>
+<p>となることを使う。すなわち関数 \(t-7/t\) は正の範囲で狭義増加する。(2) の上端を代入すると</p>
+<p>\[\begin{aligned}0\le v&amp;&lt;\frac{\sqrt7\varepsilon-7/(\sqrt7\varepsilon)}{2\sqrt2}\\&amp;=\frac{\sqrt7(\varepsilon-\varepsilon^{-1})}{2\sqrt2}\\&amp;=\frac{\sqrt7\{(3+2\sqrt2)-(3-2\sqrt2)\}}{2\sqrt2}\\&amp;=2\sqrt7&lt;6.\end{aligned}\]</p>
+<p>最後の不等式は \(7&lt;9\) より成立する。\(v\) は整数なので \(v=0,1,2,3,4,5\) に限られる。ノルム7から \(u^2=7+2v^2\) を得るため、これが平方数になる場合を全て調べる。</p>
+<p>\[\begin{array}{c|r|l}v&amp;7+2v^2&amp;\text{平方数の判定}\\\hline0&amp;7&amp;4&lt;7&lt;9\\1&amp;9&amp;3^2\\2&amp;15&amp;9&lt;15&lt;16\\3&amp;25&amp;5^2\\4&amp;39&amp;36&lt;39&lt;49\\5&amp;57&amp;49&lt;57&lt;64\end{array}\]</p>
+<p>\(u&gt;0\) より可能な組は \((u,v)=(3,1),(5,3)\) の2組だけである。これらが実際に基本区間に入ることも確認する。両者はノルム7、かつ \(v&gt;0\) なので (2) と同じ議論で \(t&gt;\sqrt7\)。上側については \(\sqrt2&lt;3/2\) から</p>
+<p>\[3+\sqrt2&lt;5+3\sqrt2&lt;5+3\cdot\frac32=\frac{19}2&lt;10.\]</p>
+<p>一方 \(\sqrt7&gt;5/2,\ \varepsilon=3+2\sqrt2&gt;5\) より \(\sqrt7\varepsilon&gt;25/2&gt;10\)。従って両者とも基本区間に属し、候補が実現する。</p>
+<figure><svg viewBox="0 0 600 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="対数目盛上で基本区間に2つの代表解があり、それぞれεを掛けると次の区間に移る。"><rect x="48" y="52" width="244" height="102" fill="#dbeef5"/><path d="M32 112H557l-7 -4m7 4l-7 4" class="axis"/><path d="M48 104v16" class="axis"/><text x="48" y="175" text-anchor="middle">√7</text><path d="M292 104v16" class="axis"/><text x="292" y="175" text-anchor="middle">√7 ε</text><path d="M536 104v16" class="axis"/><text x="536" y="175" text-anchor="middle">√7 ε²</text><circle cx="118.854" cy="112" r="5" style="fill:#145a78"/><circle cx="362.854" cy="112" r="5" style="fill:#145a78"/><path d="M118.854 112V72H362.854V112" stroke="#145a78" stroke-width="1.5" fill="none"/><path d="M357.854 68l5 4 -5 4" stroke="#145a78" fill="none"/><text x="240.854" y="65" text-anchor="middle" style="fill:#145a78">系列 A：× ε</text><text x="118.854" y="99" text-anchor="middle">3+√2</text><text x="362.854" y="99" text-anchor="middle">(3+√2)ε</text><circle cx="221.146" cy="112" r="5" style="fill:#ba6c20"/><circle cx="465.146" cy="112" r="5" style="fill:#ba6c20"/><path d="M221.146 112V142H465.146V112" stroke="#ba6c20" stroke-width="1.5" fill="none"/><path d="M460.146 138l5 4 -5 4" stroke="#ba6c20" fill="none"/><text x="343.146" y="159" text-anchor="middle" style="fill:#ba6c20">系列 B：× ε</text><text x="221.146" y="99" text-anchor="middle">5+3√2</text><text x="465.146" y="99" text-anchor="middle">(5+3√2)ε</text><text x="170" y="30" text-anchor="middle">基本区間</text><text x="414" y="30" text-anchor="middle">次の区間</text><text x="300" y="214" text-anchor="middle">対数目盛：同じ倍率の区間は同じ長さ</text></svg><figcaption>横座標は log(t/√7)/log ε に比例する。基本区間には2つの代表元があり、εの整数乗を掛けるとそれぞれ別系列の解が得られる。</figcaption></figure><h4 class="step">全解の復元と重複の排除</h4>
+<p>任意の正整数解は基本区間の2元のいずれかに帰着した。\(t=\alpha\varepsilon^{-n}\) を元に戻せば</p>
+<p>\[\boxed{\begin{aligned}x+y\sqrt2&amp;=(3+\sqrt2)\varepsilon^n\\&amp;\quad\text{または }(5+3\sqrt2)\varepsilon^n,\quad n\ge0.\end{aligned}}\]</p>
+<p>逆に二つの代表元は正整数係数でノルム7。(1) の変換を非負整数回繰り返すと係数の正整数性とノルム7が保存されるため、表示された全ての組が解である。</p>
+<p>重複がないことは半開区間によって証明できる。どちらの代表元を \(r\) としても \(\sqrt7\le r&lt;\sqrt7\varepsilon\) であるから、</p>
+<p>\[\sqrt7\varepsilon^n\le r\varepsilon^n&lt;\sqrt7\varepsilon^{n+1}.\]</p>
+<p>指数が異なるとこの区間は重ならない。同じ指数なら正の \(\varepsilon^n\) で割れば代表元の一致が必要になるが、二つの代表元は異なる。従って系列と指数は一意であり、整数係数の表示も \(\sqrt2\) の無理性により一意である。</p>
+<h4 class="step">具体的な解の確認</h4>
+<p>各系列の初めの3組を (1) の漸化式で求める。例えば系列Aでは \((3,1)\mapsto(13,9)\mapsto(75,53)\)、系列Bでは \((5,3)\mapsto(27,19)\mapsto(157,111)\) となる。</p>
+<p>\[\begin{array}{c|rr|rr}n&amp;x_A&amp;y_A&amp;x_B&amp;y_B\\\hline0&amp;3&amp;1&amp;5&amp;3\\1&amp;13&amp;9&amp;27&amp;19\\2&amp;75&amp;53&amp;157&amp;111\end{array}\]</p>
+<p>例えば \(13^2-2\cdot9^2=169-162=7,\ 27^2-2\cdot19^2=729-722=7\)。いずれの系列も両係数が狭義増加する。右辺1の場合と違い、一つの基本解の累乗だけではなく、有限個の代表解にノルム1の数の累乗を掛ける形が現れた。</p>
+<section class="answer"><h3>答え</h3><p>(1) \((3x+4y)^2-2(2x+3y)^2=7\) で両係数は正整数。</p>
+<p>(2) \(\displaystyle n=\left\lfloor\frac{\log((x+y\sqrt2)/\sqrt7)}{\log(3+2\sqrt2)}\right\rfloor\ge0\) とすれば所定の不等式が成立する。</p>
+<p>(3) \[\boxed{\begin{aligned}x+y\sqrt2&amp;=(3+\sqrt2)(3+2\sqrt2)^n\\&amp;\quad\text{または }(5+3\sqrt2)(3+2\sqrt2)^n,\quad n\ge0.\end{aligned}}\] 系列と指数は一意。</p>
+</section><p class="note">タイトル：一般化ペル方程式の全解 ― ノルム保存・半開基本区間への帰着・有限探索による二系列の分類</p></details></article>
+<article id="E-5"><h2>E-5　法8による完全分類</h2><div class="meta"><span class="stars" aria-label="難易度 4/5">★★★★☆</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>整数 \(k\) に対し、方程式 \(x^2-2y^2=k\) を考える。</p>
+<p>(1) 平方数の法8の剰余を求めよ。</p>
+<p>(2) \(x,y\) が整数全体を動くとき、可能な \(k\bmod8\) をすべて求めよ。</p>
+<p>(3) \(k=3,5\) では整数解がないことを示せ。</p>
+<p>(4) \(k=2\) で無限個の正整数解を示せ。</p></section><details class="solution" open><summary>解答・解説</summary>
+<p>解法の方針：\(x^2-2y^2=k\) の整数解があるなら、法8における合同式も成立する。平方の余りは任意の余りを取るわけではないので、有限個の候補から右辺の余りを制限できる。ただし、余りの条件を満たすことと、特定の整数 \(k\) に対して解があることは別である。</p>
+<h4 class="step">(1) 法8における平方の余り</h4>
+<p><a href="#E-2">E-2 の準備</a> で説明したように、整数 x を8で割った余りを r とすると x=r+8j（j は整数）と書ける。従って</p><p>\[\begin{aligned}x^2&amp;=(r+8j)^2\\&amp;=r^2+16rj+64j^2\\&amp;\equiv r^2\pmod8.\end{aligned}\]</p>
+<p>負の整数も0も含め、\(r=0,\ldots,7\) の8通りで全整数を尽くす。</p>
+<p>\[\begin{array}{c|rrrrrrrr}r&amp;0&amp;1&amp;2&amp;3&amp;4&amp;5&amp;6&amp;7\\\hline r^2&amp;0&amp;1&amp;4&amp;9&amp;16&amp;25&amp;36&amp;49\\r^2\bmod8&amp;0&amp;1&amp;4&amp;1&amp;0&amp;1&amp;4&amp;1\end{array}\]</p>
+<p>従って平方として現れる余りは \(\boxed{0,1,4}\)。いずれも実際に \(x=0,1,2\) で実現する。偶奇の観点では、奇数の平方は1、4の倍数の平方は0、4で割って2余る数の平方は4となる。</p>
+<h4 class="step">(2) 右辺の余りを漏れなく分類する</h4>
+<p>\(y^2\) の余りも0,1,4に限られるので、2倍すると</p>
+<p>\[2y^2\equiv0,\ 2,\ 8\equiv0\pmod8.\]</p>
+<p>従って \(2y^2\) の余りは0または2であり、前者は偶数の \(y\)、後者は奇数の \(y\) で実現する。\(x^2\) の3通りと \(2y^2\) の2通りの全組合せを表にする。各欄は差を0〜7の代表元に直した値である。</p>
+<p>\[\begin{array}{c|cc}x^2\bmod8&amp;2y^2\equiv0&amp;2y^2\equiv2\\\hline0&amp;0-0=0&amp;0-2\equiv6\\1&amp;1-0=1&amp;1-2\equiv7\\4&amp;4-0=4&amp;4-2=2\end{array}\]</p>
+<p>これで整数解が存在するための必要条件 \(k\bmod8\in\{0,1,2,4,6,7\}\) を得た。しかし「可能な余りをすべて求めよ」という問いには、候補の各余りが実際に実現することも必要である。\(x\) と \(y\) は独立に選べるので、次の組を代入して確認する。</p>
+<p>\[\begin{array}{c|r|r} (x,y)&amp;x^2-2y^2&amp;k\bmod8\\\hline(0,0)&amp;0&amp;0\\(1,0)&amp;1&amp;1\\(2,1)&amp;2&amp;2\\(2,0)&amp;4&amp;4\\(0,1)&amp;-2&amp;6\\(1,1)&amp;-1&amp;7\end{array}\]</p>
+<p>したがって全整数 \(x,y\) を動かしたとき、右辺の余りとして実現可能な集合はちょうど</p>
+<p>\[\boxed{\{0,1,2,4,6,7\}.}\]</p>
+<p>負の右辺も含む問題なので、例えば \(-2\equiv6\) も正当な実現例である。ここでの完全分類は余りの分類であり、すべての整数 \(k\) の可解性を決定したわけではない。</p>
+<h4 class="step">(3) k=3,5 の不存在と合同条件の限界</h4>
+<p>もし \(k=3\) または \(5\) に整数解があれば、(2) によりその余りは6種類のいずれかである。しかし3,5は集合に含まれない。従っていずれも整数解を持たない。一般に \(k\equiv3,5\pmod8\) なら同じ理由で整数解はない。</p>
+<p>補足として、法8の条件だけでは不十分であることを具体例で示す。\(k=6\) は許された余り6だが、もし \(x^2-2y^2=6\) の整数解があるなら法3で</p>
+<p>\[x^2-2y^2\equiv x^2+y^2\equiv0\pmod3.\]</p>
+<p>法3の平方の余りは0,1のみ（E-2 (1)）。和が0となるのは両方0の場合に限る。従って \(3\mid x,\ 3\mid y\)。\(x=3u,y=3v\) と置くと</p>
+<p>\[6=9(u^2-2v^2)\]</p>
+<p>となり、9が6を割ることになって矛盾する。このため \(k=6\) は法8では排除されないにもかかわらず整数解がない。一方、余り6が実現可能という (2) の結論は \(k=-2\) で確認済みであり、矛盾しない。</p>
+<h4 class="step">(4) k=2 の解を無限に生成する</h4>
+<p>合同式で排除されないことだけでは存在は証明できないので、実際の解を一つ見つけてから増やす。\(y=1\) とすれば \(x^2=2+2=4\) なので \((2,1)\) は正整数解である。</p>
+<p><a href="#E-1">E-1 (1)</a> の恒等式によればノルム1の整数係数の数を掛けてもノルムは保存される。ε=3+2√2 はノルム1であるから、</p><p>\[\begin{aligned}x_0+y_0\sqrt2&amp;=2+\sqrt2,\\x_n+y_n\sqrt2&amp;=(2+\sqrt2)\varepsilon^n\qquad(n\ge0).\end{aligned}\]</p>
+<p>と定めると、乗算の係数比較により</p>
+<p>\[\begin{cases}x_{n+1}=3x_n+4y_n,\\y_{n+1}=2x_n+3y_n.\end{cases}\]</p>
+<p>初期値は正整数でノルム2。ある \(n\) で正整数かつノルム2であれば、更新後も正整数となり</p>
+<p>\[x_{n+1}^2-2y_{n+1}^2=N((x_n+y_n\sqrt2)\varepsilon)=2\cdot1=2.\]</p>
+<p>よって全ての \(n\ge0\) で正整数解が得られる。また</p>
+<p>\[\begin{aligned}x_{n+1}-x_n&amp;=2x_n+4y_n&gt;0,\\y_{n+1}-y_n&amp;=2x_n+2y_n&gt;0.\end{aligned}\]</p>
+<p>したがって解は狭義増加し重複しないので無限個存在する。初めの解は</p>
+<p>\[\begin{aligned}(x_0,y_0)&amp;=(2,1),\\(x_1,y_1)&amp;=(6+4,4+3)=(10,7),\\(x_2,y_2)&amp;=(30+28,20+21)=(58,41).\end{aligned}\]</p>
+<p>代入すると \(10^2-2\cdot7^2=100-98=2,\ 58^2-2\cdot41^2=3364-3362=2\)。本問が要求するのは無限性であり、全解を尽くすことまでは主張していない。</p>
+<section class="answer"><h3>答え</h3><p>(1) \(\boxed{0,1,4}\)。</p>
+<p>(2) \(\boxed{k\bmod8\in\{0,1,2,4,6,7\}}\)（余りとしてすべて実現）。</p>
+<p>(3) \(k=3,5\) の整数解は存在しない。</p>
+<p>(4) \(\boxed{x_n+y_n\sqrt2=(2+\sqrt2)(3+2\sqrt2)^n\ (n\ge0)}\) が無限個の相異なる正整数解を与える。</p>
+</section><p class="note">タイトル：法8による剰余の完全分類 ― 平方剰余表・合同条件の限界・ノルム保存による解の無限生成</p></details></article>
+<article id="E-6"><h2>E-6　正と負のペル方程式の関係</h2><div class="meta"><span class="stars" aria-label="難易度 5/5">★★★★★</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>平方数でない正整数 \(D\) について、(1),(2) では負のペル方程式が正整数解を持つと仮定する。その基本解を \((a,b)\)、\(\eta=a+b\sqrt D\) とする。</p>
+<p>(1) \((a^2+Db^2)^2-D(2ab)^2=1\) を示せ。</p>
+<p>(2) 正のペル方程式の基本解は \(\eta^2\) であることを示せ。</p>
+<p>(3) 負の解の存在は仮定せず、正の基本解 \(\varepsilon\) が存在するとする。負の方程式に正整数解があるための必要十分条件は、\(\sqrt\varepsilon=c+d\sqrt D\) と正整数 \(c,d\) で表されることであると示せ。</p></section><details class="solution" open><summary>解答・解説</summary>
+<p>解法の方針：負のペル方程式の解を二乗すると正のペル方程式の解が得られる。しかし、単に解になることと最小の解になることは別である。E-3 の最小元による分類を一般の非平方数 \(D\) に拡張し、ノルムの符号を指数の偶奇で管理する。最後に、負の解を仮定しない状態からも成立する判定条件を示す。</p>
+<h4 class="step">準備：基本解の意味と仮定</h4>
+<p>\(D\) は平方数でない正整数であるから \(D\ge2\)。正のペル方程式とは \(x^2-Dy^2=1\)、負のペル方程式とは \(x^2-Dy^2=-1\) をいう。いずれも基本解とは、正整数解のうち \(x+y\sqrt D\) が最小となるものとする。</p>
+<p>負の解の存在を仮定した (1),(2) では、正整数解の第2成分 \(y\) の集合は空でない。自然数の整列性により最小の \(y=b\) が存在する。\(x=\sqrt{Dy^2-1}\) は \(y\ge1\) で狭義増加するため、対応する \(a=\sqrt{Db^2-1}\) も最小であり、\(\eta=a+b\sqrt D\) が一意に定まる。</p>
+<p>(3) では逆向きの命題を証明するため、負の解の存在を仮定せず、正の基本解が存在する場合を考える。正の基本解の存在自体に関する一般定理は B-6 と同じくここでは証明しない。</p>
+<h4 class="step">(1) 負の解を二乗して正の解を作る</h4>
+<p>\(a^2-Db^2=-1\) を使い、左辺を展開する。</p>
+<p>\[\begin{aligned}(a^2+Db^2)^2-D(2ab)^2&amp;=a^4+2Da^2b^2+D^2b^4-4Da^2b^2\\&amp;=a^4-2Da^2b^2+D^2b^4\\&amp;=(a^2-Db^2)^2\\&amp;=(-1)^2=1.\end{aligned}\]</p>
+<p>\(a,b,D\) は正整数なので \(A=a^2+Db^2,\ B=2ab\) は正整数である。また</p>
+<p>\[\eta^2=(a+b\sqrt D)^2=(a^2+Db^2)+2ab\sqrt D.\]</p>
+<p>従って \(\eta^2\) は正のペル方程式の正整数解に対応し、正の基本解も存在する（B-6 の最小解の存在の議論）。ただしこの段階では \(\eta^2\) の最小性までは分かっていない。</p>
+<h4 class="step">(2) 正負の解を含む集合とその閉性</h4>
+<p><a href="b.html#B-6">B-6 の準備</a> で証明した通り、非平方整数 D について √D は無理数であり、整数係数表示は一意である。共役とノルムを</p><p>\[\bar g=c-d\sqrt D,\qquad N_D(g)=g\bar g=c^2-Dd^2\quad(g=c+d\sqrt D)\]</p>
+<p>と定め、次の集合を考える。</p>
+<p>\[G_D=\{c+d\sqrt D&gt;0\mid c,d\in\mathbb Z,\ c^2-Dd^2=\pm1\}.\]</p>
+<p>係数の符号はまだ制限していない。B-5 と E-3 で個別に扱った集合の一般化である。任意の \(g=c+d\sqrt D,\ h=r+s\sqrt D\in G_D\) について、</p>
+<p>\[\begin{aligned}gh&amp;=(cr+Dds)+(cs+dr)\sqrt D,\\N_D(gh)&amp;=N_D(g)N_D(h)\in\{1,-1\}.\end{aligned}\]</p>
+<p>後式は E-1 の恒等式により成立する。積は正で整数係数だから \(gh\in G_D\)。また \(e=N_D(g)=\pm1\) とおくと</p>
+<p>\[\begin{aligned}g^{-1}&amp;=\bar g/e=e(c-d\sqrt D),\\N_D(g^{-1})&amp;=e^2(c^2-Dd^2)=e.\end{aligned}\]</p>
+<p>逆数も正で整数係数、ノルムは ±1 なので \(g^{-1}\in G_D\)。単位元 \(1\in G_D\) も成立する。このように積・逆数を取っても集合の内部にとどまることを閉性といい、これらの性質を持つ実数の乗法の集合を乗法群という（大学数学の用語）。以下の証明では群論の定理を使わない。</p>
+<h4 class="step">1より大きい元の係数の正値と最小元の存在</h4>
+<p>\(g\in G_D,\ g&gt;1\) とする。共役が \(e/g\) なので和と差を取ると</p>
+<p>\[\begin{aligned}c&amp;=\frac{g+e/g}{2},\\d&amp;=\frac{g-e/g}{2\sqrt D}.\end{aligned}\]</p>
+<p>\(g&gt;1\) から \(g-1/g&gt;0\)。\(e=\pm1\) なので両分子は \(g-1/g\) 以上であり、従って \(c,d&gt;0\)。つまり \(G_D\) の1より大きい元は必ずどちらかのペル方程式の正整数解に対応する。逆に正整数解なら \(c+d\sqrt D&gt;1\) である。</p>
+<p>一般の \(D\) では E-3 のように最小元をすぐに具体的には決定できない。そこで上限 \(M&gt;1\) を任意に固定し、\(1&lt;g\le M\) にある元だけを考える。\(1/g&lt;1\) に注意すると</p>
+<p>\[\begin{aligned}0&lt;c&amp;=\frac{g+e/g}{2}\le\frac{M+1}{2},\\0&lt;d&amp;=\frac{g-e/g}{2\sqrt D}\le\frac{M+1}{2\sqrt D}.\end{aligned}\]</p>
+<p>係数は整数だから、各々の候補が有限個しかない。従って \(1&lt;g\le M\) の元も有限個である。今は負の基本解 \(\eta&gt;1\) が存在するので \(M=\eta\) とすれば、この有限集合には少なくとも \(\eta\) が含まれ、空ではない。</p>
+<p>その最小元を \(u\) とする。区間外の1より大きい元は \(g&gt;M\ge u\) だから、\(u\) は \(G_D\) の1より大きい元全体の最小元でもある。この有限性の議論が一般の場合の最小性を保証する。単に下に有界というだけでは最小元が存在するとは限らないことに注意する。</p>
+<h4 class="step">基本区間への帰着による全整数乗の分類</h4>
+<p>任意の \(g\in G_D\) に対し、床関数 \(\lfloor t\rfloor\)（\(t\) 以下の最大の整数）を用いて</p>
+<p>\[m=\left\lfloor\frac{\log g}{\log u}\right\rfloor\in\mathbb Z\]</p>
+<p>と定める。\(g&gt;0,\ u&gt;1\) なので対数は定義され、\(\log u&gt;0\) である。</p>
+<p>\[\begin{aligned}m&amp;\le\frac{\log g}{\log u}&lt;m+1,\\u^m&amp;\le g&lt;u^{m+1},\\1&amp;\le gu^{-m}&lt;u.\end{aligned}\]</p>
+<p>積・逆数の閉性から全ての整数 \(j\) で \(u^j\in G_D\) となる。指数0は1、正の指数は積、負の指数は逆数を使えばよい。従って \(w=gu^{-m}\in G_D\)。もし \(w&gt;1\) なら \(u\) より小さい1より大きい元が存在することになり矛盾する。よって \(w=1\)、すなわち \(g=u^m\)。逆に全ての整数乗は集合に属するため</p>
+<p>\[\boxed{G_D=\{u^m\mid m\in\mathbb Z\}.}\]</p>
+<p>\(u&gt;1\) より整数乗は狭義増加し、指数は一意である。さらに正整数解は \(g&gt;1\) と同値なので、ちょうど正の指数に対応する。</p>
+<h4 class="step">ノルムの符号と最小の正の指数</h4>
+<p>ここで \(N_D(u)\) は1または−1である。もし \(N_D(u)=1\) なら、その全整数乗のノルムも1になる。ところが仮定によりノルム−1の元 \(\eta\) が存在し、先ほどの分類から \(\eta=u^m\) と表される。これは矛盾する。よって</p>
+<p>\[N_D(u)=-1,\qquad N_D(u^m)=(-1)^m.\]</p>
+<p>正の指数のうち負のノルムを与える最小は1、正のノルムを与える最小は2である。累乗の値は指数とともに増加するので、負の基本解は \(u=\eta\)、正の基本解は \(u^2\) となる。従って</p>
+<p>\[\boxed{\varepsilon=\eta^2=(a^2+Db^2)+2ab\sqrt D.}\]</p>
+<p>正負の全正整数解についても、必要十分な表示を同時に得る。</p>
+<p>\[\begin{aligned}x^2-Dy^2=-1&amp;:\quad x+y\sqrt D=\eta^{2n+1},\\x^2-Dy^2=1&amp;:\quad x+y\sqrt D=\eta^{2n+2},\qquad n=0,1,2,\ldots.\end{aligned}\]</p>
+<p>逆向きには、各累乗が \(G_D\) に属して1より大きいことと係数の正値の証明から、正整数解であることが保証される。指数0の \((1,0)\) と負の指数は正整数解には含めない。</p>
+<h4 class="step">(3) 負のペル方程式の可解性の必要十分条件</h4>
+<p>ここからは負の解の存在を仮定しない。正の基本解 \(\varepsilon=A+B\sqrt D\) が存在するものとする（\(A,B\) は正整数、\(N_D(\varepsilon)=1\)）。\(\sqrt\varepsilon\) は実数としての正の平方根を指す。</p>
+<p>必要性：負のペル方程式に正整数解が存在するなら、(2) によりその基本解 \(\eta=a+b\sqrt D&gt;1\) に対して \(\varepsilon=\eta^2\)。従って正の平方根は \(\sqrt\varepsilon=\eta=a+b\sqrt D\) となり、正整数係数で表される。</p>
+<p>十分性：逆に \(\sqrt\varepsilon=c+d\sqrt D\) と正整数 \(c,d\) で表せると仮定する。ノルムの乗法性により</p>
+<p>\[\begin{aligned}1=N_D(\varepsilon)&amp;=N_D((c+d\sqrt D)^2)\\&amp;=N_D(c+d\sqrt D)^2\\&amp;=(c^2-Dd^2)^2.\end{aligned}\]</p>
+<p>従って \(c^2-Dd^2=\pm1\) である。もしノルムが1なら、正整数組 \((c,d)\) は正のペル方程式の解である。しかし \(\varepsilon&gt;1\) なので</p>
+<p>\[1&lt;\sqrt\varepsilon&lt;\varepsilon.\]</p>
+<p>これは正の基本解の最小性に反する。従ってノルムは必ず−1であり、\((c,d)\) が負のペル方程式の正整数解になる。以上で必要十分性が証明できた。</p>
+<h4 class="step">具体的な判定法と例</h4>
+<p>正の基本解 \(\varepsilon=A+B\sqrt D\) が分かっているとき、正整数係数の平方根 \(c+d\sqrt D\) が存在するためには、十分性の証明より \(c^2-Dd^2=-1\) でなければならない。二乗して係数を比較すると</p>
+<p>\[\begin{aligned}A&amp;=c^2+Dd^2,\qquad B=2cd,\\c^2&amp;=\frac{A-1}{2},\qquad d^2=\frac{A+1}{2D}.\end{aligned}\]</p>
+<p>逆に最後の二つの値が正整数の平方なら、それらの正の平方根を \(c,d\) と取る。すると \(c^2+Dd^2=A,\ c^2-Dd^2=-1\)。また</p>
+<p>\[(2cd)^2=\frac{A^2-1}{D}=B^2\]</p>
+<p>で \(2cd,B&gt;0\) だから \(2cd=B\) となり、確かに \((c+d\sqrt D)^2=\varepsilon\)。従ってこの平方数判定だけでも可解性を決定できる。</p>
+<p>\[\begin{array}{c|c|c|c|c}D&amp;(A,B)&amp;(A-1)/2&amp;(A+1)/(2D)&amp;\text{負の基本解}\\\hline2&amp;(3,2)&amp;1&amp;1&amp;(1,1)\\3&amp;(2,1)&amp;1/2&amp;1/2&amp;\text{なし}\\5&amp;(9,4)&amp;4&amp;1&amp;(2,1)\\7&amp;(8,3)&amp;7/2&amp;9/14&amp;\text{なし}\end{array}\]</p>
+<p>基本解は B-1、B-2、E-3、B-4 でそれぞれ求めたものである。たとえば \(D=5\) では \((2+\sqrt5)^2=9+4\sqrt5\)。一方 \(D=3,7\) の不存在は E-2 の合同式の結論とも一致する。正の基本解が分かっている場合には完全な判定条件だが、一般の \(D\) の基本解を求めるアルゴリズム自体は本問の範囲外である。</p>
+<section class="answer"><h3>答え</h3><p>(1) \(\boxed{(a^2+Db^2)^2-D(2ab)^2=1}\)。</p>
+<p>(2) \(\boxed{\varepsilon=\eta^2=(a^2+Db^2)+2ab\sqrt D}\)。</p>
+<p>(3) 正の基本解が存在するという仮定の下で、\[\boxed{\begin{gathered}x^2-Dy^2=-1\text{ に正整数解がある}\\\Longleftrightarrow\sqrt\varepsilon=c+d\sqrt D\quad(c,d\in\mathbb Z_{&gt;0}).\end{gathered}}\] この場合のノルムは−1。</p>
+</section><p class="note">タイトル：正と負のペル方程式の関係 ― ノルム±1の乗法群・最小元の有限性・基本解の平方根による可解性判定</p></details></article><nav class="chapter" aria-label="章の移動"><a href="index.html">目次</a><a href="a.html">A</a><a href="b.html">B</a><a href="c.html">C</a><a href="d.html">D</a><strong aria-current="page">E</strong><a href="f.html">F</a></nav></main><footer class="wrap"><a href="index.html">全36題の目次へ</a></footer><script>document.getElementById('openAll').addEventListener('click',()=>document.querySelectorAll('details').forEach(d=>d.open=true));document.getElementById('closeAll').addEventListener('click',()=>document.querySelectorAll('details').forEach(d=>d.open=false));</script></body></html>
