@@ -151,28 +151,167 @@
 <p>(3) \(\boxed{B_n\bmod4=1\ (n\text{ 偶数}),\quad 2\ (n\text{ 奇数})}\)。</p>
 <p>(4) \(\boxed{5}\)。</p>
 </section><p class="note">タイトル：累乗の整数部分と合同式 ― 共役の符号・床関数・二階漸化式の剰余周期による一の位の決定</p></details></article>
-<article id="F-4"><h2>F-4　整式の除法に隠れたペル方程式</h2><div class="meta"><span class="stars" aria-label="難易度 4/5">★★★★☆</span>　<a href="https://math.nakaken88.com/problem/kyoto-u-r-2013-3/">2013年度 京都大学理系 第3問を参考にした発展問題</a></div><section class="problem"><h3>問題</h3><p>正整数 \(n\) に対し \(x^n\) を \(x^2-2x-1\) で割った余りを \(a_nx+b_n\) とする。(1) 連立漸化式を求めよ。(2) \(a_n,b_n\) が互いに素な整数であることを示せ。(3) \(b_n^2+2a_nb_n-a_n^2=(-1)^n\) を示せ。(4) 一般項を求めよ。</p></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)　剰余の漸化式</h4><p>\(x^2=(x^2-2x-1)+2x+1\) なので余りを \(x\) 倍して再び割ると \[x(a_nx+b_n)=a_n(x^2-2x-1)+(2a_n+b_n)x+a_n.\] 従って \(a_{n+1}=2a_n+b_n,\ b_{n+1}=a_n\)。初期値は \(a_1=1,b_1=0\)。</p><p>次数が2未満なので \((2a_n+b_n)x+a_n\) は実際に次の剰余である。初めの例は \(x^1\) の剰余 \(x\)、\(x^2\) の剰余 \(2x+1\)、\(x^3\) の剰余 \(5x+2\)。</p>
-<h4 class="step">(2)　互いに素</h4><p>帰納法で整数。ユークリッドの互除法により \[\gcd(2a_n+b_n,a_n)=\gcd(b_n,a_n).\] 初期値の最大公約数は1なので、すべての \(n\) で1。</p><p>整数 \(d\) が \(2a_n+b_n,a_n\) を割ることは \(b_n=(2a_n+b_n)-2a_n\) と \(a_n\) を割ることと同値。従って公約数の集合が一致する。帰納法で \(\gcd(a_n,b_n)=\gcd(1,0)=1\)。</p>
-<h4 class="step">(3)　根への代入</h4><p>\(\alpha=1+\sqrt2,\ \beta=1-\sqrt2\) は除数の根であり、剰余の定義より \(\alpha^n=a_n\alpha+b_n,\ \beta^n=a_n\beta+b_n\)。積を取ると \[\begin{aligned}(-1)^n&amp;=(a_n\alpha+b_n)(a_n\beta+b_n)\\&amp;=-a_n^2+2a_nb_n+b_n^2.\end{aligned}\]</p><p>整式の除法の等式 \(x^n=(x^2-2x-1)Q_n(x)+a_nx+b_n\) に二根を代入し、積を取る。
-\[\begin{aligned}(a_n\alpha+b_n)(a_n\beta+b_n)&amp;=a_n^2\alpha\beta+a_nb_n(\alpha+\beta)+b_n^2\\&amp;=-a_n^2+2a_nb_n+b_n^2.\end{aligned}\]
-左辺は \((\alpha\beta)^n=(-1)^n\)。</p>
-<h4 class="step">(4)　一般項</h4><p>2式の差を \(\alpha-\beta=2\sqrt2\) で割ると \(a_n\) を得る。漸化式から \(b_n=a_{n-1}\)（\(a_0=0\) とする）。</p><p>\[\begin{aligned}\alpha^n-\beta^n&amp;=a_n(\alpha-\beta),\\a_n&amp;=\frac{\alpha^n-\beta^n}{2\sqrt2}.\end{aligned}\]
-\(n\ge2\) では漸化式より \(b_n=a_{n-1}\)。\(n=1\) も \(a_0=0\) とすれば同じ式で扱える。</p><section class="answer"><h3>答え</h3><p>\[\boxed{a_n=\frac{(1+\sqrt2)^n-(1-\sqrt2)^n}{2\sqrt2},\qquad b_n=a_{n-1}}\]</p></section><p class="note">タイトル：整式の除法に隠れたペル方程式 ― ペル方程式のテーマ別演習</p></details></article>
-<article id="F-5"><h2>F-5　面積を保存する格子変換</h2><div class="meta"><span class="stars" aria-label="難易度 5/5">★★★★★</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>整数係数の行列 \(M=\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}\) による変換 \((X,Y)^T=M(x,y)^T\) を考える。(1) \(ad-bc=1\) のとき格子点の全単射および面積保存を示せ。(2) 任意の実数 \(x,y\) に対して \(X^2-2Y^2=x^2-2y^2\) が成立する条件を求めよ。(3) (1)(2) と \(a&gt;0\) を満たす行列が \(\begin{pmatrix}u&amp;2v\\v&amp;u\end{pmatrix}\)（\(u^2-2v^2=1\)）と表されることを示せ。(4) その全体を求めよ。</p><figure><svg viewBox="0 0 640 230" role="img" aria-label="単位正方形と行列式1の像：辺ベクトル (3,2), (4,3)" xmlns="http://www.w3.org/2000/svg"><rect x="90" y="80" width="70" height="70" class="shape"/><text x="125" y="72" text-anchor="middle">面積1</text><text x="270" y="115" text-anchor="middle">→</text><line x1="375" y1="30" x2="375" y2="190" class="gridline"/><line x1="396" y1="30" x2="396" y2="190" class="gridline"/><line x1="417" y1="30" x2="417" y2="190" class="gridline"/><line x1="438" y1="30" x2="438" y2="190" class="gridline"/><line x1="459" y1="30" x2="459" y2="190" class="gridline"/><line x1="480" y1="30" x2="480" y2="190" class="gridline"/><line x1="501" y1="30" x2="501" y2="190" class="gridline"/><line x1="522" y1="30" x2="522" y2="190" class="gridline"/><line x1="543" y1="30" x2="543" y2="190" class="gridline"/><line x1="375" y1="175" x2="543" y2="175" class="gridline"/><line x1="375" y1="154" x2="543" y2="154" class="gridline"/><line x1="375" y1="133" x2="543" y2="133" class="gridline"/><line x1="375" y1="112" x2="543" y2="112" class="gridline"/><line x1="375" y1="91" x2="543" y2="91" class="gridline"/><line x1="375" y1="70" x2="543" y2="70" class="gridline"/><line x1="375" y1="49" x2="543" y2="49" class="gridline"/><line x1="375" y1="28" x2="543" y2="28" class="gridline"/><polygon points="375,175 438,133 522,70 459,112" class="shape"/><circle cx="375" cy="175" r="4.5" class="point"/><circle cx="438" cy="133" r="4.5" class="point"/><circle cx="459" cy="112" r="4.5" class="point"/><circle cx="522" cy="70" r="4.5" class="point"/><text x="443" y="152" >(3,2)</text><text x="475" y="97" >(4,3)</text><text x="459" y="207" text-anchor="middle">面積 3×3−4×2=1</text></svg><figcaption>単位正方形と行列式1の像：辺ベクトル (3,2), (4,3)</figcaption></figure></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)　格子点と面積</h4><p>\(M^{-1}=\begin{pmatrix}d&amp;-b\\-c&amp;a\end{pmatrix}\) も整数係数なので、格子点を格子点へ一対一かつ上への写像とする。任意の2ベクトルの張る平行四辺形の面積は行列式の絶対値であり、変換後は \(|\det M|=1\) 倍。三角形も同様、さらに分割・近似により通常の面積を持つ図形にも成立する（一般の面積変換は線形変換のヤコビアン公式）。</p><p>2辺を \(\boldsymbol u=(u_1,u_2),\boldsymbol v=(v_1,v_2)\) とすると変換後の符号付き面積は
-\[\begin{aligned}&amp;(au_1+bu_2)(cv_1+dv_2)-(cu_1+du_2)(av_1+bv_2)\\&amp;=(ad-bc)(u_1v_2-u_2v_1).\end{aligned}\]
-絶対値を取れば平行四辺形の面積、半分にすれば三角形の面積が保存される。図の辺ベクトル \((3,2),(4,3)\) なら面積は \(|9-8|=1\)。一般の領域には線形変換の面積倍率が行列式の絶対値である定理（大学数学）を適用する。</p>
-<h4 class="step">(2)　二次形式の係数比較</h4><p>展開して係数比較すると \[a^2-2c^2=1,\quad ab-2cd=0,\quad b^2-2d^2=-2.\] これは必要十分である。行列表示では \(M^TJM=J,\ J=\operatorname{diag}(1,-2)\)。</p><p>\[\begin{aligned}X^2-2Y^2&amp;=(ax+by)^2-2(cx+dy)^2\\&amp;=(a^2-2c^2)x^2+2(ab-2cd)xy\\&amp;\quad+(b^2-2d^2)y^2.\end{aligned}\]
-すべての \(x,y\) で等しいための必要十分条件は各係数の一致である。</p>
-<h4 class="step">(3)　行列の分類</h4><p>行列式1の条件も用いて \[M^{-1}=J^{-1}M^TJ=\begin{pmatrix}a&amp;-2c\\-b/2&amp;d\end{pmatrix}.\] (1) の逆行列と比較し \(d=a,\ b=2c\)。従って \(u=a,\ v=c,\ u^2-2v^2=1\)。逆にこの形はすべての条件を満たす。</p><p>行列を使わずにも導ける。\(ab-2cd=0\) に \(a\)、\(ad-bc=1\) に \(2c\) を掛けて加えると \((a^2-2c^2)b=2c\)。従って \(b=2c\)。これを \(ad-bc=1\) に戻せば \(ad=1+2c^2=a^2\)。\(a&gt;0\) より \(d=a\)。</p>
-<h4 class="step">(4)　行列の累乗</h4><p>\(u&gt;0\) なので、\(v=0\) なら \(u=1\)、\(v&gt;0\) なら B-1 より \(u+v\sqrt2=(3+2\sqrt2)^n\ (n\ge1)\)。\(v&lt;0\) なら共役を取れば負の指数となる。積の係数比較により \(u+v\sqrt2\) の乗算は対応する行列の積に一致する。</p><p>\[\begin{pmatrix}u&amp;2v\\v&amp;u\end{pmatrix}\begin{pmatrix}r&amp;2s\\s&amp;r\end{pmatrix}=\begin{pmatrix}ur+2vs&amp;2(us+vr)\\us+vr&amp;ur+2vs\end{pmatrix}.\]
-これは \((u+v\sqrt2)(r+s\sqrt2)\) の係数に対応する。負の指数は逆行列 \(\begin{pmatrix}3&amp;-4\\-2&amp;3\end{pmatrix}\) の正の整数乗で与えられ、整数係数のまま。\(n=0\) は単位行列である。</p><section class="answer"><h3>答え</h3><p>\[\boxed{M=\begin{pmatrix}3&amp;4\\2&amp;3\end{pmatrix}^{n}\quad(n\in\mathbb Z)}\]</p></section><p class="note">タイトル：面積を保存する格子変換 ― ペル方程式のテーマ別演習</p></details></article>
-<article id="F-6"><h2>F-6　ペル方程式の整数解の個数の漸近評価</h2><div class="meta"><span class="stars" aria-label="難易度 5/5">★★★★★</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>実数 \(R\ge1\) に対し \(N(R)=\#\{(x,y)\in\mathbb Z_{&gt;0}^2:x^2-2y^2=1,\ x\le R\}\) とする。(1) \(N(R)=\left\lfloor\log(R+\sqrt{R^2-1})/\log(3+2\sqrt2)\right\rfloor\) を示せ。(2) \(\lim_{R\to\infty}N(R)/\log R\) を求めよ。(3) 一般の \(D\) と基本解 \((a,b)\) に対し対応する結果を導け。(4) 条件を満たす \(x\) の割合が0に収束することを示せ。</p></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)　解の個数の公式</h4><p>\(\varepsilon=3+2\sqrt2\)。B-1により全正整数解は \[x_n=\frac{\varepsilon^n+\varepsilon^{-n}}2,\quad n\ge1.\] \(t=\varepsilon^n&gt;1\) とすれば \(x_n\le R\) は \[t^2-2Rt+1\le0\quad\Longleftrightarrow\quad R-\sqrt{R^2-1}\le t\le R+\sqrt{R^2-1}.\] 左端は1以下なので、条件は \(n\le\log(R+\sqrt{R^2-1})/\log\varepsilon\)。正整数 \(n\) の個数が床関数になる。</p><p>共役の積が1なので \(x_n-y_n\sqrt2=\varepsilon^{-n}\)。和を取れば \(2x_n=\varepsilon^n+\varepsilon^{-n}\)。\(t&gt;0\) より \(x_n\le R\iff t+t^{-1}\le2R\iff t^2-2Rt+1\le0\)。二次方程式の根は \(R\pm\sqrt{R^2-1}\)。左側の根は右側の根の逆数で1以下なので \(t&gt;1\) のもとでは上端だけを考えればよい。</p>
-<h4 class="step">(2)　対数的増加</h4><p>\(R\le R+\sqrt{R^2-1}\le2R\) だから \[\frac{\log R}{\log\varepsilon}-1&lt;N(R)\le\frac{\log R+\log2}{\log\varepsilon}.\] \(R&gt;1\) で \(\log R\) により割り、はさみうち。</p><p>床関数の性質 \(z-1&lt;\lfloor z\rfloor\le z\) を用いる。両辺を \(\log R&gt;0\) で割ると
-\[\frac1{\log\varepsilon}-\frac1{\log R}&lt;\frac{N(R)}{\log R}\le\frac1{\log\varepsilon}+\frac{\log2}{\log\varepsilon\log R}.\]
-両端は \(1/\log\varepsilon\) に収束する。</p>
-<h4 class="step">(3)　一般の係数</h4><p>B-6により \(\varepsilon_D=a+b\sqrt D\) と置き換えるだけで同じ導出が成り立つ。ただし基本解の存在を仮定する。</p><p>一般の \(D\) では \(x_n=(\varepsilon_D^n+\varepsilon_D^{-n})/2\) なので
-\[N_D(R)=\left\lfloor\frac{\log(R+\sqrt{R^2-1})}{\log(a+b\sqrt D)}\right\rfloor.\]
-同じはさみうちにより \(N_D(R)/\log R\to1/\log(a+b\sqrt D)\)。</p>
-<h4 class="step">(4)　密度</h4><p>各 \(x&gt;0\) に対応する正整数 \(y\) は高々1個なので割合は \(N(R)/\lfloor R\rfloor\)。\(N(R)=O(\log R)\)、\(\log R/R\to0\) より結論を得る。</p><p>各 \(x\) に対し正の \(y=\sqrt{(x^2-1)/2}\) は高々一つなので分子 \(N(R)\) は該当する \(x\) の個数でもある。\(R&gt;1\) で
-\[0\le\frac{N(R)}{\lfloor R\rfloor}\le\frac{\log R+\log2}{(R-1)\log\varepsilon}\longrightarrow0.\]
-\(\log R/R\to0\) は、例えば \(\log R=\int_1^R t^{-1}dt\le\int_1^R t^{-1/2}dt=2(\sqrt R-1)\) から従う。</p><figure><svg viewBox="0 0 640 220" role="img" aria-label="整数解の個数 N(R)：横軸は対数目盛" xmlns="http://www.w3.org/2000/svg"><line x1="60" y1="20" x2="60" y2="180" class="axis"/><line x1="60" y1="180" x2="600" y2="180" class="axis"/><text x="60" y="199" text-anchor="middle">1</text><text x="190" y="199" text-anchor="middle">10</text><text x="320" y="199" text-anchor="middle">100</text><text x="450" y="199" text-anchor="middle">1000</text><text x="580" y="199" text-anchor="middle">10000</text><text x="45" y="184" text-anchor="end">0</text><text x="45" y="156" text-anchor="end">1</text><text x="45" y="128" text-anchor="end">2</text><text x="45" y="100" text-anchor="end">3</text><text x="45" y="72" text-anchor="end">4</text><text x="45" y="44" text-anchor="end">5</text><path d="M60 180 H122.02576311355611 V152 H219.9583597791756 V124 H319.43257529768147 V96 H418.9528557102451 V68 H518.4744927509026 V40 H580" class="curve"/><path d="M60 180 L580 33.70021622305842" class="dash"/><text x="70" y="18" >N(R)</text><text x="600" y="200" >R</text></svg><figcaption>整数解の個数 N(R)：横軸は対数目盛</figcaption></figure><section class="answer"><h3>答え</h3><p>\[\boxed{\lim_{R\to\infty}\frac{N(R)}{\log R}=\frac1{\log(3+2\sqrt2)},\quad\text{一般の場合 }\frac1{\log(a+b\sqrt D)},\quad\lim\frac{N(R)}{\lfloor R\rfloor}=0}\]</p></section><p class="note">タイトル：ペル方程式の整数解の個数の漸近評価 ― ペル方程式のテーマ別演習</p></details></article><nav class="chapter" aria-label="章の移動"><a href="index.html">目次</a><a href="a.html">A</a><a href="b.html">B</a><a href="c.html">C</a><a href="d.html">D</a><a href="e.html">E</a><strong aria-current="page">F</strong></nav></main><footer class="wrap"><a href="index.html">全36題の目次へ</a></footer><script>document.getElementById('openAll').addEventListener('click',()=>document.querySelectorAll('details').forEach(d=>d.open=true));document.getElementById('closeAll').addEventListener('click',()=>document.querySelectorAll('details').forEach(d=>d.open=false));</script></body></html>
+<article id="F-4"><h2>F-4　整式の除法に隠れたペル方程式</h2><div class="meta"><span class="stars" aria-label="難易度 4/5">★★★★☆</span>　<a href="https://math.nakaken88.com/problem/kyoto-u-r-2013-3/">2013年度 京都大学理系 第3問を参考にした発展問題</a></div><p class="note">参考元の公開問題文（2013年度京都大学理系第3問）は余りの係数の整数性と共通の素因数がないことを問う。本教材では連立漸化式を独立の小問とし、ペル型恒等式と一般項を追加した発展問題。大学公式原本未照合。</p><section class="problem"><h3>問題</h3><p>正整数 \(n\) に対し \(x^n\) を \(x^2-2x-1\) で割った余りを \(a_nx+b_n\) とする。</p>
+<p>(1) 連立漸化式を求めよ。</p>
+<p>(2) \(a_n,b_n\) が互いに素な整数であることを示せ。</p>
+<p>(3) \(b_n^2+2a_nb_n-a_n^2=(-1)^n\) を示せ。</p>
+<p>(4) 一般項を求めよ。</p></section><details class="solution" open><summary>解答・解説</summary>
+<p>解法の方針：指数 \(n\) が大きいときの整式 \(x^n\) を直接割るのは大変である。前の余りに \(x\) を掛け、二次の項だけを除数で置き換えれば、次の余りを一次以下に戻せる。後半では除数の二つの根を代入し、ペル方程式に現れる共役の関係を利用する。</p>
+<h4 class="step">(1) 整式の除法から連立漸化式を作る</h4>
+<p>\(P(x)=x^2-2x-1\) とおく。整式の除法では、商 \(Q_n(x)\) と次数が除数より小さい余り \(r_n(x)\) を用いて \(x^n=P(x)Q_n(x)+r_n(x)\) と表す。余りが0の場合も許す。除数の次数は2なので、余りは一次以下、すなわち \(r_n(x)=a_nx+b_n\) である。まず係数は実数としてよく、整数性は (2) で証明する。</p>
+<p>\[x^n=P(x)Q_n(x)+a_nx+b_n.\]</p>
+<p>この表示の一意性も確認できる。もし \(P Q+r=P\widetilde Q+\widetilde r\) で両余りが一次以下なら \(P(Q-\widetilde Q)=\widetilde r-r\)。商の差が非零なら左辺は次数2以上、右辺は一次以下で矛盾する。従って商も余りも一致する。</p>
+<p>\(n=1\) では \(x\) は除数より次数が小さいので、商は0、余りは \(x\) である。よって \(a_1=1,\ b_1=0\)。次に上の除法の等式に \(x\) を掛ける。</p>
+<p>\[\begin{aligned}x^{n+1}&amp;=P(x)\,xQ_n(x)+a_nx^2+b_nx\\&amp;=P(x)\,xQ_n(x)+a_n\{P(x)+2x+1\}+b_nx\\&amp;=P(x)\{xQ_n(x)+a_n\}\\&amp;\quad+(2a_n+b_n)x+a_n.\end{aligned}\]</p>
+<p>最後の余りの候補は確かに一次以下なので、一意性よりこれが次の余りとなる。従って</p>
+<p>\[\boxed{\begin{cases}a_{n+1}=2a_n+b_n,\\b_{n+1}=a_n\end{cases}\quad(n\ge1),\qquad (a_1,b_1)=(1,0).}\]</p>
+<p>例えば \(x^2=P(x)+2x+1\)、\(x^3=P(x)(x+2)+5x+2\) であり、漸化式と一致する。以降は商を計算せずに余りだけを求められる。</p>
+<p>\[\begin{array}{c|rr|l}n&amp;a_n&amp;b_n&amp;r_n(x)\\\hline1&amp;1&amp;0&amp;x\\2&amp;2&amp;1&amp;2x+1\\3&amp;5&amp;2&amp;5x+2\\4&amp;12&amp;5&amp;12x+5\\5&amp;29&amp;12&amp;29x+12\end{array}\]</p>
+<h4 class="step">(2) 整数性と互いに素であること</h4>
+<p>初期値は整数である。ある正整数 \(n\) で両係数が整数なら、\(2a_n+b_n,\ a_n\) も整数である。従って数学的帰納法ですべての正整数 \(n\) に対して整数性が成立する。また \(a_1=1,b_1=0\) と漸化式から \(a_n&gt;0,\ b_n\ge0\) が成立するので、両方が0になることはない。</p>
+<p>互いに素とは最大公約数が1であることをいう。ここではユークリッドの互除法の根拠となる、公約数の保存を直接示す。正整数 \(d\) について、もし \(d\mid a_{n+1}\) かつ \(d\mid b_{n+1}\) なら</p>
+<p>\[a_n=b_{n+1},\qquad b_n=a_{n+1}-2b_{n+1}\]</p>
+<p>も \(d\) の倍数である。逆に \(d\mid a_n,\ d\mid b_n\) なら、漸化式から \(d\mid a_{n+1},\ d\mid b_{n+1}\) となる。従って公約数の集合が完全に一致し、</p>
+<p>\[\begin{aligned}\gcd(a_{n+1},b_{n+1})&amp;=\gcd(2a_n+b_n,a_n)\\&amp;=\gcd(a_n,b_n).\end{aligned}\]</p>
+<p>1と0の正の公約数は1のみであるから \(\gcd(1,0)=1\)。これを初期値として上の等式を繰り返すと</p>
+<p>\[\boxed{\gcd(a_n,b_n)=1\qquad(n\ge1).}\]</p>
+<p>特に \(n=1\) の \(b_1=0\) も含めて成立する。共通の素因数がないことを示す元の入試問題の要求も満たしている。</p>
+<h4 class="step">(3) 除数の根を代入して不変量を導く</h4>
+<p>ここからは商を消去したい。\(P(x)=0\) を満たす数を除法の等式に代入すれば、商を含む項は0となる。解の公式から二つの根は</p>
+<p>\[\alpha=1+\sqrt2,\quad\beta=1-\sqrt2,\qquad \alpha+\beta=2,\quad\alpha\beta=-1.\]</p>
+<p>それぞれ代入して</p>
+<p>\[\begin{cases}\alpha^n=P(\alpha)Q_n(\alpha)+a_n\alpha+b_n=a_n\alpha+b_n,\\\beta^n=P(\beta)Q_n(\beta)+a_n\beta+b_n=a_n\beta+b_n.\end{cases}\]</p>
+<p>二式の積を計算する。</p>
+<p>\[\begin{aligned}(-1)^n&amp;=(\alpha\beta)^n\\&amp;=(a_n\alpha+b_n)(a_n\beta+b_n)\\&amp;=a_n^2\alpha\beta+a_nb_n(\alpha+\beta)+b_n^2\\&amp;=-a_n^2+2a_nb_n+b_n^2.\end{aligned}\]</p>
+<p>従って求める恒等式が成立する。これがペル方程式になる理由は、整数係数を整理し直すと見える。</p>
+<p>\[\begin{aligned}(1+\sqrt2)^n&amp;=(a_n+b_n)+a_n\sqrt2,\\(a_n+b_n)^2-2a_n^2&amp;=b_n^2+2a_nb_n-a_n^2=(-1)^n.\end{aligned}\]</p>
+<p><a href="d.html#D-1">D-1 (1),(2)</a> の係数を pₙ,qₙ とすると、√2 の無理性による表示の一意性から pₙ=aₙ+bₙ, qₙ=aₙ である。整式の余りの係数が正負のペル方程式の解に直接つながっている。</p><p>別の検算として \(I_n=b_n^2+2a_nb_n-a_n^2\) とおくと、漸化式から</p>
+<p>\[\begin{aligned}I_{n+1}&amp;=a_n^2+2(2a_n+b_n)a_n-(2a_n+b_n)^2\\&amp;=a_n^2-2a_nb_n-b_n^2=-I_n.\end{aligned}\]</p>
+<p>\(I_1=-1\) より \(I_n=(-1)^n\) となる。従って根への代入とは独立に漸化式だけでも証明できる。</p>
+<h4 class="step">(4) 二根への代入式を連立して一般項を求める</h4>
+<p>(3) の二式は未知数 \(a_n,b_n\) の連立一次方程式である。引き算で \(b_n\) を消去すると</p>
+<p>\[\begin{aligned}\alpha^n-\beta^n&amp;=a_n(\alpha-\beta),\\a_n&amp;=\frac{\alpha^n-\beta^n}{\alpha-\beta}=\frac{\alpha^n-\beta^n}{2\sqrt2}.\end{aligned}\]</p>
+<p>さらに第一式を \(\beta\) 倍、第二式を \(\alpha\) 倍して引けば</p>
+<p>\[\begin{aligned}\alpha\beta^n-\beta\alpha^n&amp;=(\alpha-\beta)b_n,\\b_n&amp;=\frac{\alpha\beta^n-\beta\alpha^n}{\alpha-\beta}\\&amp;=\frac{\alpha^{n-1}-\beta^{n-1}}{2\sqrt2}.\end{aligned}\]</p>
+<p>最後は \(\alpha\beta=-1\) を用いた。\(a_0=0\) と拡張すれば \(b_n=a_{n-1}\)（\(n\ge1\)）。特に \(n=1\) でも \(b_1=(1-1)/(2\sqrt2)=0\) となり、初期値と一致する。\(n=2\) では \(a_2=(\alpha+\beta)=2,b_2=1\)。無理数を含む表示だが (1),(2) により係数の整数性は既に保証されている。</p>
+<section class="answer"><h3>答え</h3><p>(1) \(\boxed{a_{n+1}=2a_n+b_n,\ b_{n+1}=a_n,\ (a_1,b_1)=(1,0)}\)。</p>
+<p>(2) \(a_n,b_n\in\mathbb Z,\ \gcd(a_n,b_n)=1\)。</p>
+<p>(3) \(\boxed{b_n^2+2a_nb_n-a_n^2=(-1)^n}\)。</p>
+<p>(4) \[\boxed{\begin{aligned}a_n&amp;=\frac{(1+\sqrt2)^n-(1-\sqrt2)^n}{2\sqrt2},\\b_n&amp;=\frac{(1+\sqrt2)^{n-1}-(1-\sqrt2)^{n-1}}{2\sqrt2}.\end{aligned}}\]</p>
+</section><p class="note">タイトル：整式の除法に隠れたペル方程式 ― 余りの漸化式・公約数の保存・二根への代入による一般項（2013年度京都大学理系第3問を参考に再構成）</p></details></article>
+<article id="F-5"><h2>F-5　面積を保存する格子変換</h2><div class="meta"><span class="stars" aria-label="難易度 5/5">★★★★★</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>整数係数の行列 \(M=\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}\) による変換 \((X,Y)^T=M(x,y)^T\) を考える。</p>
+<p>(1) \(ad-bc=1\) のとき格子点全体からそれ自身への全単射および面積保存を示せ。</p>
+<p>(2) 任意の実数 \(x,y\) に対して \(X^2-2Y^2=x^2-2y^2\) が成立する条件を求めよ。</p>
+<p>(3) (1)(2) と \(a&gt;0\) を満たす行列が \(\begin{pmatrix}u&amp;2v\\v&amp;u\end{pmatrix}\)（\(u^2-2v^2=1\)）と表されることを示せ。</p>
+<p>(4) その全体を求めよ。</p><figure><svg viewBox="0 0 610 278" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="同一縮尺で単位正方形を辺ベクトル(3,2),(4,3)の平行四辺形に変換"><text x="105" y="25" text-anchor="middle">変換前</text><text x="455" y="25" text-anchor="middle">変換後</text><path d="M45 48V228" class="gridline"/><path d="M75 48V228" class="gridline"/><path d="M105 48V228" class="gridline"/><path d="M135 48V228" class="gridline"/><path d="M165 48V228" class="gridline"/><path d="M45 228H165" class="gridline"/><path d="M45 198H165" class="gridline"/><path d="M45 168H165" class="gridline"/><path d="M45 138H165" class="gridline"/><path d="M45 108H165" class="gridline"/><path d="M45 78H165" class="gridline"/><path d="M45 48H165" class="gridline"/><path d="M45 48V228H165" class="axis"/><polygon points="45,228 75,228 75,198 45,198" class="shape"/><circle cx="45" cy="228" r="3" class="point"/><circle cx="75" cy="228" r="3" class="point"/><circle cx="75" cy="198" r="3" class="point"/><circle cx="45" cy="198" r="3" class="point"/><text x="31" y="244" font-size="12">O</text><text x="78" y="244" font-size="12">(1,0)</text><text x="13" y="189" font-size="12">(0,1)</text><text x="80" y="191" font-size="12">(1,1)</text><path d="M183 130H280l-9 -5m9 5l-9 5" class="axis"/><text x="230" y="115" text-anchor="middle">M</text><path d="M317 48V228" class="gridline"/><path d="M347 48V228" class="gridline"/><path d="M377 48V228" class="gridline"/><path d="M407 48V228" class="gridline"/><path d="M437 48V228" class="gridline"/><path d="M467 48V228" class="gridline"/><path d="M497 48V228" class="gridline"/><path d="M527 48V228" class="gridline"/><path d="M557 48V228" class="gridline"/><path d="M317 228H557" class="gridline"/><path d="M317 198H557" class="gridline"/><path d="M317 168H557" class="gridline"/><path d="M317 138H557" class="gridline"/><path d="M317 108H557" class="gridline"/><path d="M317 78H557" class="gridline"/><path d="M317 48H557" class="gridline"/><path d="M317 48V228H557" class="axis"/><polygon points="317,228 407,168 527,78 437,138" class="shape"/><circle cx="317" cy="228" r="3" class="point"/><circle cx="407" cy="168" r="3" class="point"/><circle cx="527" cy="78" r="3" class="point"/><circle cx="437" cy="138" r="3" class="point"/><text x="303" y="244" font-size="12">O</text><text x="414" y="183" font-size="12">(3,2)</text><text x="425" y="126" font-size="12">(4,3)</text><text x="515" y="66" font-size="12">(7,5)</text><text x="105" y="268" text-anchor="middle">面積 1</text><text x="455" y="268" text-anchor="middle">面積 3×3−4×2=1</text></svg><figcaption>両図とも1目盛30単位の同じ縮尺。面積は等しいが、形は細長く変形する。</figcaption></figure></section><details class="solution" open><summary>解答・解説</summary>
+<p>解法の方針：格子点を保つ条件、面積を保つ条件、平方差を保つ条件はそれぞれ別の意味を持つ。まず逆変換で格子点の一対一対応を示し、面積は二辺の座標から計算する。次に平方差保存の係数条件を求め、すべてを同時に満たす変換をペル方程式に帰着する。</p>
+<h4 class="step">準備：行列による変換</h4>
+<p>行列は数を長方形に並べたもので、本問の \(M\) は二行二列である。列ベクトル \((x,y)^T\) は座標を縦に並べた表示で、上付き \(T\) は行と列を交換する転置を表す。変換の具体的な意味は</p>
+<p>\[\begin{pmatrix}X\\Y\end{pmatrix}=\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}\begin{pmatrix}x\\y\end{pmatrix},\qquad X=ax+by,\quad Y=cx+dy.\]</p>
+<p>二次の行列式を \(\det M=ad-bc\) と定義する。行列を用いる記法は大学の線形代数への接続だが、主要な計算は高校数学の連立方程式と式の展開でも行える。</p>
+<h4 class="step">(1) 格子点の全単射</h4>
+<p>格子点とは両座標が整数の点である。\(a,b,c,d\in\mathbb Z\) なので整数座標から得る \(X,Y\) も整数である。ただし格子点へ移ることだけでは、すべての格子点が一意に得られるとは限らない。そこで \(ad-bc=1\) を利用して逆変換を求める。</p>
+<p>\[\begin{aligned}dX-bY&amp;=d(ax+by)-b(cx+dy)\\&amp;=(ad-bc)x=x,\\-cX+aY&amp;=-c(ax+by)+a(cx+dy)\\&amp;=(ad-bc)y=y.\end{aligned}\]</p>
+<p>従って逆変換は</p>
+<p>\[\boxed{x=dX-bY,\quad y=-cX+aY},\qquad M^{-1}=\begin{pmatrix}d&amp;-b\\-c&amp;a\end{pmatrix}.\]</p>
+<p>任意の整数座標 \((X,Y)\) に対してこの逆変換で整数座標 \((x,y)\) が得られ、元の変換に代入すると \(X,Y\) に戻る。よってすべての格子点が像となる（全射）。また同じ像に移る二点は逆変換で同じ点となる（一対一、単射）。両方を満たすので格子点全体の全単射である。</p>
+<h4 class="step">平行四辺形・三角形の面積が保存されること</h4>
+<p>まず二辺を \(\boldsymbol u=(u_1,u_2),\ \boldsymbol v=(v_1,v_2)\) とする平行四辺形の面積を考える。\(\boldsymbol u\ne\boldsymbol 0\) のとき、\(\boldsymbol u\) の長さは \(\sqrt{u_1^2+u_2^2}\)、その辺に垂直な単位ベクトルは \((-u_2,u_1)/\sqrt{u_1^2+u_2^2}\) である。高さは \(\boldsymbol v\) のこの方向への内積の絶対値なので、底辺×高さから</p>
+<p>\[\begin{aligned}S&amp;=\sqrt{u_1^2+u_2^2}\,\frac{|-u_2v_1+u_1v_2|}{\sqrt{u_1^2+u_2^2}}\\&amp;=|u_1v_2-u_2v_1|.\end{aligned}\]</p>
+<p>\(\boldsymbol u=\boldsymbol0\) でも両辺は0で成立する。絶対値を取る前の量を符号付き面積という（辺の順序を逆にすると符号が反転する）。変換後の辺は、頂点の差を取れば \(M\boldsymbol u,\ M\boldsymbol v\) である。その符号付き面積を展開する。</p>
+<p>\[\begin{aligned}&amp;(au_1+bu_2)(cv_1+dv_2)\\&amp;\quad-(cu_1+du_2)(av_1+bv_2)\\&amp;=(ad-bc)u_1v_2+(bc-ad)u_2v_1\\&amp;=(ad-bc)(u_1v_2-u_2v_1).\end{aligned}\]</p>
+<p>同じ添字どうしの項 \(ac u_1v_1,\ bd u_2v_2\) は相殺された。従って変換後の面積は \(|ad-bc|S=S\)。三角形の面積は二辺の張る平行四辺形の半分なので同様に保存される。多角形は三角形に分割でき、変換は全単射で分割の内部は重ならないため、面積の和も保存される。</p>
+<p>一般の面積を持つ可測領域まで扱う場合は、大学数学の変数変換公式を用いる。線形変換のヤコビアン（偏微分を並べた行列の行列式）は一定値 \(ad-bc\) であり、面積はその絶対値倍になる。本問では1である。高校数学の範囲では上の平行四辺形・三角形・多角形についての証明で十分である。</p>
+<p>問題設定図は \(M=\begin{pmatrix}3&amp;4\\2&amp;3\end{pmatrix}\) の例である。単位正方形の二辺は \((3,2),(4,3)\) に移り、面積は \(|3\cdot3-2\cdot4|=1\)。極めて細い平行四辺形だが面積は同じである。</p>
+<h4 class="step">(2) 平方差保存の必要十分条件</h4>
+<p>\(x^2-2y^2\) のように変数の二次の項だけからなる式を二次形式と呼ぶ。任意の実数 \(x,y\) に対してこれが保存されるには、変換後の式の各係数が一致する必要がある。</p>
+<p>\[\begin{aligned}X^2-2Y^2&amp;=(ax+by)^2-2(cx+dy)^2\\&amp;=(a^2-2c^2)x^2+2(ab-2cd)xy\\&amp;\quad+(b^2-2d^2)y^2.\end{aligned}\]</p>
+<p>実際、\(x=1,y=0\) と \(x=0,y=1\) を代入すれば二つの平方の係数が決まり、その上で \(x=y=1\) を代入すれば交差項も決まる。逆に三条件が成立すれば展開式が元の式に一致する。従って必要十分条件は</p>
+<p>\[\boxed{a^2-2c^2=1,\quad ab-2cd=0,\quad b^2-2d^2=-2.}\]</p>
+<h4 class="step">(3) 行列式1と平方差保存を同時に満たす形</h4>
+<p>まず行列の記法を使わずに導出する。条件 \(ab-2cd=0\) に \(a\) を、\(ad-bc=1\) に \(2c\) を掛けて加える。</p>
+<p>\[\begin{aligned}a^2b-2acd&amp;=0,\\2acd-2bc^2&amp;=2c,\\(a^2-2c^2)b&amp;=2c.\end{aligned}\]</p>
+<p>(2) より \(a^2-2c^2=1\) なので \(b=2c\)。行列式の条件に戻すと</p>
+<p>\[ad=1+bc=1+2c^2=a^2.\]</p>
+<p>\(a&gt;0\) なので \(a\) で割り、\(d=a\) を得る。実は \(a^2-2c^2=1\) だけでも \(a\ne0\) が保証される。\(u=a,\ v=c\) と書き直すと</p>
+<p>\[\boxed{M=\begin{pmatrix}u&amp;2v\\v&amp;u\end{pmatrix},\quad u,v\in\mathbb Z,\quad u&gt;0,\quad u^2-2v^2=1.}\]</p>
+<p>逆にこの形なら \(\det M=u^2-2v^2=1\)、交差項は \(u(2v)-2vu=0\)、最後の係数は \(4v^2-2u^2=-2\) なので (1),(2) と \(a&gt;0\) の全条件が成立する。</p>
+<h4 class="step">別解：逆行列の二つの表示（線形代数）</h4>
+<p>\(J=\begin{pmatrix}1&amp;0\\0&amp;-2\end{pmatrix}\) とおくと、(2) の三条件は積を計算して \(M^TJM=J\) と同値である。ここで \(M^T\) は転置である。右から \(M^{-1}\)、左から \(J^{-1}\) を掛けると</p>
+<p>\[\begin{aligned}M^{-1}&amp;=J^{-1}M^TJ\\&amp;=\begin{pmatrix}1&amp;0\\0&amp;-1/2\end{pmatrix}\begin{pmatrix}a&amp;c\\b&amp;d\end{pmatrix}\begin{pmatrix}1&amp;0\\0&amp;-2\end{pmatrix}\\&amp;=\begin{pmatrix}a&amp;-2c\\-b/2&amp;d\end{pmatrix}.\end{aligned}\]</p>
+<p>(1) の逆行列と各成分を比較すれば \(a=d,\ b=2c\)。これも同じ結論である。</p>
+<h4 class="step">(4) 正・零・負の指数を含む全分類</h4>
+<p>(3) により \(u&gt;0,\ v\in\mathbb Z,\ u^2-2v^2=1\) の全解を調べればよい。\(v=0\) なら \(u^2=1\) なので \(u=1\)。</p>
+<p>v&gt;0 のときは <a href="b.html#B-1">B-1 (3)</a> で証明した全正整数解の分類が使える。ε=3+2√2 とおくと、u+v√2=εⁿ（正整数 n）である。v&lt;0 なら (u,−v) は正整数解だから u−v√2=εᵏ（k≥1）。共役との積が1なので u+v√2=ε⁻ᵏ。従って全体は整数指数の累乗となる。</p><p>\[u+v\sqrt2=\varepsilon^n,\qquad n\in\mathbb Z.\]</p>
+<p>ここで \(\Phi(u+v\sqrt2)=\begin{pmatrix}u&amp;2v\\v&amp;u\end{pmatrix}\) と定義する。表示は \(\sqrt2\) の無理性により一意である。二つの数の積は A-5 (1) の加法公式と同様に</p>
+<p>\[(u+v\sqrt2)(r+s\sqrt2)=(ur+2vs)+(us+vr)\sqrt2.\]</p>
+<p>一方、対応する行列の積を計算すると</p>
+<p>\[\begin{aligned}&amp;\begin{pmatrix}u&amp;2v\\v&amp;u\end{pmatrix}\begin{pmatrix}r&amp;2s\\s&amp;r\end{pmatrix}\\&amp;=\begin{pmatrix}ur+2vs&amp;2(us+vr)\\us+vr&amp;ur+2vs\end{pmatrix}.\end{aligned}\]</p>
+<p>従って積の対応が成立する。 \(\Phi(1)\) は単位行列 \(I\) で、\(\Phi(\varepsilon)=T=\begin{pmatrix}3&amp;4\\2&amp;3\end{pmatrix}\)、\(\Phi(\varepsilon^{-1})=T^{-1}=\begin{pmatrix}3&amp;-4\\-2&amp;3\end{pmatrix}\) である。正の指数は繰り返しの積、負の指数は逆行列の繰り返しの積、指数0は単位行列を意味する。よって</p>
+<p>\[\boxed{M=T^n=\begin{pmatrix}3&amp;4\\2&amp;3\end{pmatrix}^{n}\qquad(n\in\mathbb Z).}\]</p>
+<p>逆に任意の整数指数で \(\varepsilon^n\) の係数は整数であり、ノルムは1。整数係数 \(u,v\) について \(2u=\varepsilon^n+\varepsilon^{-n}&gt;0\) なので \(u&gt;0\) も成立する。従って (3) の逆向きの証明からすべての条件を満たす。さらに \(\varepsilon&gt;1\) により指数は一意である。</p>
+<p>\[\begin{array}{c|rr|r}n&amp;u&amp;v&amp;u^2-2v^2\\\hline-2&amp;17&amp;-12&amp;1\\-1&amp;3&amp;-2&amp;1\\0&amp;1&amp;0&amp;1\\1&amp;3&amp;2&amp;1\\2&amp;17&amp;12&amp;1\end{array}\]</p>
+<p>このように格子点の全単射で行列式が1の整数行列はユニモジュラー変換の一種であり、そのうち二次形式も保存し \(a&gt;0\) となるものは一つの行列の全整数乗で尽くされる。A-5 (2) の面積2の不変量も、この面積保存変換が隣接する二つの解ベクトルを同時に移すことから理解できる。</p>
+<section class="answer"><h3>答え</h3><p>(1) 逆変換 \(x=dX-bY,\ y=-cX+aY\) も整数係数。格子点全単射で面積倍率は \(|ad-bc|=1\)。</p>
+<p>(2) \(\boxed{a^2-2c^2=1,\ ab-2cd=0,\ b^2-2d^2=-2}\)。</p>
+<p>(3) \(\boxed{M=\begin{pmatrix}u&amp;2v\\v&amp;u\end{pmatrix},\ u&gt;0,\ u,v\in\mathbb Z,\ u^2-2v^2=1}\)。</p>
+<p>(4) \(\boxed{M=\begin{pmatrix}3&amp;4\\2&amp;3\end{pmatrix}^n\ (n\in\mathbb Z)}\)。</p>
+</section><p class="note">タイトル：面積を保存する格子変換 ― 行列式・二次形式・ペル方程式による整数行列の全分類</p></details></article>
+<article id="F-6"><h2>F-6　ペル方程式の整数解の個数の漸近評価</h2><div class="meta"><span class="stars" aria-label="難易度 5/5">★★★★★</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>実数 \(R\ge1\) に対し \(N(R)=\#\{(x,y)\in\mathbb Z_{&gt;0}^2:x^2-2y^2=1,\ x\le R\}\) とする。</p>
+<p>(1) \(N(R)=\left\lfloor\log(R+\sqrt{R^2-1})/\log(3+2\sqrt2)\right\rfloor\) を示せ。</p>
+<p>(2) \(\lim_{R\to\infty}N(R)/\log R\) を求めよ。</p>
+<p>(3) 非平方正整数 \(D\) に対し \(x^2-Dy^2=1\) が正整数解を持つと仮定し、その基本解を \((a,b)\) とする。(1),(2) に対応する結果を導け。</p>
+<p>(4) (1) の条件を満たす \(x\) の割合が0に収束することを示せ。</p></section><details class="solution" open><summary>解答・解説</summary>
+<p>解法の方針：ペル方程式の全正整数解は基本解の累乗で表せる。従って解を数える問題は、累乗の整数係数が上限 \(R\) を超えない指数を数える問題になる。二次不等式と対数で指数の上限を厳密に求め、床関数の誤差を評価する。</p>
+<h4 class="step">準備：個数の定義と全解の一般項</h4>
+<p>記号 \(\#S\) は集合 \(S\) の要素数を表す。\(N(R)\) は \(x,y\) ともに正整数で、\(x^2-2y^2=1,\ x\le R\) を満たす組の個数である。\(y=0\) の自明解 \((1,0)\) は含まない。</p>
+<p><a href="b.html#B-1">B-1 (3)</a> で全正整数解は ε=3+2√2 の正整数乗で一意に表されると証明した。第 n 解を (xₙ,yₙ) とすると、</p><p>\[\varepsilon^n=x_n+y_n\sqrt2\quad(n\ge1),\qquad \varepsilon^{-n}=x_n-y_n\sqrt2.\]</p>
+<p>第二式は共役の積が1であることから従う。二式を加減して</p>
+<p>\[\boxed{x_n=\frac{\varepsilon^n+\varepsilon^{-n}}2,\qquad y_n=\frac{\varepsilon^n-\varepsilon^{-n}}{2\sqrt2}.}\]</p>
+<p>また A-5 (1) の漸化式より \(x_{n+1}=3x_n+4y_n&gt;x_n\) である。指数は重複せず、\(x_n\) も狭義増加するので、指数の個数を数えればちょうど求める解の個数となる。</p>
+<h4 class="step">(1) 解の個数を床関数で表す</h4>
+<p>\(t=\varepsilon^n\) とおく。\(n\ge1,\ \varepsilon&gt;1\) なので \(t&gt;1\)。一般項を利用して上限条件を書き換える。</p>
+<p>\[\begin{aligned}x_n\le R&amp;\iff \frac{t+t^{-1}}2\le R\\&amp;\iff t+t^{-1}\le2R\\&amp;\iff t^2-2Rt+1\le0.\end{aligned}\]</p>
+<p>最後は正数 \(t\) を掛けたので不等号の向きは変わらない。\(R\ge1\) から判別式は非負で、二つの根は</p>
+<p>\[t_-=R-\sqrt{R^2-1},\qquad t_+=R+\sqrt{R^2-1}.\]</p>
+<p>二次式の最高次係数は正なので、不等式の解は \(t_-\le t\le t_+\)。根の積は1であり、\(t_+\ge1\) だから \(0&lt;t_-=1/t_+\le1\)。従って \(t&gt;1\) の範囲では下限は自動的に満たされる。</p>
+<p>\[\begin{aligned}x_n\le R&amp;\iff \varepsilon^n\le R+\sqrt{R^2-1}\\&amp;\iff n\log\varepsilon\le\log(R+\sqrt{R^2-1})\\&amp;\iff n\le\frac{\log(R+\sqrt{R^2-1})}{\log\varepsilon}.\end{aligned}\]</p>
+<p>ここでは自然対数を用い、\(\log\varepsilon&gt;0\) なので割っても不等号は変わらない。床関数 \(\lfloor z\rfloor\) は \(z\) 以下の最大の整数である。右端を \(z\) とすれば \(z\ge0\) で、条件を満たす正整数は \(1,\ldots,\lfloor z\rfloor\)。\(\lfloor z\rfloor=0\) なら空集合となる。よって</p>
+<p>\[\boxed{N(R)=\left\lfloor\frac{\log(R+\sqrt{R^2-1})}{\log(3+2\sqrt2)}\right\rfloor\qquad(R\ge1).}\]</p>
+<p>端点 \(R=1\) では \(t_-=t_+=1\) なので正の指数は存在せず、公式も \(\lfloor\log1/\log\varepsilon\rfloor=0\)。また \(R=x_k\) の場合は \(x_k^2-2y_k^2=1\) と \(y_k&gt;0\) から \(\sqrt{x_k^2-1}=\sqrt2 y_k\) となり、</p>
+<p>\[x_k+\sqrt{x_k^2-1}=\varepsilon^k,\qquad N(x_k)=\lfloor k\rfloor=k.\]</p>
+<p>等号を含む境界条件も正しく数えている。最初の解を漸化式で計算すると次の通り。</p>
+<p>\[\begin{array}{c|r|r|c}n&amp;x_n&amp;y_n&amp;N(R)=n\text{ となる範囲}\\\hline1&amp;3&amp;2&amp;3\le R&lt;17\\2&amp;17&amp;12&amp;17\le R&lt;99\\3&amp;99&amp;70&amp;99\le R&lt;577\\4&amp;577&amp;408&amp;577\le R&lt;3363\\5&amp;3363&amp;2378&amp;3363\le R&lt;19601\end{array}\]</p>
+<p>\(1\le R&lt;3\) では0であり、\(N(R)\) は各 \(x_n\) で1だけ増える階段関数である。</p>
+<figure><svg viewBox="0 0 630 282" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="横軸対数目盛の解の個数の階段グラフと対数近似"><path d="M55 25V228H590" class="axis"/><path d="M50 228H575" class="gridline"/><text x="45" y="232" text-anchor="end">0</text><path d="M50 193H575" class="gridline"/><text x="45" y="197" text-anchor="end">1</text><path d="M50 158H575" class="gridline"/><text x="45" y="162" text-anchor="end">2</text><path d="M50 123H575" class="gridline"/><text x="45" y="127" text-anchor="end">3</text><path d="M50 88H575" class="gridline"/><text x="45" y="92" text-anchor="end">4</text><path d="M50 53H575" class="gridline"/><text x="45" y="57" text-anchor="end">5</text><path d="M55 224v8" class="axis"/><text x="55" y="248" text-anchor="middle">1</text><path d="M185 224v8" class="axis"/><text x="185" y="248" text-anchor="middle">10</text><path d="M315 224v8" class="axis"/><text x="315" y="248" text-anchor="middle">100</text><path d="M445 224v8" class="axis"/><text x="445" y="248" text-anchor="middle">1000</text><path d="M575 224v8" class="axis"/><text x="575" y="248" text-anchor="middle">10000</text><path d="M55 228 H117.026 V193 H214.958 V158 H314.433 V123 H413.953 V88 H513.474 V53 H575" class="curve"/><path d="M55 228L575 45.125270278822995" class="dash"/><circle cx="117.026" cy="193" r="3.5" class="point"/><circle cx="117.026" cy="228" r="3.5" fill="white" stroke="#145a78"/><text x="122.02576311355611" y="185" font-size="11">3</text><circle cx="214.958" cy="158" r="3.5" class="point"/><circle cx="214.958" cy="193" r="3.5" fill="white" stroke="#145a78"/><text x="219.9583597791756" y="150" font-size="11">17</text><circle cx="314.433" cy="123" r="3.5" class="point"/><circle cx="314.433" cy="158" r="3.5" fill="white" stroke="#145a78"/><text x="319.43257529768147" y="115" font-size="11">99</text><circle cx="413.953" cy="88" r="3.5" class="point"/><circle cx="413.953" cy="123" r="3.5" fill="white" stroke="#145a78"/><text x="418.9528557102451" y="80" font-size="11">577</text><circle cx="513.474" cy="53" r="3.5" class="point"/><circle cx="513.474" cy="88" r="3.5" fill="white" stroke="#145a78"/><text x="518.4744927509026" y="45" font-size="11">3363</text><text x="65" y="19">N(R)</text><text x="600" y="248">R</text><text x="313" y="272" text-anchor="middle">横軸：対数目盛</text></svg><figcaption>実線は正整数解の個数、破線は log R/log ε。跳び点は x₁=3, x₂=17, x₃=99, x₄=577, x₅=3363。黒丸（塗りつぶし）はその境界値での個数、白丸は左側からの極限を示す。</figcaption></figure><h4 class="step">(2) 解の個数の対数的な増加</h4>
+<p>\(R\ge1\) で \(0\le\sqrt{R^2-1}&lt;R\) だから</p>
+<p>\[R\le R+\sqrt{R^2-1}&lt;2R.\]</p>
+<p>対数の増加性と床関数の性質 \(z-1&lt;\lfloor z\rfloor\le z\) を使う。</p>
+<p>\[\begin{aligned}\frac{\log R}{\log\varepsilon}-1&amp;\le\frac{\log(R+\sqrt{R^2-1})}{\log\varepsilon}-1&lt;N(R),\\N(R)&amp;\le\frac{\log(R+\sqrt{R^2-1})}{\log\varepsilon}&lt;\frac{\log R+\log2}{\log\varepsilon}.\end{aligned}\]</p>
+<p>従って \(R&gt;1\) で正数 \(\log R\) により割ると</p>
+<p>\[\frac1{\log\varepsilon}-\frac1{\log R}&lt;\frac{N(R)}{\log R}&lt;\frac1{\log\varepsilon}+\frac{\log2}{\log\varepsilon\log R}.\]</p>
+<p>\(R\to\infty\) で左右の誤差項は0へ収束する。はさみうちの原理により</p>
+<p>\[\boxed{\lim_{R\to\infty}\frac{N(R)}{\log R}=\frac1{\log(3+2\sqrt2)}.}\]</p>
+<p>さらに \(N(R)-\log R/\log\varepsilon\) は常に \(-1\) と \(\log2/\log\varepsilon\) の間にある。従って \(N(R)=\log R/\log\varepsilon+O(1)\) とも表せる。ここで \(O(1)\) は \(R\to\infty\) でも絶対値が一定の定数で抑えられる誤差を意味する。これは誤差が0に収束するという意味ではない。</p>
+<h4 class="step">(3) 一般の非平方数 D の場合</h4>
+<p>\(D\) を平方数でない正整数とし、正のペル方程式 \(x^2-Dy^2=1\) が正整数解を持つと仮定する。その基本解を \((a,b)\)、\(\varepsilon_D=a+b\sqrt D&gt;1\) とする。</p>
+<p><a href="b.html#B-6">B-6 (4)</a> ではこの存在仮定の下で全正整数解が ε_Dⁿ（n≥1）に一対一対応することを証明した。ここでも存在定理そのものは証明しない。対応する個数を</p><p>\[N_D(R)=\#\{(x,y)\in\mathbb Z_{&gt;0}^2\mid x^2-Dy^2=1,\ x\le R\}\]</p>
+<p>と定義する。基本解の共役との積は1なので \(\varepsilon_D^{-n}=x_n-y_n\sqrt D\)、従って \(2x_n=\varepsilon_D^n+\varepsilon_D^{-n}\)。これは (1) の式で \(\varepsilon\) を \(\varepsilon_D\) に置き換えた形である。</p>
+<p>\[\begin{aligned}x_n\le R&amp;\iff (\varepsilon_D^n)^2-2R\varepsilon_D^n+1\le0\\&amp;\iff \varepsilon_D^n\le R+\sqrt{R^2-1}\\&amp;\iff n\le\frac{\log(R+\sqrt{R^2-1})}{\log\varepsilon_D}.\end{aligned}\]</p>
+<p>第2の同値変形では \(\varepsilon_D^n&gt;1\) と \(t_-\le1\) を用いている。従って同じ床関数による公式が成立し、(2) と同じ上下界で極限が求まる。</p>
+<p>\[\boxed{\begin{aligned}N_D(R)&amp;=\left\lfloor\frac{\log(R+\sqrt{R^2-1})}{\log(a+b\sqrt D)}\right\rfloor,\\\lim_{R\to\infty}\frac{N_D(R)}{\log R}&amp;=\frac1{\log(a+b\sqrt D)}.\end{aligned}}\]</p>
+<p>基本解に対応する数が大きいほど、解を一つ生成するのに必要な倍率も大きいので、同じ上限に対する解の個数の増加率は小さくなる。例えば \(D=3\) の基本解は \((2,1)\) であり、分母は \(\log(2+\sqrt3)\) になる。</p>
+<h4 class="step">(4) 条件を満たす正整数 x の割合</h4>
+<p>\(1\le x\le R\) を満たす整数は \(\lfloor R\rfloor\) 個である。各 \(x\) に対して \(y=\sqrt{(x^2-1)/2}\) は正の範囲で高々一つなので、\(N(R)\) は条件を満たす \(x\) 自体の個数にも等しい。従って割合は \(N(R)/\lfloor R\rfloor\)。</p>
+<p>\(R&gt;1\) では \(\lfloor R\rfloor&gt;R-1&gt;0\) であり、(2) の上界から</p>
+<p>\[0\le\frac{N(R)}{\lfloor R\rfloor}\le\frac{\log R+\log2}{(R-1)\log\varepsilon}.\]</p>
+<p>右辺が0に収束することを、積分による評価で確認する。\(t\ge1\) に対し \(1/t\le1/\sqrt t\) だから</p>
+<p>\[\log R=\int_1^R\frac{dt}{t}\le\int_1^R\frac{dt}{\sqrt t}=2(\sqrt R-1).\]</p>
+<p>従って</p>
+<p>\[\begin{aligned}0\le\frac{N(R)}{\lfloor R\rfloor}&amp;\le\frac{2(\sqrt R-1)+\log2}{(R-1)\log\varepsilon}\\&amp;=\frac{2}{(\sqrt R+1)\log\varepsilon}+\frac{\log2}{(R-1)\log\varepsilon}\longrightarrow0.\end{aligned}\]</p>
+<p>はさみうちの原理より求める割合は0に収束する。一般の \(D\) に対しても \(y&gt;0\) の一意性と \(\varepsilon_D&gt;1\) から同じ議論が成立する。この割合の極限を自然密度という。無限個の解が存在しても、正整数全体に占める自然密度は0である。</p>
+<section class="answer"><h3>答え</h3><p>(1) \(\boxed{N(R)=\left\lfloor\log(R+\sqrt{R^2-1})/\log(3+2\sqrt2)\right\rfloor}\)。</p>
+<p>(2) \(\boxed{\lim_{R\to\infty}N(R)/\log R=1/\log(3+2\sqrt2)}\)。</p>
+<p>(3) 基本解 \((a,b)\) が存在する非平方正整数 \(D\) について、(1),(2) の \(3+2\sqrt2\) を \(a+b\sqrt D\) に置き換えた公式が成立する。</p>
+<p>(4) \(\boxed{\lim_{R\to\infty}N(R)/\lfloor R\rfloor=0}\)。一般の \(D\) でも同じ。</p>
+</section><p class="note">タイトル：ペル方程式の整数解の個数の漸近評価 ― 全解の一般項・二次不等式・床関数・はさみうちによる対数的増加と密度0の証明</p></details></article><nav class="chapter" aria-label="章の移動"><a href="index.html">目次</a><a href="a.html">A</a><a href="b.html">B</a><a href="c.html">C</a><a href="d.html">D</a><a href="e.html">E</a><strong aria-current="page">F</strong></nav></main><footer class="wrap"><a href="index.html">全36題の目次へ</a></footer><script>document.getElementById('openAll').addEventListener('click',()=>document.querySelectorAll('details').forEach(d=>d.open=true));document.getElementById('closeAll').addEventListener('click',()=>document.querySelectorAll('details').forEach(d=>d.open=false));</script></body></html>
