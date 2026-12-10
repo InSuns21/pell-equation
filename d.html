@@ -1,26 +1,139 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script><title>D — 無理数の有理近似・連分数 | ペル方程式</title></head><body><header><div class="wrap"><a href="index.html">ペル方程式の総合研究</a><p class="eyebrow">THEME D / 6題</p><h1>無理数の有理近似・連分数</h1><p>整数解の精密な近似、分母の最小性、連分数とニュートン法を扱う。</p></div></header><main class="wrap"><nav class="chapter" aria-label="章の移動"><a href="index.html">目次</a><a href="a.html">A</a><a href="b.html">B</a><a href="c.html">C</a><strong aria-current="page">D</strong><a href="e.html">E</a><a href="f.html">F</a></nav><div class="toc" aria-label="問題へのリンク"><a href="#D-1">D-1</a><a href="#D-2">D-2</a><a href="#D-3">D-3</a><a href="#D-4">D-4</a><a href="#D-5">D-5</a><a href="#D-6">D-6</a></div><p class="note">難易度：★★＝標準、★★★＝難関、★★★★＝最難関、★★★★★＝発展。</p><button type="button" id="openAll">すべて開く</button><button type="button" id="closeAll">すべて閉じる</button><article id="D-1"><h2>D-1　平方根2の近似と誤差評価</h2><div class="meta"><span class="stars" aria-label="難易度 3/5">★★★☆☆</span>　<a href="https://mathclinic314.com/category/theme-exercise/pell-equation/">1984年度 一橋大学の出題を参考にした再構成</a></div><section class="problem"><h3>問題</h3><p>\((1+\sqrt2)^n=p_n+q_n\sqrt2\)（\(n\ge1\)）とする。(1) 連立漸化式を求めよ。(2) \(p_n^2-2q_n^2=(-1)^n\) を示せ。(3) \(\left|p_n/q_n-\sqrt2\right|=1/[q_n(p_n+q_n\sqrt2)]\) を示せ。(4) 近似誤差が狭義単調減少することを示せ。</p></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)　連立漸化式</h4><p>乗算して係数を比較すると \(p_{n+1}=p_n+2q_n,\ q_{n+1}=p_n+q_n\)、初項は \(p_1=q_1=1\)。両数列は正の整数で狭義増加する。</p><p>\[\begin{aligned}(p_n+q_n\sqrt2)(1+\sqrt2)&amp;=(p_n+2q_n)+(p_n+q_n)\sqrt2.\end{aligned}\]
-係数比較から漸化式が得られる。初めの5組は \((1,1),(3,2),(7,5),(17,12),(41,29)\)。</p>
-<h4 class="step">(2)　共役の積</h4><p>共役との積より \[p_n^2-2q_n^2=((1+\sqrt2)(1-\sqrt2))^n=(-1)^n.\]</p>
-<h4 class="step">(3)　有理化</h4><p>有理化して \[\begin{aligned}\left|\frac{p_n}{q_n}-\sqrt2\right|&amp;=\frac{|p_n^2-2q_n^2|}{q_n(p_n+q_n\sqrt2)}\\&amp;=\frac1{q_n(p_n+q_n\sqrt2)}.\end{aligned}\]</p><p>有理化の出発点は
-\[\frac{p_n}{q_n}-\sqrt2=\frac{(p_n-q_n\sqrt2)(p_n+q_n\sqrt2)}{q_n(p_n+q_n\sqrt2)}.\]
-分子が \((-1)^n\)、分母は正なので絶対値と符号の情報が同時に得られる。</p>
-<h4 class="step">(4)　単調性と収束</h4><p>分母の二つの正の因子はともに狭義増加するため、誤差は狭義減少し0に収束する。また \(p_n/q_n-\sqrt2\) の符号は \((-1)^n\) なので偶数指数は上側、奇数指数は下側から近づく。</p><p>狭義減少だけでは極限が0とは限らない。\(q_{n+1}\ge q_n+1\) だから \(q_n\ge n\)。従って
-\[0&lt;\left|\frac{p_n}{q_n}-\sqrt2\right|&lt;\frac1{\sqrt2q_n^2}\le\frac1{\sqrt2 n^2}\longrightarrow0.\]</p><figure><svg viewBox="0 0 640 210" role="img" aria-label="√2の上下から近づく近似分数（数直線の縮尺は各段で一定）" xmlns="http://www.w3.org/2000/svg"><line x1="55" y1="65" x2="585" y2="65" class="axis"/><line x1="55" y1="155" x2="585" y2="155" class="axis"/><circle cx="55" cy="65" r="4.5" class="point"/><text x="55" y="48" text-anchor="middle">1</text><circle cx="478.9999999999999" cy="65" r="4.5" class="point"/><text x="478.9999999999999" y="48" text-anchor="middle">7/5</text><circle cx="494.06637611548086" cy="65" r="4.5" class="point"/><text x="494.06637611548086" y="105" text-anchor="middle">√2</text><circle cx="585" cy="65" r="4.5" class="point"/><text x="585" y="48" text-anchor="middle">3/2</text><circle cx="184.4540229884881" cy="155" r="4.5" class="point"/><text x="184.4540229884881" y="140" text-anchor="middle">41/29</text><circle cx="370.15671478369865" cy="155" r="4.5" class="point"/><text x="370.15671478369865" y="194" text-anchor="middle">√2</text><circle cx="402.02380952385545" cy="155" r="4.5" class="point"/><text x="402.02380952385545" y="140" text-anchor="middle">99/70</text></svg><figcaption>√2の上下から近づく近似分数（数直線の縮尺は各段で一定）</figcaption></figure><section class="answer"><h3>答え</h3><p>\[\boxed{\frac{p_n}{q_n}\to\sqrt2,\quad \left|\frac{p_n}{q_n}-\sqrt2\right|=\frac1{q_n(1+\sqrt2)^n}}\]</p></section><p class="note">タイトル：平方根2の近似と誤差評価 ― ペル方程式のテーマ別演習</p></details></article>
-<article id="D-2"><h2>D-2　近似分数の単調性</h2><div class="meta"><span class="stars" aria-label="難易度 3/5">★★★☆☆</span>　<a href="https://sukyojuku.com/mainichi-ex-030/">2013年度 芝浦工業大学後期 第2問を参考にした発展問題</a></div><section class="problem"><h3>問題</h3><p>D-1の数列について、(1) \(p_n,q_n\) の狭義増加を示せ。(2) \(|\sqrt2-p_n/q_n|&lt;1/(\sqrt2q_n^2)\) を示せ。(3) \(\lim_{n\to\infty}q_n^2|\sqrt2-p_n/q_n|\) を求めよ。(4) 誤差が \(10^{-8}\) 未満となる最小の \(n\) を求めよ。</p></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)　単調性</h4><p>\(p_{n+1}-p_n=2q_n&gt;0,\ q_{n+1}-q_n=p_n&gt;0\)。</p>
-<h4 class="step">(2)　誤差の上界</h4><p>D-1の誤差公式で \(p_n+q_n\sqrt2&gt;q_n\sqrt2\) を使う。</p><p>\[\begin{aligned}0&lt;\left|\sqrt2-\frac{p_n}{q_n}\right|&amp;=\frac1{q_n(p_n+q_n\sqrt2)}\\&amp;&lt;\frac1{q_n(q_n\sqrt2)}=\frac1{\sqrt2q_n^2}.\end{aligned}\]
-\(q_n\ge n\) より誤差が0へ収束することも従う。</p>
-<h4 class="step">(3)　規格化誤差の極限</h4><p>同じ公式より \[q_n^2|\sqrt2-p_n/q_n|=\frac1{p_n/q_n+\sqrt2}\longrightarrow\frac1{2\sqrt2}.\]</p>
-<h4 class="step">(4)　最小の指数</h4><p>誤差は単調減少するので境界の2項だけ比較すればよい。漸化式から \[(p_{11},q_{11})=(8119,5741),\quad(p_{12},q_{12})=(19601,13860).\] \(1&lt;\sqrt2&lt;3/2\) より \(5741(8119+5741\sqrt2)&lt;10^8\) かつ \(13860(19601+13860\sqrt2)&gt;10^8\)。従って11項目は \(10^{-8}\) より大きく、12項目は小さい。</p><p>\[\begin{array}{c|r|r}n&amp;p_n&amp;q_n\\\hline8&amp;577&amp;408\\9&amp;1393&amp;985\\10&amp;3363&amp;2378\\11&amp;8119&amp;5741\\12&amp;19601&amp;13860\end{array}\]
-境界で \(\sqrt2&lt;3/2,\sqrt2&gt;1\) を使うと
-\[\begin{aligned}5741(8119+5741\sqrt2)&amp;&lt;5741(8119+8611.5)\\&amp;&lt;5800\cdot16800=97440000&lt;10^8,\\13860(19601+13860\sqrt2)&amp;&gt;13860(19601+13860)\\&amp;&gt;13000\cdot33000&gt;10^8.\end{aligned}\]
-分母の大小と誤差の大小は逆になる。誤差の狭義単調減少より11以前はすべて不適、12以降は適する。</p><section class="answer"><h3>答え</h3><p>\[\boxed{\frac1{2\sqrt2},\qquad n_{\min}=12}\]</p></section><p class="note">タイトル：近似分数の単調性 ― ペル方程式のテーマ別演習</p></details></article>
-<article id="D-3"><h2>D-3　ファレイ数列との接続</h2><div class="meta"><span class="stars" aria-label="難易度 4/5">★★★★☆</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>\((1+\sqrt2)^n=p_n+q_n\sqrt2\)（\(n\ge1\)）とする。</p>
-<p>(1) \(p_nq_{n+1}-p_{n+1}q_n=(-1)^n\) を示せ。(2) 既約分数 \(a/b&lt;c/d\)（\(b,d&gt;0\)）が \(bc-ad=1\) を満たすとき、その間の既約分数 \(r/s\) は \(s\ge b+d\) を満たすことを示せ。(3) 隣接する近似分数の間の最小分母を求めよ。(4) 分母が \(q_{n+1}\) 以下の既約分数の中で隣接することを示せ。</p></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)　行列式</h4><p>D-1の漸化式より \[\begin{aligned}p_nq_{n+1}-p_{n+1}q_n&amp;=p_n(p_n+q_n)-(p_n+2q_n)q_n\\&amp;=p_n^2-2q_n^2=(-1)^n.\end{aligned}\]</p>
-<h4 class="step">(2)　分母の下限</h4><p>\(a/b&lt;r/s&lt;c/d\) より \(br-as,\ cs-dr\) は正整数。仮定から \[s=(bc-ad)s=d(br-as)+b(cs-dr)\ge d+b.\] 一方、媒介分数 \((a+c)/(b+d)\) は両者の間にある。共通の約数は \(b(a+c)-a(b+d)=1\) を割るため既約である。ゆえに下限は達成される。</p><p>媒介分数が間に入ることも確認する。
-\[\begin{aligned}\frac{a+c}{b+d}-\frac ab&amp;=\frac{bc-ad}{b(b+d)}=\frac1{b(b+d)}&gt;0,\\\frac cd-\frac{a+c}{b+d}&amp;=\frac{bc-ad}{d(b+d)}=\frac1{d(b+d)}&gt;0.\end{aligned}\]
-また \(s=b+d\) なら \(br-as=cs-dr=1\) が必要。\(br-a(b+d)=1=bc-ad\) より \(r=a+c\)。最小分母の分数は一意である。</p>
-<h4 class="step">(3)　最小分母</h4><p>各 \(p_n,q_n\) はノルムが \(\pm1\) なので互いに素。(1)より小さい方を左に並べると (2) を適用できる。最小分母は \(q_n+q_{n+1}\)。</p><p>例えば \(7/5&lt;17/12\) では \(5\cdot17-7\cdot12=1\)。間の最小分母は \(5+12=17\)、実際に \(24/17\) が間に入る。</p>
-<h4 class="step">(4)　ファレイ数列</h4><p>これは \(q_{n+1}\) より大きいので、その分母上限を満たす分数は間に存在しない。通常のファレイ数列は区間 \([0,1]\) に定義されるため、これらの近似分数から1を引けばファレイ数列での隣接性になる。</p><p>通常のファレイ数列 \(F_N\) は区間 \([0,1]\) の分母 \(N\) 以下の既約分数を昇順に並べた列である。漸化式より \(p_n\ge q_n&gt;0\)、かつ \(2p_{n+1}\le3q_{n+1}\iff q_n\le p_n\) なので \(1\le p_n/q_n\le3/2\)。1を引いても既約性・分母・順序は変わらないため、移動した二つの近似分数は \(F_{q_{n+1}}\) の隣接項になる。</p><figure><svg viewBox="0 0 640 155" role="img" aria-label="分母を足した媒介分数が隣接分数の間に入る" xmlns="http://www.w3.org/2000/svg"><line x1="100" y1="90" x2="540" y2="90" class="axis"/><circle cx="100" cy="90" r="4.5" class="point"/><text x="100" y="70" text-anchor="middle">a/b</text><circle cx="320" cy="90" r="4.5" class="point"/><text x="320" y="70" text-anchor="middle">(a+c)/(b+d)</text><circle cx="540" cy="90" r="4.5" class="point"/><text x="540" y="70" text-anchor="middle">c/d</text><text x="320" y="135" text-anchor="middle">分母の最小値 b+d</text></svg><figcaption>分母を足した媒介分数が隣接分数の間に入る</figcaption></figure><section class="answer"><h3>答え</h3><p>\[\boxed{s_{\min}=q_n+q_{n+1},\qquad \frac{p_n+p_{n+1}}{q_n+q_{n+1}}\text{ で達成}}\]</p></section><p class="note">タイトル：ファレイ数列との接続 ― ペル方程式のテーマ別演習</p></details></article>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script><title>D — 無理数の有理近似・連分数 | ペル方程式</title></head><body><header><div class="wrap"><a href="index.html">ペル方程式の総合研究</a><p class="eyebrow">THEME D / 6題</p><h1>無理数の有理近似・連分数</h1><p>整数解の精密な近似、分母の最小性、連分数とニュートン法を扱う。</p></div></header><main class="wrap"><nav class="chapter" aria-label="章の移動"><a href="index.html">目次</a><a href="a.html">A</a><a href="b.html">B</a><a href="c.html">C</a><strong aria-current="page">D</strong><a href="e.html">E</a><a href="f.html">F</a></nav><div class="toc" aria-label="問題へのリンク"><a href="#D-1">D-1</a><a href="#D-2">D-2</a><a href="#D-3">D-3</a><a href="#D-4">D-4</a><a href="#D-5">D-5</a><a href="#D-6">D-6</a></div><p class="note">難易度：★★＝標準、★★★＝難関、★★★★＝最難関、★★★★★＝発展。</p><button type="button" id="openAll">すべて開く</button><button type="button" id="closeAll">すべて閉じる</button><article id="D-1"><h2>D-1　平方根2の近似と誤差評価</h2><div class="meta"><span class="stars" aria-label="難易度 3/5">★★★☆☆</span>　<a href="https://mathclinic314.com/category/theme-exercise/pell-equation/">1984年度 一橋大学の出題を参考にした再構成</a></div><p class="note">参考元の<a href="https://mathclinic314.com/%E3%83%9A%E3%83%AB%E6%96%B9%E7%A8%8B%E5%BC%8F%E3%80%80%E7%AC%AC%EF%BC%94%E8%AC%9B%E3%80%90%E3%83%9A%E3%83%AB%E6%96%B9%E7%A8%8B%E5%BC%8F%E3%81%AE%E8%A7%A3%E3%81%A8%E8%BF%91%E4%BC%BC%E3%80%91%E3%80%9019/">公開解説</a>では漸化式・平方差・近似精度の改善を扱う。本教材は誤差の厳密式を独立した小問とし、収束まで補足した再構成。大学公式原本未照合。</p><section class="problem"><h3>問題</h3><p>\((1+\sqrt2)^n=p_n+q_n\sqrt2\)（\(n\) は正整数、\(p_n,q_n\) は整数）とする。</p>
+<p>(1) 連立漸化式を求めよ。</p>
+<p>(2) \(p_n^2-2q_n^2=(-1)^n\) を示せ。</p>
+<p>(3) \(\left|p_n/q_n-\sqrt2\right|=1/[q_n(p_n+q_n\sqrt2)]\) を示せ。</p>
+<p>(4) 近似誤差が狭義単調減少することを示せ。</p></section><details class="solution" open><summary>解答・解説</summary>
+<p>解法の方針：有理数 \(p_n/q_n\) が \(\sqrt2\) に近いかどうかを調べるには、差の絶対値を小さくしたい。平方差 \(p_n^2-2q_n^2\) が常に \(\pm1\) であれば、有理化によって分子を1に固定でき、分母の増加だけで誤差を制御できる。</p>
+<h4 class="step">(1) 整数係数の存在・一意性と漸化式</h4>
+<p>まず係数比較の根拠を確認する。\(\sqrt2\) が有理数だと仮定して既約分数 \(r/s\) と書くと、\(r^2=2s^2\) から \(r\) は偶数。\(r=2t\) を代入して \(s^2=2t^2\) を得るので \(s\) も偶数となり矛盾する。従って \(\sqrt2\) は無理数である。もし整数 \(a,b,c,d\) に対し \(a+b\sqrt2=c+d\sqrt2\) なら、\(a-c=(d-b)\sqrt2\) より \(b=d,\ a=c\) でなければならない。</p>
+<p>初項は \((p_1,q_1)=(1,1)\)。ある正整数 \(n\) で両係数が正整数として存在すると仮定し、次の累乗を計算する。</p>
+<p>\[\begin{aligned}(1+\sqrt2)^{n+1}&amp;=(p_n+q_n\sqrt2)(1+\sqrt2)\\&amp;=p_n+2q_n+(p_n+q_n)\sqrt2.\end{aligned}\]</p>
+<p>右辺の二つの係数は正整数であるから、帰納法で全ての正整数 \(n\) に対し係数が存在する。表示の一意性から</p>
+<p>\[\boxed{\begin{cases}p_{n+1}=p_n+2q_n,\\q_{n+1}=p_n+q_n\end{cases}\quad(n\ge1).}\]</p>
+<p>初期値から順に計算すると</p>
+<p>\[\begin{aligned}(p_2,q_2)&amp;=(1+2,1+1)=(3,2),\\(p_3,q_3)&amp;=(3+4,3+2)=(7,5),\\(p_4,q_4)&amp;=(7+10,7+5)=(17,12),\\(p_5,q_5)&amp;=(17+24,17+12)=(41,29),\\(p_6,q_6)&amp;=(41+58,41+29)=(99,70).\end{aligned}\]</p>
+<h4 class="step">(2) 共役を利用して平方差を求める</h4>
+<p><a href="a.html#A-1">A-1 (3)</a> では、平方根の符号を反転した共役について、積の共役が共役の積になることを示した。本問でも同じ展開が成立する。具体的には、元の累乗の式の共役は</p><p>\[(1-\sqrt2)^n=p_n-q_n\sqrt2.\]</p>
+<p>例えば乗算の共役は \((p_n-q_n\sqrt2)(1-\sqrt2)=(p_n+2q_n)-(p_n+q_n)\sqrt2\) となるので、初項から帰納法でも確認できる。元の式と共役の式を掛けると</p>
+<p>\[\begin{aligned}p_n^2-2q_n^2&amp;=(p_n+q_n\sqrt2)(p_n-q_n\sqrt2)\\&amp;=(1+\sqrt2)^n(1-\sqrt2)^n\\&amp;=\{(1+\sqrt2)(1-\sqrt2)\}^n\\&amp;=(1-2)^n=(-1)^n.\end{aligned}\]</p>
+<p>右辺は偶数指数で1、奇数指数で−1になる。従って全ての係数の組が正または負のペル方程式の解となる。また正の公約数 \(g\) が \(p_n,q_n\) を割るなら \(g^2\) は平方差 \(\pm1\) を割るため \(g=1\)。よって近似分数は全て既約である。</p>
+<h4 class="step">(3) 有理化によって誤差の厳密式を得る</h4>
+<p>\(q_n&gt;0\) を確認済みなので分数は定義される。差の符号も知りたいので、最初は絶対値を付けずに計算する。分子に \(p_n+q_n\sqrt2\) を掛ければ (2) の平方差を作れる。</p>
+<p>\[\begin{aligned}\frac{p_n}{q_n}-\sqrt2&amp;=\frac{p_n-q_n\sqrt2}{q_n}\\&amp;=\frac{(p_n-q_n\sqrt2)(p_n+q_n\sqrt2)}{q_n(p_n+q_n\sqrt2)}\\&amp;=\frac{p_n^2-2q_n^2}{q_n(p_n+q_n\sqrt2)}\\&amp;=\frac{(-1)^n}{q_n(p_n+q_n\sqrt2)}.\end{aligned}\]</p>
+<p>分母は正なので差の符号は \((-1)^n\) である。従って奇数項は \(\sqrt2\) より小さく、偶数項は大きい。絶対誤差を \(e_n=|p_n/q_n-\sqrt2|\) とおけば</p>
+<p>\[\boxed{e_n=\frac1{q_n(p_n+q_n\sqrt2)}=\frac1{q_n(1+\sqrt2)^n}.}\]</p>
+<p>この式は丸めた小数値ではなく、誤差そのものを正確に表している。例えば \(n=2\) なら \(3/2-\sqrt2=1/\{2(3+2\sqrt2)\}\) である。</p>
+<h4 class="step">(4) 狭義単調減少と極限0を別々に証明する</h4>
+<p>(1) の漸化式と正整数性から</p>
+<p>\[\begin{aligned}p_{n+1}-p_n&amp;=2q_n&gt;0,\\q_{n+1}-q_n&amp;=p_n&gt;0.\end{aligned}\]</p>
+<p>従って \(q_{n+1}&gt;q_n&gt;0\) である。また \(1+\sqrt2&gt;1\) なので \((1+\sqrt2)^{n+1}&gt;(1+\sqrt2)^n&gt;0\)。二つの正の因子がともに増加するため</p>
+<p>\[q_{n+1}(1+\sqrt2)^{n+1}&gt;q_n(1+\sqrt2)^n&gt;0.\]</p>
+<p>正数の逆数では不等号が逆になるので \(0&lt;e_{n+1}&lt;e_n\)。これで誤差は狭義単調減少することが証明できた。減少性だけでは極限が0とは限らないので、さらに収束を示す。\(q_1=1,\ q_{n+1}=q_n+p_n\ge q_n+1\) だから帰納法で \(q_n\ge n\)。また \(p_n&gt;0\) より</p>
+<p>\[\begin{aligned}0&lt;e_n&amp;=\frac1{q_n(p_n+q_n\sqrt2)}\\&amp;&lt;\frac1{\sqrt2 q_n^2}\le\frac1{\sqrt2 n^2}.\end{aligned}\]</p>
+<p>右端は0に収束する。はさみうちの原理から \(e_n\to0\)、すなわち \(p_n/q_n\to\sqrt2\) である。符号付きの差は奇数項で \(-e_n\)、偶数項で \(e_n\) となるから、奇数番目だけを取り出した数列は狭義増加、偶数番目だけを取り出した数列は狭義減少する。全体の近似分数は単調ではない。</p>
+<p>\[\frac{p_{2k-1}}{q_{2k-1}}&lt;\frac{p_{2k+1}}{q_{2k+1}}&lt;\sqrt2&lt;\frac{p_{2k+2}}{q_{2k+2}}&lt;\frac{p_{2k}}{q_{2k}}\quad(k\ge1).\]</p>
+<figure><svg viewBox="0 0 600 285" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="近似分数の数直線。上は1から1.5、下は1.413から1.415の拡大。奇数項は平方根2の左、偶数項は右。"><text x="300" y="20" text-anchor="middle">全体：1 ～ 1.5</text><path d="M45 80H555" class="axis"/><circle cx="60.0000" cy="80" r="4" fill="#145a78"/><path d="M60.0000 75V66" stroke="#145a78" fill="none"/><text x="60.0000" y="62" text-anchor="middle">1/1</text><circle cx="444.0000" cy="80" r="4" fill="#145a78"/><path d="M444.0000 75V66" stroke="#145a78" fill="none"/><text x="444.0000" y="62" text-anchor="middle">7/5</text><circle cx="457.6450" cy="80" r="4" fill="#333"/><path d="M457.6450 85V102" stroke="#333" fill="none"/><text x="457.6450" y="114" text-anchor="middle">√2</text><circle cx="540.0000" cy="80" r="4" fill="#ba6c20"/><path d="M540.0000 75V66" stroke="#ba6c20" fill="none"/><text x="540.0000" y="62" text-anchor="middle">3/2</text><text x="300" y="147" text-anchor="middle">拡大：1.413 ～ 1.415</text><path d="M45 211H555" class="axis"/><circle cx="250.3448" cy="211" r="4" fill="#145a78"/><path d="M250.3448 206V197" stroke="#145a78" fill="none"/><text x="250.3448" y="193" text-anchor="middle">41/29</text><circle cx="351.2550" cy="211" r="4" fill="#333"/><path d="M351.2550 216V233" stroke="#333" fill="none"/><text x="351.2550" y="245" text-anchor="middle">√2</text><circle cx="368.5714" cy="211" r="4" fill="#ba6c20"/><path d="M368.5714 206V197" stroke="#ba6c20" fill="none"/><text x="368.5714" y="193" text-anchor="middle">99/70</text><text x="60" y="264" text-anchor="middle">1.413</text><text x="540" y="264" text-anchor="middle">1.415</text><path d="M60 207v8 M540 207v8" class="axis"/></svg><figcaption>奇数項（青）は下側、偶数項（橙）は上側。各段で実際の分数値に比例して配置している。上下の段で縮尺は異なる。</figcaption></figure><p>\[\begin{array}{c|c|r}n&amp;p_n/q_n&amp;e_n\text{（概数）}\\\hline1&amp;1/1&amp;4.1421\times10^{-1}\\2&amp;3/2&amp;8.5786\times10^{-2}\\3&amp;7/5&amp;1.4214\times10^{-2}\\4&amp;17/12&amp;2.4531\times10^{-3}\\5&amp;41/29&amp;4.2046\times10^{-4}\\6&amp;99/70&amp;7.2152\times10^{-5}\end{array}\]</p>
+<p>近似値は左右を交互に移動しているが、誤差は毎回減っている。次問では誤差を分母の大きさに応じて規格化し、その極限と必要な精度を調べる。</p>
+<section class="answer"><h3>答え</h3><p>(1) \(p_1=q_1=1,\ p_{n+1}=p_n+2q_n,\ q_{n+1}=p_n+q_n\)。</p>
+<p>(2) \(\boxed{p_n^2-2q_n^2=(-1)^n}\)。</p>
+<p>(3) \[\boxed{e_n=\left|\frac{p_n}{q_n}-\sqrt2\right|=\frac1{q_n(1+\sqrt2)^n}}\]</p>
+<p>(4) \(0&lt;e_{n+1}&lt;e_n,\ e_n\to0\)。奇数項は下側、偶数項は上側から \(\sqrt2\) に収束する。</p>
+</section><p class="note">タイトル：平方根2の有理近似 ― 共役の積・誤差の有理化・単調減少とはさみうちによる収束（1984年度一橋大学を参考に再構成）</p></details></article>
+<article id="D-2"><h2>D-2　近似分数の単調性</h2><div class="meta"><span class="stars" aria-label="難易度 3/5">★★★☆☆</span>　<a href="https://sukyojuku.com/mainichi-ex-030/">2013年度 芝浦工業大学後期 第2問を参考にした発展問題</a></div><p class="note">既存参考リンクは本文取得不可（検索結果の概要は確認）。<a href="https://science-log.com/ホームページ/数学topページ/雑題ログ/雑題ログ：ペル型数列の問題/">別の公開問題文</a>で2013年度芝浦工業大学後期第2問を照合。元題の漸化式・平方差はD-1で扱い、本問は増加性・誤差上界に規格化極限と閾値判定を加えた発展問題。大学公式原本未照合。</p><section class="problem"><h3>問題</h3><p>D-1の数列について、次の問いに答えよ。</p>
+<p>(1) \(p_n,q_n\) の狭義増加を示せ。</p>
+<p>(2) \(|\sqrt2-p_n/q_n|&lt;1/(\sqrt2q_n^2)\) を示せ。</p>
+<p>(3) \(\lim_{n\to\infty}q_n^2|\sqrt2-p_n/q_n|\) を求めよ。</p>
+<p>(4) 誤差が \(10^{-8}\) 未満となる最小の \(n\) を求めよ。</p></section><details class="solution" open><summary>解答・解説</summary>
+<p>解法の方針：D-1の厳密な誤差公式を、分母の大きさと比較できる形に変形する。さらに誤差が指定された閾値より小さいかどうかは、正数である分母の逆数を比較することで、小数近似に頼らず判定できる。</p>
+<h4 class="step">(1) 分子・分母の狭義増加</h4>
+<p><a href="#D-1">D-1 (1)</a> で正整数 n に対し pₙ,qₙ が正整数であることと、次の連立漸化式を示した。</p><p>\[p_1=q_1=1,\qquad\begin{cases}p_{n+1}=p_n+2q_n,\\q_{n+1}=p_n+q_n.\end{cases}\]</p>
+<p>両数列の隣接項の差を取ると</p>
+<p>\[\begin{aligned}p_{n+1}-p_n&amp;=2q_n\ge2&gt;0,\\q_{n+1}-q_n&amp;=p_n\ge1&gt;0.\end{aligned}\]</p>
+<p>従って両数列は狭義増加する。また \(p_{n+1}\ge p_n+2,\ q_{n+1}\ge q_n+1\) だから初項から帰納的に</p>
+<p>\[p_n\ge2n-1,\qquad q_n\ge n.\]</p>
+<p>従って \(p_n,q_n\) はともに正の無限大へ発散する。これは狭義増加だけからではなく、毎回少なくとも一定の量だけ増えることから従う。</p>
+<h4 class="step">(2) 分母の平方を用いた誤差の上界</h4>
+<p><a href="#D-1">D-1 (3)</a> では、ノルムが ±1 であることから次の誤差公式を得た。ここでも eₙ を近似分数の絶対誤差とする。</p><p>\[e_n=\left|\sqrt2-\frac{p_n}{q_n}\right|=\frac1{q_n(p_n+q_n\sqrt2)}.\]</p>
+<p>\(p_n,q_n\) は正整数なので \(p_n+q_n\sqrt2&gt;q_n\sqrt2&gt;0\)。両辺を \(q_n&gt;0\) 倍して逆数を取ると</p>
+<p>\[\begin{aligned}q_n(p_n+q_n\sqrt2)&amp;&gt;\sqrt2 q_n^2,\\0&lt;e_n&amp;&lt;\frac1{\sqrt2 q_n^2}.\end{aligned}\]</p>
+<p>これが求める厳密な上界である。さらに (1) の \(q_n\ge n\) より \(0&lt;e_n&lt;1/(\sqrt2 n^2)\)。はさみうちの原理で \(e_n\to0\) となるので \(p_n/q_n\to\sqrt2\) である。</p>
+<h4 class="step">(3) 規格化した誤差の極限</h4>
+<p>(2) は誤差が分母の平方の逆数以下になるという評価である。実際にどの程度の大きさなのかを測るには、誤差に \(q_n^2\) を掛けて比較するとよい。この量をここでは規格化誤差と呼ぶ。</p>
+<p>\[\begin{aligned}q_n^2 e_n&amp;=\frac{q_n^2}{q_n(p_n+q_n\sqrt2)}\\&amp;=\frac{q_n}{p_n+q_n\sqrt2}\\&amp;=\frac1{p_n/q_n+\sqrt2}.\end{aligned}\]</p>
+<p>最後の分母は (2) の収束結果から \(\sqrt2+\sqrt2=2\sqrt2&gt;0\) に収束する。極限が0でないので逆数の極限法則を適用できる。従って</p>
+<p>\[\boxed{\lim_{n\to\infty}q_n^2\left|\sqrt2-\frac{p_n}{q_n}\right|=\frac1{2\sqrt2}.}\]</p>
+<p>同値な書き方をすると、\(e_n/(1/(2\sqrt2 q_n^2))\to1\) である。分母が大きくなると誤差はおよそ \(1/(2\sqrt2 q_n^2)\) となるが、この近似式だけで有限の指数における厳密な閾値を判定してはいけない。</p>
+<h4 class="step">(4) 誤差が10の−8乗未満となる最小指数</h4>
+<p>厳密式の分母を \(L_n=q_n(p_n+q_n\sqrt2)\) と置く。\(L_n&gt;0\) より</p>
+<p>\[e_n&lt;10^{-8}\ \Longleftrightarrow\ \frac1{L_n}&lt;\frac1{10^8}\ \Longleftrightarrow\ L_n&gt;10^8.\]</p>
+<p>D-1 (4) で \(e_n\) が狭義単調減少することを証明済みだから、初めてこの条件を満たす指数を挟む2項だけで最小性を確定できる。まず漸化式により係数を計算する。</p>
+<p>\[\begin{array}{c|r|r}n&amp;p_n&amp;q_n\\\hline1&amp;1&amp;1\\2&amp;3&amp;2\\3&amp;7&amp;5\\4&amp;17&amp;12\\5&amp;41&amp;29\\6&amp;99&amp;70\\7&amp;239&amp;169\\8&amp;577&amp;408\\9&amp;1393&amp;985\\10&amp;3363&amp;2378\\11&amp;8119&amp;5741\\12&amp;19601&amp;13860\end{array}\]</p>
+<p>境界の計算を展開すると</p>
+<p>\[\begin{aligned}p_{11}&amp;=3363+2\cdot2378=8119,\\q_{11}&amp;=3363+2378=5741,\\p_{12}&amp;=8119+2\cdot5741=19601,\\q_{12}&amp;=8119+5741=13860.\end{aligned}\]</p>
+<p>\(\sqrt2\) の正確な小数展開は不要である。\(1^2&lt;2&lt;(3/2)^2\) から \(1&lt;\sqrt2&lt;3/2\) が成立する。第11項では上界を用いて</p>
+<p>\[\begin{aligned}L_{11}&amp;=5741(8119+5741\sqrt2)\\&amp;&lt;5741\left(8119+\frac32\cdot5741\right)\\&amp;=\frac{5741(16238+17223)}2\\&amp;=\frac{192099601}{2}\\&amp;&lt;100000000=10^8.\end{aligned}\]</p>
+<p>従って \(e_{11}&gt;10^{-8}\)。第12項では下界を使って</p>
+<p>\[\begin{aligned}L_{12}&amp;=13860(19601+13860\sqrt2)\\&amp;&gt;13860(19601+13860)\\&amp;=13860\cdot33461\\&amp;=463769460&gt;10^8.\end{aligned}\]</p>
+<p>従って \(e_{12}&lt;10^{-8}\)。狭義単調減少より \(1\le n\le11\) では \(e_n\ge e_{11}&gt;10^{-8}\) で全て不適、\(n\ge12\) では \(e_n\le e_{12}&lt;10^{-8}\) で全て適する。以上で最小の指数は12であることが厳密に示された。</p>
+<figure><svg viewBox="0 0 580 264" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="絶対誤差の対数グラフ。第11項は10のマイナス8乗より大きく、第12項は小さい。"><path d="M48 30H532" stroke="#9ca3af" stroke-dasharray="2 5"/><text x="41" y="34" text-anchor="end">10⁰</text><path d="M48 68H532" stroke="#9ca3af" stroke-dasharray="2 5"/><text x="41" y="72" text-anchor="end">10⁻²</text><path d="M48 106H532" stroke="#9ca3af" stroke-dasharray="2 5"/><text x="41" y="110" text-anchor="end">10⁻⁴</text><path d="M48 144H532" stroke="#9ca3af" stroke-dasharray="2 5"/><text x="41" y="148" text-anchor="end">10⁻⁶</text><path d="M48 182H532" stroke="#ba6c20" stroke-dasharray="5 3"/><text x="41" y="186" text-anchor="end">10⁻⁸</text><path d="M48 220H532" stroke="#9ca3af" stroke-dasharray="2 5"/><text x="41" y="224" text-anchor="end">10⁻¹⁰</text><path d="M48 25V220H545" class="axis"/><polyline points="48,37.273 92,50.265 136,65.099 180,79.595 224,94.149 268,108.693 312,123.239 356,137.784 400,152.330 444,166.875 488,181.421 532,195.966" fill="none" stroke="#145a78" stroke-width="1.8"/><circle cx="48" cy="37.273" r="4" fill="#145a78"/><text x="48" y="239" text-anchor="middle">1</text><circle cx="92" cy="50.265" r="4" fill="#145a78"/><text x="92" y="239" text-anchor="middle">2</text><circle cx="136" cy="65.099" r="4" fill="#145a78"/><text x="136" y="239" text-anchor="middle">3</text><circle cx="180" cy="79.595" r="4" fill="#145a78"/><text x="180" y="239" text-anchor="middle">4</text><circle cx="224" cy="94.149" r="4" fill="#145a78"/><text x="224" y="239" text-anchor="middle">5</text><circle cx="268" cy="108.693" r="4" fill="#145a78"/><text x="268" y="239" text-anchor="middle">6</text><circle cx="312" cy="123.239" r="4" fill="#145a78"/><text x="312" y="239" text-anchor="middle">7</text><circle cx="356" cy="137.784" r="4" fill="#145a78"/><text x="356" y="239" text-anchor="middle">8</text><circle cx="400" cy="152.330" r="4" fill="#145a78"/><text x="400" y="239" text-anchor="middle">9</text><circle cx="444" cy="166.875" r="4" fill="#145a78"/><text x="444" y="239" text-anchor="middle">10</text><circle cx="488" cy="181.421" r="4" fill="#145a78"/><text x="488" y="239" text-anchor="middle">11</text><circle cx="532" cy="195.966" r="4" fill="#145a78"/><text x="532" y="239" text-anchor="middle">12</text><text x="550" y="239">n</text><text x="52" y="17">絶対誤差（対数目盛）</text><text x="326" y="176" fill="#ba6c20">閾値 10⁻⁸</text></svg><figcaption>誤差の厳密式から計算した対数グラフ。第11項と第12項で閾値をまたぐ。線は離散的な点を結んだ補助線。</figcaption></figure><p>参考として \(e_{11}\approx1.0727\times10^{-8},\ e_{12}\approx1.8405\times10^{-9}\)。上の整数による不等式が判定の根拠であり、これらの概数は検算用である。</p>
+<section class="answer"><h3>答え</h3><p>(1) \(p_{n+1}&gt;p_n,\ q_{n+1}&gt;q_n\)（両者とも無限大に発散）。</p>
+<p>(2) \(\boxed{e_n&lt;1/(\sqrt2 q_n^2)}\)。</p>
+<p>(3) \(\boxed{1/(2\sqrt2)}\)。</p>
+<p>(4) \(\boxed{n_{\min}=12}\)（近似分数は \(19601/13860\)）。</p>
+</section><p class="note">タイトル：平方根2の近似精度 ― 分母の増加・規格化誤差の極限・整数不等式による閾値判定（2013年度芝浦工業大学後期第2問を参考に発展）</p></details></article>
+<article id="D-3"><h2>D-3　ファレイ数列との接続</h2><div class="meta"><span class="stars" aria-label="難易度 4/5">★★★★☆</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>\((1+\sqrt2)^n=p_n+q_n\sqrt2\)（\(n\) は正整数、\(p_n,q_n\) は整数）とする。</p>
+<p>(1) \(p_nq_{n+1}-p_{n+1}q_n=(-1)^n\) を示せ。</p>
+<p>(2) 既約分数 \(a/b&lt;c/d\)（\(b,d&gt;0\)）が \(bc-ad=1\) を満たすとき、その間の既約分数 \(r/s\)（\(s&gt;0\)）は \(s\ge b+d\) を満たすことを示せ。</p>
+<p>(3) 隣接する近似分数の間の最小分母を求めよ。</p>
+<p>(4) 分母が \(q_{n+1}\) 以下の既約分数の中で隣接することを示せ。</p></section><details class="solution" open><summary>解答・解説</summary>
+<p>解法の方針：隣接する近似分数の交差積の差が \(\pm1\) になることを使う。この小さな整数の差が、間に入る分数の分母に強い制約を与える。分数の和ではなく分子同士・分母同士を足す「媒介分数」を作り、最小分母が実際に達成されることまで示す。</p>
+<h4 class="step">(1) 隣接項の交差積を計算する</h4>
+<p><a href="#D-1">D-1 (1), (2)</a> で得た漸化式とノルムの式を用いる。<a href="a.html#A-5">A-5 (2)</a> の交差積の恒等式と同様、隣接項を漸化式で消去する。</p><p>\[\begin{aligned}p_nq_{n+1}-p_{n+1}q_n&amp;=p_n(p_n+q_n)-(p_n+2q_n)q_n\\&amp;=p_n^2+p_nq_n-p_nq_n-2q_n^2\\&amp;=p_n^2-2q_n^2\\&amp;=(-1)^n.\end{aligned}\]</p>
+<p>従って交差積の差の絶対値は1である。この式は、二つの整数ベクトル \((p_n,q_n),(p_{n+1},q_{n+1})\) の行列式に等しい（<a href="a.html#A-5">A-5 (2)</a> の交差積と同じ形）。</p><p>両分母は正なので</p>
+<p>\[\frac{p_n}{q_n}-\frac{p_{n+1}}{q_{n+1}}=\frac{(-1)^n}{q_nq_{n+1}}.\]</p>
+<p>奇数 \(n\) では第 \(n\) 項が左、偶数 \(n\) では第 \(n+1\) 項が左になる。どちらの場合にも、小さい方を \(a/b\)、大きい方を \(c/d\) とすれば \(bc-ad=1\) が成立する。</p>
+<h4 class="step">(2) 間に入る分数の分母の下限</h4>
+<p>ここで既約分数とは、分子と正の分母が1以外の正の公約数を持たない分数である。分母 \(b,d,s\) を正整数とし、整数の分子を持つ分数について</p>
+<p>\[\frac ab&lt;\frac rs&lt;\frac cd,\qquad bc-ad=1\]</p>
+<p>を仮定する。最初の不等式を \(bs&gt;0\) 倍し、次の不等式を \(ds&gt;0\) 倍すると</p>
+<p>\[\begin{aligned}as&amp;&lt;br,\\dr&amp;&lt;cs.\end{aligned}\]</p>
+<p>従って \(U=br-as,\ V=cs-dr\) は正整数なので \(U,V\ge1\)。この二つの式を利用して \(r\) を消去し、分母 \(s\) を取り出す。</p>
+<p>\[\begin{aligned}dU+bV&amp;=d(br-as)+b(cs-dr)\\&amp;=bdr-ads+bcs-bdr\\&amp;=(bc-ad)s=s.\end{aligned}\]</p>
+<p>\(b,d&gt;0\) だから</p>
+<p>\[\boxed{s=dU+bV\ge d+b.}\]</p>
+<p>この下限は分数が既約であるかどうかにかかわらず成立する。次に既約分数として下限を達成するものを作る。</p>
+<h4 class="step">媒介分数の存在・既約性・唯一性</h4>
+<p>二つの分数に対し分子と分母をそれぞれ足した \((a+c)/(b+d)\) を媒介分数（メディアント）という。通常の分数の加法とは異なる。これが二つの分数の間にあることを差の計算で確認する。</p>
+<p>\[\begin{aligned}\frac{a+c}{b+d}-\frac ab&amp;=\frac{b(a+c)-a(b+d)}{b(b+d)}\\&amp;=\frac{bc-ad}{b(b+d)}=\frac1{b(b+d)}&gt;0,\\\frac cd-\frac{a+c}{b+d}&amp;=\frac{c(b+d)-d(a+c)}{d(b+d)}\\&amp;=\frac{bc-ad}{d(b+d)}=\frac1{d(b+d)}&gt;0.\end{aligned}\]</p>
+<p>さらに \(g\) を \(a+c,b+d\) の任意の正の公約数とすると、整数の一次結合 \(b(a+c)-a(b+d)=bc-ad=1\) も \(g\) の倍数である。従って \(g=1\) であり媒介分数は既約。その分母は実際に \(b+d\) なので下限が達成される。</p>
+<p>唯一性も確認する。\(s=b+d\) なら \(d(U-1)+b(V-1)=0\)。両項は非負、係数は正なので \(U=V=1\)。従って</p>
+<p>\[\begin{aligned}br-a(b+d)&amp;=1=bc-ad,\\br-ab-ad&amp;=bc-ad,\\br&amp;=b(a+c),\\r&amp;=a+c.\end{aligned}\]</p>
+<p>よって最小分母を持つ分数は媒介分数に限る。上で計算した左右の距離の比は</p>
+<p>\[\left(\frac{a+c}{b+d}-\frac ab\right):\left(\frac cd-\frac{a+c}{b+d}\right)=d:b.\]</p>
+<p>従って媒介分数は一般には中点ではない。分母が大きい側の分数に近くなる。</p>
+<h4 class="step">(3) 近似分数の間の最小分母</h4>
+<p>D-1 (2) で、\(p_n^2-2q_n^2=\pm1\) から \(p_n,q_n\) の公約数が1だけであることを示した。従って両近似分数は既約で、分母は正である。(1) に従い左側と右側を正しく並べれば (2) の仮定 \(bc-ad=1\) を満たす。従って</p>
+<p>\[\boxed{s_{\min}=q_n+q_{n+1},\qquad \frac{p_n+p_{n+1}}{q_n+q_{n+1}}\text{ で達成}.}\]</p>
+<p>具体例として \(n=3\) を取る。左は \(7/5\)、右は \(17/12\) であり \(5\cdot17-7\cdot12=85-84=1\)。媒介分数は \(24/17\) である。</p>
+<p>\[\begin{aligned}\frac{24}{17}-\frac75&amp;=\frac1{85},\\\frac{17}{12}-\frac{24}{17}&amp;=\frac1{204}.\end{aligned}\]</p>
+<figure><svg viewBox="0 0 600 175" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="7/5と17/12の間の媒介分数24/17。左右の距離の比は12対5。"><path d="M48 83H550" class="axis"/><path d="M65 75V91 M535 75V91" class="axis"/><circle cx="65" cy="83" r="5" class="point"/><circle cx="396.7647058823529" cy="83" r="5" fill="#ba6c20"/><circle cx="535" cy="83" r="5" class="point"/><text x="65" y="61" text-anchor="middle">7/5</text><text x="396.7647058823529" y="61" text-anchor="middle">24/17</text><text x="535" y="61" text-anchor="middle">17/12</text><path d="M65 107v7H396.7647058823529v-7 M396.7647058823529 107v7H535v-7" class="axis"/><text x="230.88235294117646" y="135" text-anchor="middle">1/85</text><text x="465.88235294117646" y="135" text-anchor="middle">1/204</text><text x="300" y="160" text-anchor="middle">距離の比 12 : 5</text></svg><figcaption>媒介分数の位置を実際の距離比12:5に合わせた数直線。最小分母は17であり、中点とは異なる。</figcaption></figure><p>この例では分母が16以下の既約分数は二つの近似分数の間に存在せず、分母17で初めて媒介分数が入る。</p>
+<h4 class="step">(4) ファレイ数列における隣接性</h4>
+<p>正整数 \(N\) に対して、区間 \([0,1]\) にある分母 \(N\) 以下の既約分数を値の小さい順に並べた有限列を、位数 \(N\) のファレイ数列 \(F_N\) と呼ぶ。例えば</p>
+<p>\[F_4=\left(\frac01,\frac14,\frac13,\frac12,\frac23,\frac34,\frac11\right).\]</p>
+<p>隣接するとは、その有限列において二つの項の間に別の項が存在しないことをいう。近似分数はそのままでは区間 \([0,1]\) の外にある場合があるため、まず分母上限を持つ全有理数で隣接性を示し、その後1だけ平行移動する。</p>
+<p>D-1 (4) から \(0&lt;q_n&lt;q_{n+1}\) なので両分母は \(N=q_{n+1}\) 以下である。(3) から間に入る既約分数の分母は</p>
+<p>\[s\ge q_n+q_{n+1}&gt;q_{n+1}=N.\]</p>
+<p>従って分母 \(N\) 以下の既約分数は間に存在しない。さらに、漸化式から \(p_1=q_1=1\)、\(p_{n+1}-q_{n+1}=q_n&gt;0\) なので \(p_n\ge q_n&gt;0\)。また</p>
+<p>\[\begin{aligned}3q_{n+1}-2p_{n+1}&amp;=3(p_n+q_n)-2(p_n+2q_n)\\&amp;=p_n-q_n\ge0.\end{aligned}\]</p>
+<p>初項も \(1\le3/2\) であるから全ての \(n\ge1\) で \(1\le p_n/q_n\le3/2\)。よって \(p_n/q_n-1=(p_n-q_n)/q_n\) は \([0,1/2]\subset[0,1]\) に属する。</p>
+<p>整数1を引いても分母は変わらない。また \(p_n-q_n,q_n\) の公約数は和 \(p_n\) も割るので、既約性も変わらない。逆に1を足せば元の分数に戻る。従って平行移動は分母・既約性・大小関係を保つ一対一対応である。もし移動後の二つの分数の間に \(F_N\) の別の項が存在すれば、1を足して元の二つの分数の間に分母 \(N\) 以下の既約分数が存在することになり矛盾する。従って</p>
+<p>\[\boxed{\frac{p_n-q_n}{q_n},\quad\frac{p_{n+1}-q_{n+1}}{q_{n+1}}\text{ は }F_{q_{n+1}}\text{ の隣接項}.}\]</p>
+<p>例として \(n=3\) では \(7/5-1=2/5,\ 17/12-1=5/12\) となり、\(F_{12}\) で隣接する。媒介分数は \(7/17\) であり、分母17で初めて間に現れる。このようにペル型数列の交差積1という性質が、ファレイ数列の隣接性に結び付いている。</p>
+<section class="answer"><h3>答え</h3><p>(1) \(\boxed{p_nq_{n+1}-p_{n+1}q_n=(-1)^n}\)。</p>
+<p>(2) \(\boxed{s\ge b+d}\)。等号は媒介分数 \((a+c)/(b+d)\) に限る。</p>
+<p>(3) \(\boxed{s_{\min}=q_n+q_{n+1}}\)（媒介分数で一意に達成）。</p>
+<p>(4) 分母 \(q_{n+1}\) 以下の既約分数の間で隣接し、1を引けば \(F_{q_{n+1}}\) の隣接項となる。</p>
+</section><p class="note">タイトル：ペル型近似分数とファレイ数列 ― 交差積1・媒介分数・最小分母の証明</p></details></article>
 <article id="D-4"><h2>D-4　平方根2の連分数展開</h2><div class="meta"><span class="stars" aria-label="難易度 4/5">★★★★☆</span>　オリジナル</div><section class="problem"><h3>問題</h3><p>(1) \(\sqrt2=1+1/(2+(\sqrt2-1))\) を示せ。(2) \(1+\cfrac1{2+\cfrac1{2+\ddots}}\) が \(\sqrt2\) に収束することを示せ。(3) 第1近似 \(1/1\) からの有限連分数 \(p_n/q_n\) に対し \(p_n^2-2q_n^2=(-1)^n\) を示せ。(4) 収束速度を評価せよ。</p></section><details class="solution" open><summary>解答・解説</summary><h4 class="step">(1)　連分数の発見</h4><p>\((\sqrt2-1)(\sqrt2+1)=1\) より \(\sqrt2-1=1/(\sqrt2+1)\)。分母を書き換えると主張を得る。</p><p>\[\sqrt2-1=\frac1{\sqrt2+1}=\frac1{2+(\sqrt2-1)}.\]
 右辺の \(\sqrt2-1\) に同じ式を反復して代入すると、数値2が繰り返される形が現れる。無限連分数の収束はまだ仮定せず、次に有限の打ち切り値を調べる。</p>
 <h4 class="step">(2)・(3)　打ち切り値と収束</h4><p>有限連分数 \(r_n\) を \(1\) から始めると \(r_{n+1}=1+1/(1+r_n)\)。\(r_n=p_n/q_n\) とすれば \[p_{n+1}=p_n+2q_n,\quad q_{n+1}=p_n+q_n.\] 初項は \(p_1=q_1=1\)。D-1と同じ数列であり、共役との積によりノルムは \((-1)^n\)。よって既約性も従う。D-1の誤差公式で誤差が0へ収束するため、無限連分数の値は \(\sqrt2\)。</p><p>最初の打ち切り値は \(r_1=1,\ r_2=1+1/2=3/2,\ r_3=1+1/(2+1/2)=7/5\)。一段増やすと
